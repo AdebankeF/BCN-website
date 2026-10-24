@@ -41,6 +41,12 @@ The public website for **Black Catalyst Network (BCN)**, blackcatalystnetwork.ca
 ## Capability statement (Banks, 2026-10-24)
 - Web version: `public/downloads/BCN-capability-statement.pdf`, linked from For employers; source `capability-statement/index.html`. Public rules apply: no phone, no street address (city only; the address goes in emails only, for CASL), info@ email only, no DEI or equity claims, no unconfirmed figures or partners (add the EY event, numbers or references only once Banks confirms them), BCN Talent terms in the locked wording. Bid versions (e.g. with a phone number or extra services) stay out of this repo.
 
+## Search engines and AI answer tools (2026-10-24)
+- Every page carries Organization JSON-LD (`src/seo.ts`) whose `sameAs` lists only the social profiles in `src/site.config.ts`.
+- For employers has an FAQ whose visible questions and FAQPage schema both come from `employerFaq` in `src/seo.ts`. Keep it in the locked BCN Talent wording and never mix in the community-referral promise.
+- `public/robots.txt` points to the sitemap and blocks `/admin/`; `public/llms.txt` is a plain summary for AI tools (same public rules); `public/images/social.png` is the 1200x630 share image.
+- After launch: submit the sitemap in Google Search Console and Bing Webmaster Tools, and link the site from BCN's Google Business Profile.
+
 ## Look and brand
 - Same look as the career app: Outfit headings, Archivo body, white header with a green pill button, navy footer with the white logo (`public/images/logo-white.png`) and the BEBC emblem. Change both together; the app's footer is in the main repo at `app/bcn_career/templates/base.html`.
 - Palette: #0579ac blue · #032742 navy · #65bc46 light green · #1f7b44 dark green · #75441b brown · #f2af32 gold. Brand files live in the main repo's `brand/`.
