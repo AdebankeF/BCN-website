@@ -48,6 +48,9 @@ const banned = [
   [/\$\s?\d[\d,]*\s*(CAD|fee)/i, 'BCN Talent fee amount is not set'],
   [/accelerator/i, 'the Employment Accelerator is off the site (Banks, 2026-10-24)'],
   [/mentor conversations/i, 'the mentors did not agree to Mentor Conversations (Banks, 2026-10-24)'],
+  // Roast Room, 2026-10-24: describe what BCN is, never what hiring through BCN does for an employer
+  [/\bDEI\b|diversity targets|employment equity|50\s*[–-]\s*30/i, 'no DEI, equity or 50–30 claims until Banks clears them'],
+  [/channels miss|and stay\b|stay longer/i, 'no unproven reach or retention claims'],
   [/pre-arrival track/i, 'Pre-Arrival is parked with the Accelerator (AdebankeF/BCN: context/parked_offers.md)'],
 ];
 
