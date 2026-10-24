@@ -4,7 +4,9 @@ import PostCard from '../../components/PostCard.astro';
 import Videos from '../../components/Videos.astro';
 import { publishedPosts } from '../../posts';
 import { site, mailto } from '../../site.config';
-import { stories } from '../../stories';
+import { stories, FEATURED } from '../../stories';
+const featured = stories.slice(0, FEATURED);
+const more = stories.slice(FEATURED);
 const posts = await publishedPosts();
 ---
 <Base title="For job seekers" description="Free tools, videos and guides for Black professionals and skilled newcomers building a career in Canada.">
@@ -38,13 +40,26 @@ const posts = await publishedPosts();
     <div class="wrap">
       <h2>Member stories</h2>
       <div class="grid stories">
-        {stories.map((s) => (
+        {featured.map((s) => (
           <figure class="card">
             <blockquote>{s.quote}</blockquote>
-            <figcaption>{s.name ? `${s.name}, ${s.role}` : s.role}</figcaption>
+            <figcaption>{s.role}</figcaption>
           </figure>
         ))}
       </div>
+      {more.length > 0 && (
+        <details class="more-stories">
+          <summary class="btn ghost">More member stories ({more.length})</summary>
+          <div class="grid stories">
+            {more.map((s) => (
+              <figure class="card">
+                <blockquote>{s.quote}</blockquote>
+                <figcaption>{s.role}</figcaption>
+              </figure>
+            ))}
+          </div>
+        </details>
+      )}
     </div>
   </section>
 
@@ -63,6 +78,10 @@ const posts = await publishedPosts();
 <style>
   .stories { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
   .stories figure { margin: 0; }
+  .more-stories { margin-top: 24px; }
+  .more-stories summary { list-style: none; cursor: pointer; }
+  .more-stories summary::-webkit-details-marker { display: none; }
+  .more-stories[open] summary { margin-bottom: 20px; }
   .stories blockquote { margin: 0 0 16px; color: var(--ink); line-height: 1.55; }
   .stories figcaption { margin-top: auto; font-weight: 600; color: var(--green-dark); font-size: 0.95rem; }
 </style>
