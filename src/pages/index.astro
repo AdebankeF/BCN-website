@@ -1,22 +1,21 @@
 ---
 import Base from '../layouts/Base.astro';
-import PostCard from '../components/PostCard.astro';
-import { site } from '../site.config';
-import { publishedPosts } from '../posts';
-const latest = (await publishedPosts()).slice(0, 3);
+import { site, mailto, talentRoles } from '../site.config';
+// Aimed at employers first (Banks, 2026-10-24). The 90-day guarantee wording lives only in the BCN Talent
+// section of /employers/ (npm test enforces it), so this page links there instead of repeating it.
 ---
 <Base
   title={site.name}
-  description="Black Catalyst Network helps Black professionals and skilled newcomers land meaningful work in Canada faster."
+  description="Hire pre-screened Black professionals for hard-to-fill roles across Canada through BCN Talent. Candidates never pay."
 >
   <section class="hero">
     <div class="wrap hero-grid">
       <div>
-        <h1>Land meaningful work in Canada, faster.</h1>
-        <p class="lead">A community of 3,000+ Black professionals and skilled newcomers, with the training to get you ready.</p>
+        <h1>Hire pre-screened talent for hard-to-fill roles.</h1>
+        <p class="lead">BCN Talent connects employers with candidates from a community of 3,000+ Black professionals across Canada.</p>
         <div class="actions">
-          <a class="btn" href={site.careerApp}>Try the free career app</a>
-          <a class="btn ghost" href="/resources/">For job seekers</a>
+          <a class="btn" href="/employers/">Hire through BCN Talent</a>
+          <a class="btn ghost" href={mailto('BCN Talent: hiring')}>Contact us</a>
         </div>
       </div>
       <img src="/images/mark.png" alt="" class="hero-mark" width="401" height="520" />
@@ -25,55 +24,54 @@ const latest = (await publishedPosts()).slice(0, 3);
 
   <section class="section soft">
     <div class="wrap">
-      <h2>How BCN helps</h2>
+      <h2>Why employers hire through BCN</h2>
       <div class="grid">
         <div class="card">
           <div class="bar"></div>
-          <h3>Career app</h3>
-          <p>Match your experience to Canadian roles and see what to close first.</p>
-          <a class="more" href={site.careerApp}>Open the app →</a>
+          <h3>Pre-screened candidates</h3>
+          <p>An in-house HR professional screens every candidate before you see them.</p>
         </div>
         <div class="card">
           <div class="bar"></div>
-          <h3>Community</h3>
-          <p>Events, interview prep and members who refer.</p>
-          <a class="more" href="/our-story/">Our story →</a>
+          <h3>Flat fee on hire</h3>
+          <p>One flat fee when you hire. Candidates never pay.</p>
         </div>
         <div class="card">
           <div class="bar"></div>
-          <h3>Free resume template</h3>
-          <p>An ATS-friendly template and guide.</p>
-          <a class="more" href={site.resumeTemplate}>Download →</a>
+          <h3>Certified Black business</h3>
+          <p>Black Entrepreneurs and Businesses of Canada Society, certificate #{site.bebc}.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="section navy">
+  <section class="section">
+    <div class="wrap">
+      <h2>Roles we fill</h2>
+      <ul class="roles">
+        {talentRoles.map((r) => <li>{r}</li>)}
+      </ul>
+      <div class="actions"><a class="btn" href="/employers/">How BCN Talent works</a></div>
+    </div>
+  </section>
+
+  <section class="section soft">
     <div class="wrap split">
       <div>
-        <h2>Hiring?</h2>
-        <p class="lead">BCN Talent places pre-screened candidates into hard-to-fill roles.</p>
+        <h2>Looking for work?</h2>
+        <p class="lead">Free career app, resume template, videos and guides.</p>
       </div>
-      <div class="actions"><a class="btn ghost" href="/employers/">For employers</a></div>
+      <div class="actions"><a class="btn ghost" href="/resources/">For job seekers</a></div>
     </div>
   </section>
-
-  {latest.length > 0 && (
-    <section class="section">
-      <div class="wrap">
-        <h2>Guides for job seekers</h2>
-        <div class="grid">{latest.map((post) => <PostCard post={post} />)}</div>
-        <div class="actions"><a class="btn ghost" href="/resources/">More for job seekers</a></div>
-      </div>
-    </section>
-  )}
 </Base>
 
 <style>
   .hero { padding: 88px 0 72px; }
   .hero-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 48px; align-items: center; }
   .hero-mark { width: 100%; max-width: 300px; justify-self: center; }
+  .roles { columns: 2 280px; padding-left: 1.2em; margin: 0; font-size: 1.125rem; }
+  .roles li { margin-bottom: 8px; break-inside: avoid; }
   .split { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px; }
   .split .actions { margin-top: 0; }
   @media (max-width: 760px) {
