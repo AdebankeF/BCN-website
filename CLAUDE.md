@@ -48,6 +48,11 @@ The public website for **Black Catalyst Network (BCN)**, blackcatalystnetwork.ca
 - `public/robots.txt` points to the sitemap and blocks `/admin/`; `public/llms.txt` is a plain summary for AI tools (same public rules); `public/images/social.png` is the 1200x630 share image.
 - After launch: submit the sitemap in Google Search Console and Bing Webmaster Tools, and link the site from BCN's Google Business Profile.
 
+## Member stories (Banks, 2026-10-24)
+- On For job seekers only (not the app, not the employer pages). Source: the "Job Testimonial Form (Responses)" sheet in Banks's Drive; `src/stories.ts` notes each story's sheet row.
+- Use only people who answered "Yes", "Yes with my name" or "Yes but anonymously" to public sharing; never "Maybe" or "No". Show the role only, unless they chose "Yes with my name".
+- Trim with "…", never reword. Remove employer names, helpers' and coaches' names (they didn't consent), wages, profanity and immigration stories. Keep a mix of routes so referrals read as one route among several. `npm test` checks the obvious ones.
+
 ## Look and brand
 - Same look as the career app: Outfit headings, Archivo body, white header with a green pill button, navy footer with the white logo (`public/images/logo-white.png`) and the BEBC emblem. Change both together; the app's footer is in the main repo at `app/bcn_career/templates/base.html`.
 - Palette: #0579ac blue · #032742 navy · #65bc46 light green · #1f7b44 dark green · #75441b brown · #f2af32 gold. Brand files live in the main repo's `brand/`.
