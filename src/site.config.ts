@@ -12,7 +12,7 @@ export const site = {
 
   // TODO(Banks): paste these in when ready.
   bookingUrl: 'https://calendar.app.google/YTeGdb58SaM6V5qJ6', // Google Calendar Appointment Schedule (Banks, 2026-10-24)
-  newsletterUrl: '', // Kit sign-up form link
+  newsletterUrl: 'https://black-catalyst-network.kit.com/95470e8d03', // Kit sign-up form (Banks, 2026-10-24; Kit for now)
   social: {
     linkedin: 'https://www.linkedin.com/company/black-catalyst-network/', // Banks, 2026-10-24
     facebook: 'https://www.facebook.com/Blackcatalystnetwork', // Banks, 2026-10-24
