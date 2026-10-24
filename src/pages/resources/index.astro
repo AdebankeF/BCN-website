@@ -2,6 +2,8 @@
 import Base from '../../layouts/Base.astro';
 import PostCard from '../../components/PostCard.astro';
 import Videos from '../../components/Videos.astro';
+import Faq from '../../components/Faq.astro';
+import { jobSeekerFaq } from '../../seo';
 import { publishedPosts } from '../../posts';
 import { site, mailto } from '../../site.config';
 import { stories, FEATURED } from '../../stories';
@@ -73,6 +75,12 @@ const posts = await publishedPosts();
       </div>
     </section>
   )}
+
+  <section class="section soft">
+    <div class="wrap narrow">
+      <Faq title="Questions job seekers ask" faq={jobSeekerFaq} />
+    </div>
+  </section>
 </Base>
 
 <style>

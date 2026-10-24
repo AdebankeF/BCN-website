@@ -42,6 +42,15 @@ export const employerFaq: [string, string][] = [
     `Yes. BCN is certified by the Black Entrepreneurs and Businesses of Canada Society, certificate #${site.bebc}.`],
 ];
 
+// For job seekers (old WordPress FAQ, Banks 2026-10-24), adjusted to the locked rules: the career app does show
+// jobs now, and community referrals stay "no vouching, no guarantees". Never mix in BCN Talent's guarantee.
+export const jobSeekerFaq: [string, string][] = [
+  ['How is BCN different from a job board?',
+    'A job board lists openings. We prepare you for how the Canadian market actually reads a candidate — resume norms, interview expectations, terminology — and connect you to a community of people already working inside Canadian companies.'],
+  ['Do you guarantee a job or a referral?',
+    'No. Community referrals, no vouching, no guarantees. We help you get job-ready and open the door to people already working in Canada. Referrals depend on fit, and we never promise outcomes we don’t control.'],
+];
+
 export const faqSchema = (faq: [string, string][]) => ({
   '@context': 'https://schema.org',
   '@type': 'FAQPage',
