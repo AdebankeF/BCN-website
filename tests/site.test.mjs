@@ -184,3 +184,11 @@ test('every percentage on the site is a survey figure and says so', () => {
   }
 });
 
+test('member stories only name employers or people who consented', async () => {
+  const { stories } = await import('../src/stories.ts');
+  for (const s of stories) {
+    assert.doesNotMatch(s.quote, /clio|scotia|\bCRA\b|transcom|western|\$\s?\d|whatsapp|permanent resident/i, `story row ${s.row}`);
+    assert.ok(s.quote.length < 400, `story row ${s.row} is too long for a card`);
+  }
+});
+
