@@ -174,3 +174,13 @@ test('robots.txt, llms.txt and the share image are published', () => {
   for (const [pattern, why] of banned) assert.doesNotMatch(llms, pattern, `llms.txt: ${why}`);
   assert.ok(existsSync(join(dist, 'images/social.png')));
 });
+
+test('every percentage on the site is a survey figure and says so', () => {
+  for (const { path, html } of pages) {
+    const body = text(html);
+    for (const m of body.matchAll(/[^.]*\d+\s?%[^.]*\./g)) {
+      assert.match(m[0], /surveyed/, `${path}: "${m[0].trim()}" needs "of the newer members we surveyed"`);
+    }
+  }
+});
+
