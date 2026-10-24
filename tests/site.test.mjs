@@ -1,4 +1,4 @@
-// Checks the built site (dist/) against BCN's locked rules in CLAUDE.md.
+// Checks the built site (dist/) against BCN's locked rules (CLAUDE.md here, which follows the main BCN repo's CLAUDE.md).
 // Run with `npm test`, which builds first.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
@@ -48,7 +48,7 @@ const banned = [
   [/\$\s?\d[\d,]*\s*(CAD|fee)/i, 'BCN Talent fee amount is not set'],
   [/accelerator/i, 'the Employment Accelerator is off the site (Banks, 2026-10-24)'],
   [/mentor conversations/i, 'the mentors did not agree to Mentor Conversations (Banks, 2026-10-24)'],
-  [/pre-arrival track/i, 'Pre-Arrival is parked with the Accelerator (context/parked_offers.md)'],
+  [/pre-arrival track/i, 'Pre-Arrival is parked with the Accelerator (AdebankeF/BCN: context/parked_offers.md)'],
 ];
 
 test('no page breaks a locked rule', () => {
@@ -85,7 +85,7 @@ test('internal links point at pages that exist', () => {
 
 test('the blog editor is published', () => {
   assert.ok(existsSync(join(dist, 'admin/index.html')));
-  assert.match(readFileSync(join(dist, 'admin/config.yml'), 'utf8'), /folder: website\/src\/content\/posts/);
+  assert.match(readFileSync(join(dist, 'admin/config.yml'), 'utf8'), /folder: src\/content\/posts/);
 });
 
 test('every footer shows the BEBC emblem and #B8001 (Banks, 2026-10-24)', () => {

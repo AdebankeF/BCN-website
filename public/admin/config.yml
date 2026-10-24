@@ -2,7 +2,7 @@
 # Log in with GitHub; Publish commits to main and the site rebuilds itself.
 backend:
   name: github
-  repo: AdebankeF/BCN
+  repo: AdebankeF/bcn-website
   branch: main
   commit_messages:
     create: 'Website: add "{{slug}}"'
@@ -18,14 +18,14 @@ local_backend: true
 
 site_url: https://blackcatalystnetwork.ca
 logo_url: /images/logo.png
-media_folder: website/public/images/uploads
+media_folder: public/images/uploads
 public_folder: /images/uploads
 
 collections:
   - name: posts
     label: Resources
     label_singular: Post
-    folder: website/src/content/posts
+    folder: src/content/posts
     create: true
     slug: '{{slug}}'
     sortable_fields: [date, title]
@@ -44,7 +44,7 @@ collections:
   - name: programs
     label: Programs & Pricing
     label_singular: Program
-    folder: website/src/content/programs
+    folder: src/content/programs
     create: true
     slug: '{{slug}}'
     identifier_field: name
