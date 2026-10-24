@@ -29,6 +29,14 @@ export const talentFields =
   'Professional roles across finance and accounting, compliance, administration, project coordination, ' +
   'technology, customer success and marketing.';
 
+// Intake survey: 565 newer members, 2026 (a sample, not the whole community). Banks cleared the
+// percentages for public use on 2026-10-23. Always say "of the newer members we surveyed".
+export const survey = {
+  ontario: '52%',
+  alberta: '26%',
+  threePlusYears: '82%',
+};
+
 export const nav = [
   { href: '/employers/', label: 'For employers' },
   { href: '/resources/', label: 'For job seekers' },
