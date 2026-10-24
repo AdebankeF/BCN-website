@@ -1,14 +1,46 @@
 ---
 import Base from '../../layouts/Base.astro';
 import PostCard from '../../components/PostCard.astro';
+import Videos from '../../components/Videos.astro';
 import { publishedPosts } from '../../posts';
+import { site, mailto } from '../../site.config';
 const posts = await publishedPosts();
 ---
-<Base title="Resources" description="Guides for Black professionals and skilled newcomers building a career in Canada.">
+<Base title="For job seekers" description="Free tools, videos and guides for Black professionals and skilled newcomers building a career in Canada.">
   <section class="section">
     <div class="wrap">
-      <h1>Resources</h1>
-      <div class="grid">{posts.map((post) => <PostCard post={post} />)}</div>
+      <h1>For job seekers</h1>
+      <div class="grid">
+        <div class="card">
+          <div class="bar"></div>
+          <h3>Career app</h3>
+          <p>Match your experience to Canadian roles.</p>
+          <a class="more" href={site.careerApp}>Open the app →</a>
+        </div>
+        <div class="card">
+          <div class="bar"></div>
+          <h3>Resume template</h3>
+          <p>ATS-friendly template and guide.</p>
+          <a class="more" href={site.resumeTemplate}>Download →</a>
+        </div>
+        <div class="card">
+          <div class="bar"></div>
+          <h3>Webinars</h3>
+          <p>Live sessions with professionals working in your field.</p>
+          <a class="more" href={site.newsletterUrl || mailto('Webinars')}>Get invites →</a>
+        </div>
+      </div>
     </div>
   </section>
+
+  <Videos />
+
+  {posts.length > 0 && (
+    <section class="section soft">
+      <div class="wrap">
+        <h2>Guides</h2>
+        <div class="grid">{posts.map((post) => <PostCard post={post} />)}</div>
+      </div>
+    </section>
+  )}
 </Base>

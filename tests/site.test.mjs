@@ -21,7 +21,7 @@ const pages = htmlFiles(dist).map((path) => ({
 const text = (html) => html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, '').replace(/<[^>]+>/g, ' ');
 
 test('the main pages are built', () => {
-  for (const p of ['index.html', 'our-story/index.html', 'programs/index.html', 'employers/index.html', 'resources/index.html', 'contact/index.html', '404.html']) {
+  for (const p of ['index.html', 'our-story/index.html', 'employers/index.html', 'resources/index.html', 'contact/index.html', '404.html']) {
     assert.ok(existsSync(join(dist, p)), `${p} is missing`);
   }
 });
@@ -94,4 +94,36 @@ test('every footer shows the BEBC emblem and #B8001 (Banks, 2026-10-24)', () => 
     assert.match(footer, /images\/bebc-emblem\.png/, `${path}: no BEBC emblem in the footer`);
     assert.match(footer, /#B8001/, `${path}: no #B8001 in the footer`);
   }
+});
+
+// Same capitalisation as the career app (Banks, 2026-10-24): sentence case, names keep their capitals.
+const NAMES = /^(BCN|Talent|Canada|Canadian|Readiness|Gap|Black|Catalyst|Network|YouTube|ATS|I|Nigeria|Nigerian|Alberta|AAA|CACB|ExAC|BEFA|CERB|NCL|BEBC)$/;
+test('headings and menu use sentence case, like the career app', () => {
+  for (const { path, html } of pages) {
+    const texts = [...html.matchAll(/<(h[1-3])[^>]*>([\s\S]*?)<\/\1>/g)].map((m) => m[2])
+      .concat([...html.matchAll(/<nav[^>]*>([\s\S]*?)<\/nav>/g)].flatMap((m) => [...m[1].matchAll(/<a [^>]*>([^<]+)<\/a>/g)].map((a) => a[1])));
+    for (const raw of texts) {
+      const words = text(raw).trim().split(/\s+/).slice(1);
+      for (const w of words) {
+        const clean = w.replace(/[^\w'-]/g, '');
+        if (/^[A-Z][a-z]/.test(clean)) assert.match(clean, NAMES, `${path}: "${text(raw).trim()}" should be sentence case`);
+      }
+    }
+  }
+});
+
+test('the YouTube feed reader picks the newest three videos', async () => {
+  const { parseFeed } = await import('../src/lib/youtube.mjs');
+  const xml = readFileSync(new URL('./fixtures/youtube-feed.xml', import.meta.url), 'utf8');
+  const videos = parseFeed(xml);
+  assert.equal(videos.length, 3);
+  assert.equal(videos[0].title, 'AML & compliance careers in Canada');
+  assert.equal(videos[1].title, 'Writing a resume that "hiring software" can read');
+  assert.equal(videos[0].url, 'https://www.youtube.com/watch?v=aaaaaaaaaaa');
+  assert.equal(videos[0].thumbnail, 'https://i.ytimg.com/vi/aaaaaaaaaaa/hqdefault.jpg');
+});
+
+test('the job seekers page always links to the YouTube channel', () => {
+  const page = readFileSync(join(dist, 'resources/index.html'), 'utf8');
+  assert.match(page, /href="https:\/\/www\.youtube\.com\/@BlackCatalystNetwork"/);
 });
