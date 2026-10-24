@@ -1,6 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import { site, mailto, talentRoles } from '../site.config';
+import { site, mailto, talentFields } from '../site.config';
 // Aimed at employers first (Banks, 2026-10-24). The 90-day guarantee wording lives only in the BCN Talent
 // section of /employers/ (npm test enforces it), so this page links there instead of repeating it.
 ---
@@ -48,9 +48,7 @@ import { site, mailto, talentRoles } from '../site.config';
   <section class="section">
     <div class="wrap">
       <h2>Roles we fill</h2>
-      <ul class="roles">
-        {talentRoles.map((r) => <li>{r}</li>)}
-      </ul>
+      <p class="lead fields">{talentFields} Tell us the role you're struggling to fill.</p>
       <div class="actions"><a class="btn" href="/employers/">How BCN Talent works</a></div>
     </div>
   </section>
@@ -70,8 +68,7 @@ import { site, mailto, talentRoles } from '../site.config';
   .hero { padding: 88px 0 72px; }
   .hero-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 48px; align-items: center; }
   .hero-mark { width: 100%; max-width: 300px; justify-self: center; }
-  .roles { columns: 2 280px; padding-left: 1.2em; margin: 0; font-size: 1.125rem; }
-  .roles li { margin-bottom: 8px; break-inside: avoid; }
+  .fields { max-width: 760px; }
   .split { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px; }
   .split .actions { margin-top: 0; }
   @media (max-width: 760px) {
