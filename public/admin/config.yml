@@ -2,7 +2,7 @@
 # Log in with GitHub; Publish commits to main and the site rebuilds itself.
 backend:
   name: github
-  repo: AdebankeF/bcn-website
+  repo: AdebankeF/BCN-website
   branch: main
   commit_messages:
     create: 'Website: add "{{slug}}"'
