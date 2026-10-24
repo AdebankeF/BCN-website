@@ -39,7 +39,7 @@ The public website for **Black Catalyst Network (BCN)**, blackcatalystnetwork.ca
 - Say what BCN is, never what hiring through BCN does for an employer: no "DEI", diversity targets, employment equity or 50–30 Challenge claims, and no retention claims ("and stay", "stay longer") or "usual channels miss" comparisons. `npm test` blocks them. Home stays skills-first.
 
 ## Capability statement (Banks, 2026-10-24)
-- Web version: `public/downloads/BCN-capability-statement.pdf`, linked from For employers; source `capability-statement/index.html`. Public rules apply: no phone, info@ email only, no DEI or equity claims, no unconfirmed figures or partners (add the EY event, numbers or references only once Banks confirms them), BCN Talent terms in the locked wording. Bid versions (e.g. with a phone number or extra services) stay out of this repo.
+- Web version: `public/downloads/BCN-capability-statement.pdf`, linked from For employers; source `capability-statement/index.html`. Public rules apply: no phone, no street address (city only; the address goes in emails only, for CASL), info@ email only, no DEI or equity claims, no unconfirmed figures or partners (add the EY event, numbers or references only once Banks confirms them), BCN Talent terms in the locked wording. Bid versions (e.g. with a phone number or extra services) stay out of this repo.
 
 ## Look and brand
 - Same look as the career app: Outfit headings, Archivo body, white header with a green pill button, navy footer with the white logo (`public/images/logo-white.png`) and the BEBC emblem. Change both together; the app's footer is in the main repo at `app/bcn_career/templates/base.html`.
