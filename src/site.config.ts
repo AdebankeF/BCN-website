@@ -22,13 +22,12 @@ export const site = {
   },
 };
 
-// Roles BCN Talent fills (BCN CLAUDE.md: Alberta target roles and architecture)
-export const talentRoles = [
-  'Bookkeepers and accounting technicians',
-  'Office administrators and office managers',
-  'Architecture and engineering project managers and coordinators',
-  'Architectural designers and technologists',
-];
+// What BCN Talent fills, said broadly on purpose (Banks, 2026-10-24: a fixed role list boxes BCN in).
+// The Alberta test-run roles in the BCN CLAUDE.md are the outreach focus, not a public limit.
+// Roles that need a licence (engineering, healthcare, skilled trades) stay out.
+export const talentFields =
+  'Professional roles across finance and accounting, compliance, administration, project coordination, ' +
+  'technology, customer success and marketing.';
 
 export const nav = [
   { href: '/employers/', label: 'For employers' },
