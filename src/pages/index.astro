@@ -1,6 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import { site, mailto, talentFields } from '../site.config';
+import { site, mailto, survey, talentFields } from '../site.config';
 // Aimed at employers first (Banks, 2026-10-24). The 90-day guarantee wording lives only in the BCN Talent
 // section of /employers/ (npm test enforces it), so this page links there instead of repeating it.
 ---
@@ -30,6 +30,11 @@ import { site, mailto, talentFields } from '../site.config';
           <div class="bar"></div>
           <h3>Pre-screened candidates</h3>
           <p>An in-house HR professional screens every candidate before you see them.</p>
+        </div>
+        <div class="card">
+          <div class="bar"></div>
+          <h3>Experienced professionals</h3>
+          <p>{survey.threePlusYears} of the newer members we surveyed have 3 or more years of experience.</p>
         </div>
         <div class="card">
           <div class="bar"></div>

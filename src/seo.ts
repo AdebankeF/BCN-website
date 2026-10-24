@@ -1,5 +1,5 @@
 // Structured data for search engines and AI answer tools (SEO/AEO, 2026-10-24).
-import { site, talentFields } from './site.config';
+import { site, survey, talentFields } from './site.config';
 
 // JSON for a <script type="application/ld+json"> block; < and > are escaped so text can't close the tag.
 export const ldJson = (data: unknown) =>
@@ -26,6 +26,8 @@ export const organizationSchema = () => ({
 export const employerFaq: [string, string][] = [
   ['What is BCN Talent?',
     'BCN Talent is the recruitment service of Black Catalyst Network. We find, screen and shortlist experienced professionals for hard-to-fill roles.'],
+  ['Why choose BCN Talent?',
+    `Our candidates come from a community of 3,000+ Black professionals, and ${survey.threePlusYears} of the newer members we surveyed in 2026 have 3 or more years of experience. An in-house HR professional screens every candidate, you pay one flat fee only when you hire, and placed candidates come with a 90-day replacement guarantee.`],
   ['What roles do you fill?',
     `${talentFields} Tell us the role you're struggling to fill.`],
   ['How are candidates screened?',
@@ -35,7 +37,7 @@ export const employerFaq: [string, string][] = [
   ['Is there a guarantee?',
     'Placed candidates come with a 90-day replacement guarantee.'],
   ['Where are your candidates?',
-    'Across Canada. BCN is a community of 3,000+ Black professionals, many of them internationally trained, and we are starting with employers in Alberta.'],
+    `Across Canada, mostly in major cities such as Toronto and Calgary. Of the newer members we surveyed in 2026, ${survey.ontario} live in Ontario and ${survey.alberta} in Alberta.`],
   ['Is BCN a certified Black business?',
     `Yes. BCN is certified by the Black Entrepreneurs and Businesses of Canada Society, certificate #${site.bebc}.`],
 ];
