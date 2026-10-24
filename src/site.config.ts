@@ -11,7 +11,7 @@ export const site = {
   resumeTemplate: 'https://careers.blackcatalystnetwork.ca/careers/resume-template/',
 
   // TODO(Banks): paste these in when ready.
-  bookingUrl: '', // Google Calendar Appointment Schedule link
+  bookingUrl: 'https://calendar.app.google/YTeGdb58SaM6V5qJ6', // Google Calendar Appointment Schedule (Banks, 2026-10-24)
   newsletterUrl: '', // Kit sign-up form link
   social: {
     linkedin: 'https://www.linkedin.com/company/black-catalyst-network/', // Banks, 2026-10-24
