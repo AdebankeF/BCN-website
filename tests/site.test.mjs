@@ -166,14 +166,16 @@ test('every page carries Organization data with only confirmed profiles', async 
   }
 });
 
-test('the employer FAQ schema matches the visible questions', () => {
-  const html = readFileSync(join(dist, 'employers/index.html'), 'utf8');
-  const faq = ldBlocks(html).find((b) => b['@type'] === 'FAQPage');
-  assert.ok(faq, 'no FAQPage schema on /employers/');
-  const visible = text(html);
-  for (const q of faq.mainEntity) {
-    assert.ok(visible.includes(q.name), `question not visible: ${q.name}`);
-    assert.ok(visible.includes(q.acceptedAnswer.text), `answer not visible: ${q.name}`);
+test('the employer and job seeker FAQ schemas match the visible questions', () => {
+  for (const page of ['employers/index.html', 'resources/index.html']) {
+    const html = readFileSync(join(dist, page), 'utf8');
+    const faq = ldBlocks(html).find((b) => b['@type'] === 'FAQPage');
+    assert.ok(faq, `no FAQPage schema on ${page}`);
+    const visible = text(html);
+    for (const q of faq.mainEntity) {
+      assert.ok(visible.includes(q.name), `${page}: question not visible: ${q.name}`);
+      assert.ok(visible.includes(q.acceptedAnswer.text), `${page}: answer not visible: ${q.name}`);
+    }
   }
 });
 
