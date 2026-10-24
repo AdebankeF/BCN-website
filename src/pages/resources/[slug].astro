@@ -23,7 +23,7 @@ const schema = {
   <script type="application/ld+json" slot="head" set:html={JSON.stringify(schema)} />
   <article class="section">
     <div class="wrap">
-      <a href="/resources/" class="back">← Resources</a>
+      <a href="/resources/" class="back">← For job seekers</a>
       <h1>{post.data.title}</h1>
       <p class="meta">{formatDate(post.data.date)} · {post.data.author}</p>
       {post.data.image && <img src={post.data.image} alt={post.data.imageAlt ?? ''} class="cover" />}

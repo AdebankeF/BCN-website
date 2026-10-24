@@ -2,14 +2,14 @@
 
 A fast static site for blackcatalystnetwork.ca, built with Astro. WordPress stays live until Banks decides to switch.
 
-Pages: Home · Our Story · Programs & Pricing · For Employers · Resources (blog) · Contact. The header's "Career app" button goes to careers.blackcatalystnetwork.ca.
+Pages: Home · For employers · For job seekers (free tools, latest YouTube videos and the blog) · Our story · Contact. The header's "Career app" button goes to careers.blackcatalystnetwork.ca.
 
 ## Writing a blog post (no code)
 1. Go to `blackcatalystnetwork.ca/admin` and log in with GitHub.
-2. **Resources → New Post.** Fill in the title, a one-line summary, the date and the post. Add a cover image if you like.
+2. **For job seekers (guides) → New Post.** Fill in the title, a one-line summary, the date and the post. Add a cover image if you like.
 3. **Save**, then set the status to **Ready** and click **Publish**. The site rebuilds itself in about a minute.
 
-"Hide from the site" keeps a post as a draft. **Programs & Pricing** is in the editor too, so you can change prices and descriptions there.
+"Hide from the site" keeps a post as a draft.
 
 You can also ask Claude Code: "write a Resources post about…", "fix the typo in…", "add a page for…".
 
@@ -31,6 +31,7 @@ To try the editor locally, run `npx decap-server` next to `npm run dev` and open
 1. In Netlify, add a new site from the `AdebankeF/BCN-website` GitHub repo. `netlify.toml` covers the rest.
 2. Turn on the editor's login: Netlify → Site configuration → Access & security → OAuth → Install provider → GitHub (with a GitHub OAuth app whose callback is `https://api.netlify.com/auth/done`).
 3. Check the Netlify preview address. When you're happy, point the domain at Netlify in Namecheap DNS. Leave `careers.` pointing at the career app server.
-4. Recreate any WordPress pages or posts worth keeping. Export them via WordPress → Tools → Export and give the file to Claude Code.
+4. **Daily rebuild for new YouTube videos:** Project configuration → Build & deploy → Build hooks → Add build hook (name it "Daily rebuild", branch main) and copy its link. Then Project configuration → Environment variables → Add a variable: key `BUILD_HOOK_URL`, value = that link. `netlify/functions/daily-rebuild.mjs` then rebuilds the site once a day, so the latest videos on For job seekers stay current. Without it, videos update whenever anything else changes.
+5. Recreate any WordPress pages or posts worth keeping. Export them via WordPress → Tools → Export and give the file to Claude Code.
 
 WooCommerce goes away. The Employment Accelerator is off the site for now (Banks, 2026-10-24).

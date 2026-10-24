@@ -16,7 +16,7 @@ const latest = (await publishedPosts()).slice(0, 3);
         <p class="lead">A community of 3,000+ Black professionals and skilled newcomers, with the training to get you ready.</p>
         <div class="actions">
           <a class="btn" href={site.careerApp}>Try the free career app</a>
-          <a class="btn ghost" href="/programs/">Programs & Pricing</a>
+          <a class="btn ghost" href="/resources/">For job seekers</a>
         </div>
       </div>
       <img src="/images/mark.png" alt="" class="hero-mark" width="401" height="520" />
@@ -62,9 +62,9 @@ const latest = (await publishedPosts()).slice(0, 3);
   {latest.length > 0 && (
     <section class="section">
       <div class="wrap">
-        <h2>Resources</h2>
+        <h2>Guides for job seekers</h2>
         <div class="grid">{latest.map((post) => <PostCard post={post} />)}</div>
-        <div class="actions"><a class="btn ghost" href="/resources/">All resources</a></div>
+        <div class="actions"><a class="btn ghost" href="/resources/">More for job seekers</a></div>
       </div>
     </section>
   )}

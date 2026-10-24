@@ -1,4 +1,4 @@
-// Blog posts and programs are plain Markdown files, written in the editor at /admin
+// Blog posts are plain Markdown files, written in the editor at /admin
 // (public/admin/config.yml mirrors these fields) or by hand.
 import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
@@ -17,15 +17,4 @@ const posts = defineCollection({
   }),
 });
 
-const programs = defineCollection({
-  loader: glob({ pattern: '**/*.md', base: './src/content/programs' }),
-  schema: z.object({
-    name: z.string(),
-    price: z.string(),
-    order: z.number().default(10),
-    buttonLabel: z.string().default('Ask us about it'),
-    buttonUrl: z.string().optional(),
-  }),
-});
-
-export const collections = { posts, programs };
+export const collections = { posts };
