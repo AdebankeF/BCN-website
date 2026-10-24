@@ -1,0 +1,42 @@
+# BCN website: project context for Claude
+
+The public website for **Black Catalyst Network (BCN)**, blackcatalystnetwork.ca. Astro static site with a Decap CMS blog editor at `/admin` (README has the details). Moved out of the main BCN repo on 2026-10-24 so blog editing never needs access to BCN's business files.
+
+**The main repo, `AdebankeF/BCN`, is the source of truth.** Its CLAUDE.md and `context/BCN_MASTER.md` hold every BCN decision. This file repeats only what the website needs. If the two ever disagree, the main repo wins: fix this file to match.
+
+## Who decides
+- Founder: Adebanke "Banks" Falade, the sole founder. **Banks makes the final call on every decision.** Raise a concern once, then follow her decision.
+- Make targeted edits, not rewrites. Flag conflicts and let Banks decide.
+
+## Locked public facts (`npm test` enforces most of them)
+- Community size: **3,000+**, never 5,000+. No other stat goes public until Banks confirms it, and never invent figures. Banks cleared the intake-survey percentages for public use; the community-group figures stay internal.
+- The only certification is **BEBC #B8001** (Black Entrepreneurs and Businesses of Canada Society). Every footer shows the BEBC emblem with #B8001. Buy Social Canada was removed; never claim it.
+- NCL timeline: co-hosted by Banks, Tunde, and Lami, "later joined by Joel" (his date goes in the sentence only). Tunde, Lami and Joel are NCL co-hosts, **not** BCN co-founders. Olamide is always "Lami" in public.
+- Mission (locked 2026-05-03): "Black Catalyst Network helps Black professionals and skilled newcomers land meaningful work in Canada faster. The job market wasn't built for newcomers, and referrals only work when candidates are ready. We close that gap — through pre-arrival preparation, post-arrival training, and a community of insiders willing to refer."
+- BCN is national; Calgary is where it's incorporated, not the market.
+- **BCN Talent:** pre-screened candidates (an in-house HR person screens them), a flat fee paid by the employer on hire (amount not set: say "Contact us for pricing", never a number), candidates never pay. "Placed candidates come with a 90-day replacement guarantee."
+- **Community referrals:** "Community referrals, no vouching, no guarantees." Never mix this with the BCN Talent wording.
+- No employment agency licence number is held yet; never claim one. Never claim immigration or sponsorship help.
+- Booking uses Google Calendar Appointment Schedules, not Calendly.
+- Keep the admin phone off the website. Never publish WhatsApp messages, employer names from the groups, salaries or member emails, and say "sector community groups", not WhatsApp.
+- Never mention Western Financial Group.
+- Referrals are one route among several (events, interview prep, resumes, the career app). Never suggest people can't get a job without one.
+
+## Offers
+- **Parked (Banks, 2026-10-24):** the Employment Accelerator, the Pre-Arrival track and Mentor Conversations. Keep them off the site until Banks brings them back. Their old copy is in the main repo's `context/parked_offers.md`.
+- Free offers on the site: the career app (careers.blackcatalystnetwork.ca), the free resume template and webinars.
+- Mentors haven't agreed to anything public, so don't name mentors as an offer.
+
+## Look and brand
+- Same look as the career app: Outfit headings, Archivo body, white header with a green pill button, navy footer with the white logo (`public/images/logo-white.png`) and the BEBC emblem. Change both together; the app's footer is in the main repo at `app/bcn_career/templates/base.html`.
+- Palette: #0579ac blue · #032742 navy · #65bc46 light green · #1f7b44 dark green · #75441b brown · #f2af32 gold. Brand files live in the main repo's `brand/`.
+- Clear screens: no taglines, helper text or secondary labels; fix the layout instead.
+- Social links (Banks, 2026-10-24) are in `src/site.config.ts`. The X handle `blackcatalystIn` is intentional: the handle without "In" was taken.
+- Nav is still an open question for Banks (5 flat items for now).
+
+## Working rules
+- Run `npm test` before every merge. It builds the site and checks the rules above. When a rule is added in the main repo, add it to `tests/site.test.mjs` too.
+- Astro and its plugins are pinned exactly (`.npmrc` has `save-exact`). Upgrade on purpose, run `npm test`, then merge. Needs Node 22.23.4+ (Node 24 works).
+- **Always merge your own pull requests into `main` without asking Banks first.** Open the PR, then merge it straight away.
+- **Never deploy.** Banks connects Netlify herself; merging to `main` is where your work stops.
+- Blog posts come from Banks through `/admin` and land as commits on `main`. Don't rewrite her posts without being asked.
