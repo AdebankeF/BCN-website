@@ -6,7 +6,7 @@ import { site } from '../../site.config';
 export async function GET(context: APIContext) {
   const posts = await publishedPosts();
   return rss({
-    title: `${site.name} Resources`,
+    title: `${site.name}: guides for job seekers`,
     description: 'Guides for Black professionals and skilled newcomers building a career in Canada.',
     site: context.site ?? site.url,
     items: posts.map((post) => ({

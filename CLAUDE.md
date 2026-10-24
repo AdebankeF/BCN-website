@@ -22,6 +22,13 @@ The public website for **Black Catalyst Network (BCN)**, blackcatalystnetwork.ca
 - Never mention Western Financial Group.
 - Referrals are one route among several (events, interview prep, resumes, the career app). Never suggest people can't get a job without one.
 
+## Pages (Banks, 2026-10-24)
+- The site is aimed at employers first. Menu: For employers · For job seekers · Our story · Contact, plus the "Career app" button.
+- No Programs & Pricing page: with the paid offers parked it had nothing paid to show. Its free tools (career app, resume template, webinars) are on For job seekers.
+- For job seekers (`/resources/`, the old Resources page; the address stays so post links keep working) holds the free tools, the latest YouTube videos and the guides (the blog).
+- **Capitalisation matches the career app: sentence case** for the menu, page titles, headings and buttons; names keep their capitals (BCN Talent, Readiness Gap, Canada). `npm test` checks it.
+- **Latest YouTube videos** come from the channel's public feed at build time (`src/lib/youtube.mjs`). If YouTube can't be reached the page shows only the "Watch on YouTube" link, never an error. `netlify/functions/daily-rebuild.mjs` rebuilds daily once `BUILD_HOOK_URL` is set in Netlify (README step 4).
+
 ## Offers
 - **Parked (Banks, 2026-10-24):** the Employment Accelerator, the Pre-Arrival track and Mentor Conversations. Keep them off the site until Banks brings them back. Their old copy is in the main repo's `context/parked_offers.md`.
 - Free offers on the site: the career app (careers.blackcatalystnetwork.ca), the free resume template and webinars.
@@ -32,7 +39,6 @@ The public website for **Black Catalyst Network (BCN)**, blackcatalystnetwork.ca
 - Palette: #0579ac blue · #032742 navy · #65bc46 light green · #1f7b44 dark green · #75441b brown · #f2af32 gold. Brand files live in the main repo's `brand/`.
 - Clear screens: no taglines, helper text or secondary labels; fix the layout instead.
 - Social links (Banks, 2026-10-24) are in `src/site.config.ts`. The X handle `blackcatalystIn` is intentional: the handle without "In" was taken.
-- Nav is still an open question for Banks (5 flat items for now).
 
 ## Working rules
 - Run `npm test` before every merge. It builds the site and checks the rules above. When a rule is added in the main repo, add it to `tests/site.test.mjs` too.

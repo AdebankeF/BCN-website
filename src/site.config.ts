@@ -23,10 +23,9 @@ export const site = {
 };
 
 export const nav = [
-  { href: '/our-story/', label: 'Our Story' },
-  { href: '/programs/', label: 'Programs & Pricing' },
-  { href: '/employers/', label: 'For Employers' },
-  { href: '/resources/', label: 'Resources' },
+  { href: '/employers/', label: 'For employers' },
+  { href: '/resources/', label: 'For job seekers' },
+  { href: '/our-story/', label: 'Our story' },
   { href: '/contact/', label: 'Contact' },
 ];
 
