@@ -1,6 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import { site, mailto } from '../site.config';
+import { site, mailto, talentRoles } from '../site.config';
 // BCN Talent and community referrals are two different promises. Keep them in
 // separate sections and never mix the guarantee wording (BCN CLAUDE.md, locked 2026-10-07).
 ---
@@ -34,10 +34,7 @@ import { site, mailto } from '../site.config';
       </div>
       <h3 class="roles-title">Roles we fill</h3>
       <ul class="roles">
-        <li>Bookkeepers and accounting technicians</li>
-        <li>Office administrators and office managers</li>
-        <li>Architecture and engineering project managers and coordinators</li>
-        <li>Architectural designers and technologists</li>
+        {talentRoles.map((r) => <li>{r}</li>)}
       </ul>
       <div class="actions">
         <a class="btn" href={mailto('BCN Talent: hiring')}>Contact us for pricing</a>
