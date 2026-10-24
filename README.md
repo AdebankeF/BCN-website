@@ -27,6 +27,9 @@ To try the editor locally, run `npx decap-server` next to `npm run dev` and open
 
 `npm test` fails the build if a page shows the admin phone, "5,000", Buy Social, Calendly, WhatsApp, co-founder wording, "Olamide", Western Financial, a licence number, sponsorship claims or a BCN Talent fee amount. It also fails if the 90-day guarantee shows up anywhere except the BCN Talent section, or if any internal link is broken. Add a rule to `tests/site.test.mjs` whenever CLAUDE.md gains one.
 
+## Capability statement
+`public/downloads/BCN-capability-statement.pdf` is linked from For employers. Its source is `capability-statement/index.html` (one Letter page). To update it, edit the HTML and ask Claude Code to regenerate the PDF (it renders the page with Playwright). `npm test` checks the source against the same rules as the site: no phone number, no DEI or equity claims, no unconfirmed figures.
+
 ## Going live (Banks, one-time setup)
 1. In Netlify, add a new site from the `AdebankeF/BCN-website` GitHub repo. `netlify.toml` covers the rest.
 2. Turn on the editor's login: Netlify → Site configuration → Access & security → OAuth → Install provider → GitHub (with a GitHub OAuth app whose callback is `https://api.netlify.com/auth/done`).

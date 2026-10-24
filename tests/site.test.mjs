@@ -130,3 +130,13 @@ test('the job seekers page always links to the YouTube channel', () => {
   const page = readFileSync(join(dist, 'resources/index.html'), 'utf8');
   assert.match(page, /href="https:\/\/www\.youtube\.com\/@BlackCatalystNetwork"/);
 });
+
+test('the capability statement is published and follows the locked rules', () => {
+  assert.ok(existsSync(join(dist, 'downloads/BCN-capability-statement.pdf')), 'PDF missing from public/downloads');
+  const employers = readFileSync(join(dist, 'employers/index.html'), 'utf8');
+  assert.match(employers, /href="\/downloads\/BCN-capability-statement\.pdf"/);
+  const source = text(readFileSync(new URL('../capability-statement/index.html', import.meta.url), 'utf8'));
+  for (const [pattern, why] of banned) assert.doesNotMatch(source, pattern, `capability statement: ${why}`);
+  assert.doesNotMatch(source, /gmail/i, 'capability statement: use info@blackcatalystnetwork.ca');
+  assert.match(source, /Placed candidates come with a 90-day replacement guarantee\./);
+});
