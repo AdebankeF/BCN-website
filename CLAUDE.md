@@ -23,7 +23,7 @@ The public website for **Black Catalyst Network (BCN)**, blackcatalystnetwork.ca
 - Referrals are one route among several (events, interview prep, resumes, the career app). Never suggest people can't get a job without one.
 
 ## Pages (Banks, 2026-10-24)
-- The site is aimed at employers first. The home page leads with hiring through BCN Talent (pre-screened candidates, flat fee on hire, BEBC certification, roles we fill) and sends job seekers to For job seekers. Menu: For employers · For job seekers · Our story · Contact, plus the "Career app" button.
+- The site is aimed at employers first. The home page leads with hiring through BCN Talent (pre-screened candidates, flat fee on hire, BEBC certification, roles we fill) and sends job seekers to For job seekers. "Roles we fill" names broad fields (`talentFields` in `src/site.config.ts`), never a fixed list of job titles, so BCN isn't boxed in (Banks, 2026-10-24); the Alberta test-run roles stay an outreach focus only. Menu: For employers · For job seekers · Our story · Contact, plus the "Career app" button.
 - No Programs & Pricing page: with the paid offers parked it had nothing paid to show. Its free tools (career app, resume template, webinars) are on For job seekers.
 - For job seekers (`/resources/`, the old Resources page; the address stays so post links keep working) holds the free tools, the latest YouTube videos and the guides (the blog).
 - **Capitalisation matches the career app: sentence case** for the menu, page titles, headings and buttons; names keep their capitals (BCN Talent, Readiness Gap, Canada). `npm test` checks it.
