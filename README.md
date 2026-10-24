@@ -34,7 +34,7 @@ To try the editor locally, run `npx decap-server` next to `npm run dev` and open
 1. In Netlify, add a new site from the `AdebankeF/BCN-website` GitHub repo. `netlify.toml` covers the rest.
 2. Turn on the editor's login: Netlify → Site configuration → Access & security → OAuth → Install provider → GitHub (with a GitHub OAuth app whose callback is `https://api.netlify.com/auth/done`).
 3. Check the Netlify preview address. When you're happy, point the domain at Netlify in Namecheap DNS. Leave `careers.` pointing at the career app server.
-4. **Daily rebuild for new YouTube videos:** Project configuration → Build & deploy → Build hooks → Add build hook (name it "Daily rebuild", branch main) and copy its link. Then Project configuration → Environment variables → Add a variable: key `BUILD_HOOK_URL`, value = that link. `netlify/functions/daily-rebuild.mjs` then rebuilds the site once a day, so the latest videos on For job seekers stay current. Without it, videos update whenever anything else changes.
+4. **Weekly rebuild for new YouTube videos:** Project configuration → Build & deploy → Build hooks → Add build hook (name it "Weekly rebuild", branch main) and copy its link. Then Project configuration → Environment variables → Add a variable: key `BUILD_HOOK_URL`, value = that link. `netlify/functions/weekly-rebuild.mjs` then rebuilds the site every Monday, so the latest videos on For job seekers stay current. Without it, videos update whenever anything else changes.
 5. Recreate any WordPress pages or posts worth keeping. Export them via WordPress → Tools → Export and give the file to Claude Code.
 
 WooCommerce goes away. The Employment Accelerator is off the site for now (Banks, 2026-10-24).

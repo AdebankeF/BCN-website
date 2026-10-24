@@ -28,7 +28,7 @@ The public website for **Black Catalyst Network (BCN)**, blackcatalystnetwork.ca
 - No Programs & Pricing page: with the paid offers parked it had nothing paid to show. Its free tools (career app, resume template, webinars) are on For job seekers.
 - For job seekers (`/resources/`, the old Resources page; the address stays so post links keep working) holds the free tools, the latest YouTube videos and the guides (the blog).
 - **Capitalisation matches the career app: sentence case** for the menu, page titles, headings and buttons; names keep their capitals (BCN Talent, Readiness Gap, Canada). `npm test` checks it.
-- **Latest YouTube videos** come from the channel's public feed at build time (`src/lib/youtube.mjs`). If YouTube can't be reached the page shows only the "Watch on YouTube" link, never an error. `netlify/functions/daily-rebuild.mjs` rebuilds daily once `BUILD_HOOK_URL` is set in Netlify (README step 4).
+- **Latest YouTube videos** come from the channel's public feed at build time (`src/lib/youtube.mjs`). If YouTube can't be reached the page shows only the "Watch on YouTube" link, never an error. `netlify/functions/weekly-rebuild.mjs` rebuilds every Monday once `BUILD_HOOK_URL` is set in Netlify (README step 4). Weekly, never daily: see Netlify credits below.
 
 ## Offers
 - **Parked (Banks, 2026-10-24):** the Employment Accelerator, the Pre-Arrival track and Mentor Conversations. Keep them off the site until Banks brings them back. Their old copy is in the main repo's `context/parked_offers.md`.
@@ -60,6 +60,7 @@ The public website for **Black Catalyst Network (BCN)**, blackcatalystnetwork.ca
 - Social links (Banks, 2026-10-24) are in `src/site.config.ts`. The X handle `blackcatalystIn` is intentional: the handle without "In" was taken.
 
 ## Working rules
+- **Netlify credits (free plan, 2026-10-24):** every successful production deploy (each merge to `main`, each blog post published from `/admin`, each scheduled rebuild) costs 15 of 300 credits a month, so about 20 live updates a month; deploy previews are free. **Batch website work into one PR per session**, never one PR per small change, and say in the PR how many deploys it saves. Don't add scheduled builds more often than weekly.
 - Run `npm test` before every merge. It builds the site and checks the rules above. When a rule is added in the main repo, add it to `tests/site.test.mjs` too.
 - Astro and its plugins are pinned exactly (`.npmrc` has `save-exact`). Upgrade on purpose, run `npm test`, then merge. Needs Node 22.23.4+ (Node 24 works).
 - **Always merge your own pull requests into `main` without asking Banks first.** Open the PR, then merge it straight away.
