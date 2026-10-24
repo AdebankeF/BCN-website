@@ -49,9 +49,9 @@ The public website for **Black Catalyst Network (BCN)**, blackcatalystnetwork.ca
 - After launch: submit the sitemap in Google Search Console and Bing Webmaster Tools, and link the site from BCN's Google Business Profile.
 
 ## Member stories (Banks, 2026-10-24)
-- On For job seekers only (not the app, not the employer pages). Source: the "Job Testimonial Form (Responses)" sheet in Banks's Drive; `src/stories.ts` notes each story's sheet row.
-- Use only people who answered "Yes", "Yes with my name" or "Yes but anonymously" to public sharing; never "Maybe" or "No". Show the role only, unless they chose "Yes with my name".
-- Trim with "…", never reword. Remove employer names, helpers' and coaches' names (they didn't consent), wages, profanity and immigration stories. Keep a mix of routes so referrals read as one route among several. `npm test` checks the obvious ones.
+- On For job seekers only (not the app, not the employer pages): six shown, the rest behind "More member stories". Source: the "Job Testimonial Form (Responses)" sheet in Banks's Drive; `src/stories.ts` notes each story's sheet row.
+- Banks told members she would use their stories: every "Yes" and "Maybe" answer is included. "No" answers stay out (Banks confirmed). **No names at all**, not members and not the helpers or coaches they thank: shown by role only.
+- Trim with "…" and use [bracketed] stand-ins for names; never reword otherwise. Remove employer names, wages, profanity, WhatsApp, Western Financial and immigration stories. Keep a mix of routes so referrals read as one route among several. `npm test` checks names, employers and the excluded rows.
 
 ## Look and brand
 - Same look as the career app: Outfit headings, Archivo body, white header with a green pill button, navy footer with the white logo (`public/images/logo-white.png`) and the BEBC emblem. Change both together; the app's footer is in the main repo at `app/bcn_career/templates/base.html`.

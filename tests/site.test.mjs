@@ -184,11 +184,21 @@ test('every percentage on the site is a survey figure and says so', () => {
   }
 });
 
-test('member stories only name employers or people who consented', async () => {
+test('member stories carry no names, employers or off-rule content', async () => {
   const { stories } = await import('../src/stories.ts');
   for (const s of stories) {
     assert.doesNotMatch(s.quote, /clio|scotia|\bCRA\b|transcom|western|\$\s?\d|whatsapp|permanent resident/i, `story row ${s.row}`);
+    // No names at all (Banks, 2026-10-24): not members, not the helpers and coaches they thank
+    assert.doesNotMatch(s.quote, /\b(Banks|Banke|Joel|Timi|Tim|Daby|Judith|Lammy|Lami|Jonas|Rukevwe|Sandra|Nwadike|Isioma|Virginia|Uche|Akinbinu|Government of Canada|JVS|Yoodli)\b/, `story row ${s.row} names someone`);
+    assert.ok(!('name' in s), `story row ${s.row} has a name field`);
     assert.ok(s.quote.length < 400, `story row ${s.row} is too long for a card`);
   }
+});
+
+test('member stories leave out the No answers and off-rule rows', async () => {
+  const { stories } = await import('../src/stories.ts');
+  const rows = stories.map((s) => s.row);
+  for (const r of [8, 12, 18, 11, 28, 30]) assert.ok(!rows.includes(r), `row ${r} must stay out`);
+  assert.equal(new Set(rows).size, rows.length, 'a story appears twice');
 });
 
