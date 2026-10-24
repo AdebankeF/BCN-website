@@ -1,0 +1,28 @@
+---
+// Visible FAQ plus its FAQPage schema, built from the same list so they always match (src/seo.ts).
+import { faqSchema, ldJson } from '../seo';
+interface Props { title: string; faq: [string, string][] }
+const { title, faq } = Astro.props;
+---
+<h2>{title}</h2>
+<div class="faq">
+  {faq.map(([q, a]) => (
+    <details>
+      <summary><h3>{q}</h3><span aria-hidden="true">+</span></summary>
+      <p>{a}</p>
+    </details>
+  ))}
+</div>
+<script type="application/ld+json" set:html={ldJson(faqSchema(faq))} />
+
+<style>
+  .faq { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); }
+  .faq details { padding: 16px 20px; border-top: 1px solid var(--line); }
+  .faq details:first-child { border-top: 0; }
+  .faq summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary h3 { font-size: 1.05rem; margin: 0; }
+  .faq summary span { color: var(--green-dark); font-size: 1.4rem; line-height: 1; }
+  .faq details[open] summary span { transform: rotate(45deg); }
+  .faq p { margin: 10px 0 0; color: var(--muted); }
+</style>

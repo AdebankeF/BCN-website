@@ -6,6 +6,11 @@ export const site = {
   url: 'https://blackcatalystnetwork.ca',
   email: 'info@blackcatalystnetwork.ca',
   city: 'Calgary, Alberta',
+  // Land acknowledgement, Banks's words (2026-10-24). In every footer, here and in the career app; change both together.
+  landAcknowledgement: [
+    'Black Catalyst Network is based in Calgary, on the ancestral and traditional territory of the Blackfoot Nations of the Siksika, Piikani, and Kainai First Nations; the Îethka Nakoda Wîcastabi First Nations; and the Tsuut’ina First Nation.',
+    'We honour their histories, cultures, and contributions.',
+  ],
   bebc: 'B8001',
   careerApp: 'https://careers.blackcatalystnetwork.ca',
   resumeTemplate: 'https://careers.blackcatalystnetwork.ca/careers/resume-template/',
