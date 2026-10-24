@@ -4,6 +4,7 @@ import PostCard from '../../components/PostCard.astro';
 import Videos from '../../components/Videos.astro';
 import { publishedPosts } from '../../posts';
 import { site, mailto } from '../../site.config';
+import { stories } from '../../stories';
 const posts = await publishedPosts();
 ---
 <Base title="For job seekers" description="Free tools, videos and guides for Black professionals and skilled newcomers building a career in Canada.">
@@ -33,10 +34,24 @@ const posts = await publishedPosts();
     </div>
   </section>
 
+  <section class="section soft">
+    <div class="wrap">
+      <h2>Member stories</h2>
+      <div class="grid stories">
+        {stories.map((s) => (
+          <figure class="card">
+            <blockquote>{s.quote}</blockquote>
+            <figcaption>{s.name ? `${s.name}, ${s.role}` : s.role}</figcaption>
+          </figure>
+        ))}
+      </div>
+    </div>
+  </section>
+
   <Videos />
 
   {posts.length > 0 && (
-    <section class="section soft">
+    <section class="section">
       <div class="wrap">
         <h2>Guides</h2>
         <div class="grid">{posts.map((post) => <PostCard post={post} />)}</div>
@@ -44,3 +59,10 @@ const posts = await publishedPosts();
     </section>
   )}
 </Base>
+
+<style>
+  .stories { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+  .stories figure { margin: 0; }
+  .stories blockquote { margin: 0 0 16px; color: var(--ink); line-height: 1.55; }
+  .stories figcaption { margin-top: auto; font-weight: 600; color: var(--green-dark); font-size: 0.95rem; }
+</style>
