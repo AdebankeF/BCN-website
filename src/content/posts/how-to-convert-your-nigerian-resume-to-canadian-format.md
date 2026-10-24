@@ -1,0 +1,121 @@
+---
+title: How to convert your Nigerian resume to Canadian format
+description: What to remove, how to cut the length, how to translate your experience and how to format for applicant tracking systems.
+date: 2026-08-01
+author: Banks
+draft: false
+---
+Resume formatting is the single most discussed topic in our community. Not because people write bad CVs — most of our members have strong, well-organised documents that worked perfectly well at home. The problem is that a Canadian recruiter reads a resume differently than a Nigerian one, and a document that signals “thorough and credentialed” in Lagos can signal “doesn’t know the market” in Calgary.
+
+This isn’t about starting over. Most of the work is subtraction and translation.
+
+## First, the vocabulary
+In Nigeria, “CV” and “resume” are used interchangeably. In Canada they are two different documents.
+
+A resume is one to two pages, tailored to a specific role, and it’s what almost every job application wants. A CV is a long academic document listing publications and research — used for university, medical, and research posts only.
+
+If a Canadian job posting asks for a CV, it almost always means a resume.
+
+## What to remove
+Nigerian CVs conventionally include personal details that Canadian employers are not permitted to consider in hiring. Including them doesn’t just waste space — it can make a recruiter uncomfortable, because it puts information in front of them that human rights legislation says shouldn’t factor into their decision.
+
+Remove all of these:
+
+- Photograph
+- Date of birth or age
+- Marital status
+- Gender
+- Nationality, state of origin, or local government area
+- Religion
+- Number of children
+- Full home address (city and province only)
+- Referees and their contact details
+
+That last one surprises people. Canadian resumes do not list references, and you don’t need “references available upon request” either — it’s assumed. References come later, when an employer asks.
+
+## Cut the length
+A Nigerian CV of four to six pages is normal. A Canadian resume is one page for early career, two pages maximum for experienced professionals. Three pages is rare and usually a sign the candidate hasn’t prioritised.
+
+This is the hardest part for people with genuine, extensive experience. The instinct is that cutting content means hiding accomplishment. It doesn’t. It means choosing what’s relevant to this role.
+
+Practical rule: your most recent two roles get the most detail. Older roles get one or two lines. Anything more than 10–15 years back can be a single line under “Earlier experience” or dropped entirely.
+
+## Translate your experience
+This is where most of the real work happens, and it’s the part generic advice misses.
+
+Canadian recruiters screen quickly against the language of the job posting. If your resume describes the same work using different words, it reads as a mismatch even when you’re perfectly qualified.
+
+Some common examples:
+
+- “Customer care representative” often maps to Customer Support Specialist or Customer Success Associate
+- “Marketing communications officer” may map to Marketing Coordinator or Communications Specialist
+- “Compliance officer” may map to AML Analyst, KYC Analyst, or Compliance Analyst, depending on what you actually did
+- “Business development” in Nigeria often includes work that Canada splits between Sales and Partnerships
+
+Two important limits on this. First, translate, don’t inflate. Change the wording to match Canadian usage; don’t promote yourself to a title you didn’t hold. That’s a fabrication, and it falls apart at reference check.
+
+Second, keep your actual title if it was formal, and add the Canadian equivalent in brackets or in your summary line. Honesty and clarity can coexist.
+
+## Give context to unfamiliar employers
+A Canadian recruiter may not recognise your former employer, however large it is at home. A single line of context under the company name fixes this:
+
+> **Sterling Solutions Ltd.** — Lagos, Nigeria<br>
+> Financial services firm, 400+ staff, serving retail and SME banking clients
+
+One line. It converts “unknown company” into “mid-size financial services firm,” and the rest of your experience is suddenly legible.
+
+The same applies to NYSC. Rather than assuming it’s understood, describe it functionally — a mandatory one-year national service programme — and then describe the work you actually did, because that’s the part that counts.
+
+## Write achievements, not duties
+Nigerian CVs often list responsibilities. Canadian resumes reward outcomes.
+
+Instead of: *Responsible for handling customer complaints and escalations.*
+
+Write: *Resolved 40+ customer escalations weekly, maintaining a 95% satisfaction rating across a 12-month period.*
+
+Use real numbers you can defend. If you don’t have precise figures, use accurate ranges or scope indicators — team size, volume, budget, region. Never invent a metric. You will be asked about it in the interview, and a number you can’t explain does more damage than no number at all.
+
+## Format for the software before the human
+Most mid-size and large Canadian employers screen applications through an applicant tracking system before a person reads anything. ATS parsers are not sophisticated. They break on design.
+
+- Submit .docx unless the posting specifically asks for PDF
+- Use standard section headings: Professional Summary, Work Experience, Education, Skills
+- No tables, text boxes, columns, or graphics — parsers frequently drop their contents entirely
+- Keep contact details in the body, not in the header or footer, which many parsers ignore
+- Standard fonts: Calibri, Arial, Helvetica, Georgia
+- No photos, logos, or icons
+
+The elaborate two-column template with the skills bar chart looks impressive and often arrives at the recruiter as an empty document.
+
+## Fix the details that signal “local”
+Small things, quickly done:
+
+- Phone number in Canadian format: (403) 555-0123, or +234 with country code if you’re still abroad
+- Location as city and province: Calgary, AB. If you’re not in Canada yet, say so plainly — “Relocating to Toronto, ON, September 2026” is better than an address in Lagos with no explanation
+- Dates in a consistent format, month and year
+- Canadian spelling — colour, centre, labour, organization
+- Currency — convert to CAD or label clearly (₦, USD) so figures aren’t misread
+- LinkedIn URL, customised and current
+
+## Say something about work authorization
+Canadian employers frequently discard international-looking resumes because they assume sponsorship is required, and most small and mid-size employers won’t sponsor.
+
+If you have status, remove the doubt in one line in your summary:
+
+*Permanent Resident, eligible to work anywhere in Canada.*
+
+Or: *Open work permit valid to March 2028.*
+
+If you don’t have status yet, don’t claim otherwise. Be accurate about where you are in the process.
+
+## A note on credential assessment
+Whether you need a WES or other credential evaluation depends entirely on your sector. Regulated professions — engineering, nursing, accounting, teaching — generally do. Many roles in tech, marketing, customer success, and operations do not, and paying for an assessment nobody asked for is a common and expensive mistake.
+
+Check the specific requirements for your target roles before spending the money. If you’ve already had an assessment done, list it under Education.
+
+## The part a resume can’t fix
+An excellent resume gets you past screening. It doesn’t get you hired, and on its own it often doesn’t even get you an interview — because a large share of Canadian roles are filled through referral before or alongside the public posting.
+
+This is the pattern we see constantly in our community: someone applies to forty roles with a weak resume and hears nothing. They rewrite it properly and start getting callbacks. Then they get referred by someone already inside the company, and the process moves in days rather than months.
+
+The resume makes you legible. The referral makes you visible. You need both.

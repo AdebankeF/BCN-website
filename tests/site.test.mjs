@@ -45,7 +45,8 @@ const banned = [
   [/olamide/i, 'Olamide goes by "Lami" in public'],
   [/western ?f(inancial|g)/i, 'never mention Western Financial Group'],
   [/licen[cs]e (no|number|#)/i, 'no licence number is held yet'],
-  [/sponsorship|immigration help/i, 'never claim immigration or sponsorship help'],
+  // Claims only: guides may explain work permits and why employers ask about sponsorship
+  [/sponsorship (help|support|assistance|services)|help (you )?(with )?(your )?(sponsorship|immigration)|immigration (help|support|assistance|services)/i, 'never claim immigration or sponsorship help'],
   [/\$\s?\d[\d,]*\s*(CAD|fee)/i, 'BCN Talent fee amount is not set'],
   [/accelerator/i, 'the Employment Accelerator is off the site (Banks, 2026-10-24)'],
   [/mentor conversations/i, 'the mentors did not agree to Mentor Conversations (Banks, 2026-10-24)'],
@@ -100,6 +101,14 @@ test('every footer shows the BEBC emblem and #B8001 (Banks, 2026-10-24)', () => 
   }
 });
 
+test('every footer carries the land acknowledgement (Banks, 2026-10-24)', () => {
+  for (const { path, html } of pages) {
+    const footer = html.slice(html.indexOf('<footer'));
+    assert.match(footer, /Siksika, Piikani, and Kainai First Nations/, `${path}: no land acknowledgement in the footer`);
+    assert.match(footer, /Tsuut’ina First Nation/, `${path}: land acknowledgement incomplete`);
+  }
+});
+
 // Same capitalisation as the career app (Banks, 2026-10-24): sentence case, names keep their capitals.
 const NAMES = /^(BCN|Talent|Canada|Canadian|Readiness|Gap|Black|Catalyst|Network|YouTube|ATS|I|Nigeria|Nigerian|Alberta|AAA|CACB|ExAC|BEFA|CERB|NCL|BEBC)$/;
 test('headings and menu use sentence case, like the career app', () => {
@@ -107,7 +116,7 @@ test('headings and menu use sentence case, like the career app', () => {
     const texts = [...html.matchAll(/<(h[1-3])[^>]*>([\s\S]*?)<\/\1>/g)].map((m) => m[2])
       .concat([...html.matchAll(/<nav[^>]*>([\s\S]*?)<\/nav>/g)].flatMap((m) => [...m[1].matchAll(/<a [^>]*>([^<]+)<\/a>/g)].map((a) => a[1])));
     for (const raw of texts) {
-      const words = text(raw).trim().split(/\s+/).slice(1);
+      const words = text(raw).trim().replace(/^\d+\.\s*/, '').split(/\s+/).slice(1); // "1. Master the…": the number isn't the first word
       for (const w of words) {
         const clean = w.replace(/[^\w'-]/g, '');
         if (/^[A-Z][a-z]/.test(clean)) assert.match(clean, NAMES, `${path}: "${text(raw).trim()}" should be sentence case`);
@@ -175,8 +184,9 @@ test('robots.txt, llms.txt and the share image are published', () => {
   assert.ok(existsSync(join(dist, 'images/social.png')));
 });
 
+// Guides are exempt: their percentages are writing examples ("a 95% satisfaction rating"), not BCN figures
 test('every percentage on the site is a survey figure and says so', () => {
-  for (const { path, html } of pages) {
+  for (const { path, html } of pages.filter((p) => !/^resources\/[^/]+\//.test(p.path))) {
     const body = text(html);
     for (const m of body.matchAll(/[^.]*\d+\s?%[^.]*\./g)) {
       assert.match(m[0], /surveyed/, `${path}: "${m[0].trim()}" needs "of the newer members we surveyed"`);
