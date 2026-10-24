@@ -1,4 +1,6 @@
-// Rebuilds the site once a day so new YouTube videos appear without anyone pushing a change.
+// Rebuilds the site once a week (Mondays) so new YouTube videos appear without anyone pushing a change.
+// Weekly, not daily: each production deploy costs 15 of the free plan's 300 monthly Netlify credits
+// (daily would be ~450 a month; weekly is ~60).
 // Needs BUILD_HOOK_URL in Netlify's environment variables (a build hook from Project configuration → Build & deploy).
 export default async () => {
   const hook = process.env.BUILD_HOOK_URL;
@@ -7,4 +9,4 @@ export default async () => {
   return new Response(`Rebuild requested: ${res.status}`);
 };
 
-export const config = { schedule: '@daily' };
+export const config = { schedule: '0 13 * * 1' }; // Mondays 13:00 UTC (morning in Canada)
