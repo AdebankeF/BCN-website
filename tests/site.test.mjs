@@ -141,3 +141,36 @@ test('the capability statement is published and follows the locked rules', () =>
   assert.doesNotMatch(source, /gmail/i, 'capability statement: use info@blackcatalystnetwork.ca');
   assert.match(source, /Placed candidates come with a 90-day replacement guarantee\./);
 });
+
+// SEO / answer engines (2026-10-24)
+const ldBlocks = (html) =>
+  [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((m) => JSON.parse(m[1]));
+
+test('every page carries Organization data with only confirmed profiles', async () => {
+  const { site } = await import('../src/site.config.ts').catch(() => ({ site: null }));
+  for (const { path, html } of pages) {
+    const org = ldBlocks(html).find((b) => b['@type'] === 'Organization');
+    assert.ok(org, `${path}: no Organization schema`);
+    assert.equal(org.name, 'Black Catalyst Network');
+    assert.equal(org.email, 'info@blackcatalystnetwork.ca');
+    if (site) assert.deepEqual(org.sameAs, Object.values(site.social).filter(Boolean));
+  }
+});
+
+test('the employer FAQ schema matches the visible questions', () => {
+  const html = readFileSync(join(dist, 'employers/index.html'), 'utf8');
+  const faq = ldBlocks(html).find((b) => b['@type'] === 'FAQPage');
+  assert.ok(faq, 'no FAQPage schema on /employers/');
+  const visible = text(html);
+  for (const q of faq.mainEntity) {
+    assert.ok(visible.includes(q.name), `question not visible: ${q.name}`);
+    assert.ok(visible.includes(q.acceptedAnswer.text), `answer not visible: ${q.name}`);
+  }
+});
+
+test('robots.txt, llms.txt and the share image are published', () => {
+  assert.match(readFileSync(join(dist, 'robots.txt'), 'utf8'), /Sitemap: https:\/\/blackcatalystnetwork\.ca\/sitemap-index\.xml/);
+  const llms = readFileSync(join(dist, 'llms.txt'), 'utf8');
+  for (const [pattern, why] of banned) assert.doesNotMatch(llms, pattern, `llms.txt: ${why}`);
+  assert.ok(existsSync(join(dist, 'images/social.png')));
+});

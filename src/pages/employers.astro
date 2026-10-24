@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import { site, mailto, talentFields } from '../site.config';
+import { employerFaq, faqSchema, ldJson } from '../seo';
 // BCN Talent and community referrals are two different promises. Keep them in
 // separate sections and never mix the guarantee wording (BCN CLAUDE.md, locked 2026-10-07).
 ---
@@ -53,6 +54,21 @@ import { site, mailto, talentFields } from '../site.config';
 
   <section class="section soft">
     <div class="wrap narrow">
+      <h2>Questions employers ask</h2>
+      <div class="faq">
+        {employerFaq.map(([q, a]) => (
+          <details>
+            <summary><h3>{q}</h3><span aria-hidden="true">+</span></summary>
+            <p>{a}</p>
+          </details>
+        ))}
+      </div>
+      <script type="application/ld+json" set:html={ldJson(faqSchema(employerFaq))} />
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap narrow">
       <h2>Community referrals</h2>
       <p>Share an open role with the BCN community and members can refer people they know. Community referrals, no vouching, no guarantees.</p>
       <div class="actions"><a class="btn ghost" href={mailto('Share a role with the BCN community')}>Share a role</a></div>
@@ -63,4 +79,13 @@ import { site, mailto, talentFields } from '../site.config';
 <style>
   .roles-title { margin-top: 40px; }
   .fields { max-width: 760px; font-size: 1.125rem; }
+  .faq { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); }
+  .faq details { padding: 16px 20px; border-top: 1px solid var(--line); }
+  .faq details:first-child { border-top: 0; }
+  .faq summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary h3 { font-size: 1.05rem; margin: 0; }
+  .faq summary span { color: var(--green-dark); font-size: 1.4rem; line-height: 1; }
+  .faq details[open] summary span { transform: rotate(45deg); }
+  .faq p { margin: 10px 0 0; color: var(--muted); }
 </style>
