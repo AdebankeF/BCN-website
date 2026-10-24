@@ -22,6 +22,14 @@ export const site = {
   },
 };
 
+// Roles BCN Talent fills (BCN CLAUDE.md: Alberta target roles and architecture)
+export const talentRoles = [
+  'Bookkeepers and accounting technicians',
+  'Office administrators and office managers',
+  'Architecture and engineering project managers and coordinators',
+  'Architectural designers and technologists',
+];
+
 export const nav = [
   { href: '/employers/', label: 'For employers' },
   { href: '/resources/', label: 'For job seekers' },
