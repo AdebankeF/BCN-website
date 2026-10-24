@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+ <title>Black Catalyst Network</title>
+ <entry>
+  <id>yt:video:aaaaaaaaaaa</id>
+  <yt:videoId>aaaaaaaaaaa</yt:videoId>
+  <title>AML &amp; compliance careers in Canada</title>
+  <published>2026-10-20T15:00:00+00:00</published>
+ </entry>
+ <entry>
+  <id>yt:video:bbbbbbbbbbb</id>
+  <yt:videoId>bbbbbbbbbbb</yt:videoId>
+  <title>Writing a resume that &quot;hiring software&quot; can read</title>
+  <published>2026-10-10T15:00:00+00:00</published>
+ </entry>
+ <entry>
+  <id>yt:video:ccccccccccc</id>
+  <yt:videoId>ccccccccccc</yt:videoId>
+  <title>Third video</title>
+  <published>2026-10-01T15:00:00+00:00</published>
+ </entry>
+ <entry>
+  <id>yt:video:ddddddddddd</id>
+  <yt:videoId>ddddddddddd</yt:videoId>
+  <title>Fourth video</title>
+  <published>2026-09-20T15:00:00+00:00</published>
+ </entry>
+</feed>
