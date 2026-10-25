@@ -39,4 +39,13 @@ collections:
       - { name: image, label: Cover image, widget: image, required: false }
       - { name: imageAlt, label: Cover image description, widget: string, required: false }
       - { name: draft, label: Hide from the site, widget: boolean, default: false }
+      - name: faq
+        label: Quick answers
+        label_singular: Question
+        widget: list
+        required: false
+        hint: 'Optional. Short questions people search for, each with a two or three sentence answer. Shown at the end of the post and used by Google and AI answer tools.'
+        fields:
+          - { name: q, label: Question, widget: string }
+          - { name: a, label: Answer, widget: text }
       - { name: body, label: Post, widget: markdown }
