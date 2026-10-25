@@ -100,6 +100,7 @@ test('every footer shows the BEBC emblem and #B8001 (Banks, 2026-10-24)', () => 
     assert.match(footer, /images\/bebc-emblem\.png/, `${path}: no BEBC emblem in the footer`);
     assert.match(footer, /#B8001/, `${path}: no #B8001 in the footer`);
     assert.match(footer, /href="https:\/\/maps\.app\.goo\.gl\/wp2SWk2LcFS8ABYY7"/, `${path}: no Google review link in the footer`);
+    assert.match(footer, /href="https:\/\/forms\.gle\/svaFpCjj4Ar6eRz27"/, `${path}: no testimonial form link in the footer`);
   }
 });
 
