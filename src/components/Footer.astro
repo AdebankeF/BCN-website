@@ -28,6 +28,7 @@ const names: Record<string, string> = { linkedin: 'LinkedIn', facebook: 'Faceboo
       <a href={`mailto:${site.email}`}>{site.email}</a>
       <span>{site.city}</span>
       {site.newsletterUrl && <a href={site.newsletterUrl}>Newsletter</a>}
+      {site.storyFormUrl && <a href={site.storyFormUrl}>Share your story</a>}
       {site.googleReviewUrl && <a href={site.googleReviewUrl}>Review us on Google</a>}
       {socials.map(([k, url]) => <a href={url}>{names[k]}</a>)}
     </div>

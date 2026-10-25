@@ -20,6 +20,8 @@ export const site = {
 
   // TODO(Banks): paste these in when ready.
   bookingUrl: 'https://calendar.app.google/YTeGdb58SaM6V5qJ6', // Google Calendar Appointment Schedule (Banks, 2026-10-24)
+  // Job Testimonial Google Form (Banks, 2026-10-25). Same link as STORY_FORM_URL in the career app.
+  storyFormUrl: 'https://forms.gle/svaFpCjj4Ar6eRz27',
   // Google Business Profile, for reviews (Banks, 2026-10-25). Same link as GOOGLE_REVIEW_URL in the career app.
   googleReviewUrl: 'https://maps.app.goo.gl/wp2SWk2LcFS8ABYY7',
   newsletterUrl: 'https://black-catalyst-network.kit.com/95470e8d03', // Kit sign-up form (Banks, 2026-10-24; Kit for now)

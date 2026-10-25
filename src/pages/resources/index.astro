@@ -62,6 +62,10 @@ const posts = await publishedPosts();
           </div>
         </details>
       )}
+      <div class="share">
+        <a class="btn" href={site.storyFormUrl}>Share your story</a>
+        <a class="btn ghost" href={site.googleReviewUrl}>Review us on Google</a>
+      </div>
     </div>
   </section>
 
@@ -84,6 +88,7 @@ const posts = await publishedPosts();
 </Base>
 
 <style>
+  .share { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
   .stories { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
   .stories figure { margin: 0; }
   .more-stories { margin-top: 24px; }
