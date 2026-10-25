@@ -52,7 +52,7 @@ The public website for **Black Catalyst Network (BCN)**, blackcatalystnetwork.ca
 ## Member stories (Banks, 2026-10-24)
 - New stories come in through the testimonial form (`storyFormUrl`, Banks 2026-10-25): "Share your story" under the stories and in every footer, next to "Review us on Google" (`googleReviewUrl`).
 - On For job seekers only (not the app, not the employer pages): six shown, the rest behind "More member stories". Source: the "Job Testimonial Form (Responses)" sheet in Banks's Drive; `src/stories.ts` notes each story's sheet row.
-- Banks told members she would use their stories: every "Yes" and "Maybe" answer is included. "No" answers stay out (Banks confirmed). **No names at all**, not members and not the helpers or coaches they thank: shown by role only.
+- Banks told members she would use their stories: every "Yes" and "Maybe" answer is included. "No" answers stay out (Banks confirmed). New form answers (2026-10-25): "Yes, by role only" and "Yes, with my first name" can be included (still no names); "No, it's just for the BCN team" stays out. **No names at all**, not members and not the helpers or coaches they thank: shown by role only.
 - Trim with "…" and use [bracketed] stand-ins for names; never reword otherwise. Remove employer names, wages, profanity, WhatsApp, Western Financial and immigration stories. Keep a mix of routes so referrals read as one route among several. `npm test` checks names, employers and the excluded rows.
 
 ## Look and brand
