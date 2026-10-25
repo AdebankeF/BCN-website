@@ -5,7 +5,8 @@
 // profanity, WhatsApp and immigration stories are removed. `row` is the sheet row, for tracing consent.
 // Left out on purpose: rows 8, 12, 18 (answered No), 11 (Western Financial), 28 (immigration), 30 (negative),
 // 29 and 44 (no story).
-export interface Story { row: number; quote: string; role: string }
+// `row` is the old sheet's row; stories from the new form (2026-10-25 on) carry `source` instead until its sheet is known.
+export interface Story { row?: number; source?: string; quote: string; role: string }
 
 // The first FEATURED stories show on the page; the rest sit under "More member stories".
 export const FEATURED = 6;
@@ -24,6 +25,8 @@ export const stories: Story[] = [
   { row: 26, role: 'AML Associate',
     quote: 'Sometimes one person believing in you makes all the difference! … I walked into my interviews more confident and prepared … This community truly makes a difference!' },
 
+  { source: 'new form, sent by Banks 2026-10-25 (share: Yes)', role: 'Consultant',
+    quote: 'I responded to a post on the group regarding a role and [BCN] linked me up with the person. I shared my resume as requested & had a brief call with the person who then shared my resume with the company. Within three weeks, I had the initial HR call, interview and got an offer. Prior to this, I had been job searching for 6 months.' },
   { row: 51, role: 'Estimator',
     quote: 'Been searching for about a year and decided to join the PMM Bootcamp to expand my knowledge and pivot. … Those 2 sessions improved my job search mindset and I secured some interviews.' },
   { row: 40, role: 'Senior Manager, Information Technology and Data Management',
