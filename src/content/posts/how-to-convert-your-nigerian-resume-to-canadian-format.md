@@ -112,10 +112,3 @@ If you don’t have status yet, don’t claim otherwise. Be accurate about where
 Whether you need a WES or other credential evaluation depends entirely on your sector. Regulated professions — engineering, nursing, accounting, teaching — generally do. Many roles in tech, marketing, customer success, and operations do not, and paying for an assessment nobody asked for is a common and expensive mistake.
 
 Check the specific requirements for your target roles before spending the money. If you’ve already had an assessment done, list it under Education.
-
-## The part a resume can’t fix
-An excellent resume gets you past screening. It doesn’t get you hired, and on its own it often doesn’t even get you an interview — because a large share of Canadian roles are filled through referral before or alongside the public posting.
-
-This is the pattern we see constantly in our community: someone applies to forty roles with a weak resume and hears nothing. They rewrite it properly and start getting callbacks. Then they get referred by someone already inside the company, and the process moves in days rather than months.
-
-The resume makes you legible. The referral makes you visible. You need both.

@@ -110,11 +110,12 @@ test('Our story shows the mission and goal Banks approved (2026-10-25)', () => {
   assert.ok(body.includes('Our goal: 1 million Black professionals and skilled newcomers working in their chosen field by 2050.'));
 });
 
-test('every footer carries the land acknowledgement (Banks, 2026-10-24)', () => {
+test('every footer carries the City of Calgary land acknowledgement (Banks, 2026-10-26)', () => {
   for (const { path, html } of pages) {
     const footer = html.slice(html.indexOf('<footer'));
-    assert.match(footer, /Siksika, Piikani, and Kainai First Nations/, `${path}: no land acknowledgement in the footer`);
+    assert.match(footer, /Siksika, Piikani, Amskaapipiikani and Kainai First Nations/, `${path}: no land acknowledgement in the footer`);
     assert.match(footer, /Tsuut’ina First Nation/, `${path}: land acknowledgement incomplete`);
+    assert.match(footer, /Elbow Métis District 6/, `${path}: land acknowledgement is missing the Métis Nation`);
   }
 });
 

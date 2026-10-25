@@ -9,10 +9,12 @@ export const site = {
   // Mission and goal, Banks's words (2026-10-25); replace the 2026-05-03 mission. The goal is a target, never a result.
   mission: 'Black Catalyst Network helps Black professionals and skilled newcomers land meaningful work in Canada faster, and helps employers hire them.',
   goal: '1 million Black professionals and skilled newcomers working in their chosen field by 2050.',
-  // Land acknowledgement, Banks's words (2026-10-24). In every footer, here and in the career app; change both together.
+  // Land acknowledgement: the City of Calgary's version, with BCN's opening (Banks, 2026-10-26). In every footer,
+  // here and in the career app; change both together.
   landAcknowledgement: [
-    'Black Catalyst Network is based in Calgary, on the ancestral and traditional territory of the Blackfoot Nations of the Siksika, Piikani, and Kainai First Nations; the Îethka Nakoda Wîcastabi First Nations; and the Tsuut’ina First Nation.',
-    'We honour their histories, cultures, and contributions.',
+    'Black Catalyst Network is based in Calgary, on the ancestral and traditional territory of the Blackfoot Confederacy, made up of the Siksika, Piikani, Amskaapipiikani and Kainai First Nations; the Îethka Nakoda Wîcastabi First Nations, comprised of the Chiniki, Bearspaw and Goodstoney First Nations; and the Tsuut’ina First Nation.',
+    'Calgary is also homeland to the historic Northwest Métis and to the Otipemisiwak Métis Government, Métis Nation Battle River Territory (Nose Hill Métis District 5 and Elbow Métis District 6).',
+    'We acknowledge all Indigenous people who have made Calgary their home.',
   ],
   bebc: 'B8001',
   careerApp: 'https://careers.blackcatalystnetwork.ca',

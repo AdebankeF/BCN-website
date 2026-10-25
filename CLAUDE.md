@@ -58,6 +58,7 @@ The public website for **Black Catalyst Network (BCN)**, blackcatalystnetwork.ca
 ## Look and brand
 - Same look as the career app: Outfit headings, Archivo body, white header with a green pill button, navy footer with the white logo (`public/images/logo-white.png`) and the BEBC emblem. Change both together; the app's footer is in the main repo at `app/bcn_career/templates/base.html`.
 - Palette: #0579ac blue · #032742 navy · #65bc46 light green · #1f7b44 dark green · #75441b brown · #f2af32 gold. Brand files live in the main repo's `brand/`.
+- Every footer carries the City of Calgary's land acknowledgement with BCN's opening (Banks, 2026-10-26; `landAcknowledgement` in `src/site.config.ts`). The app footer has the same text; change both together.
 - Clear screens: no taglines, helper text or secondary labels; fix the layout instead.
 - Social links (Banks, 2026-10-24) are in `src/site.config.ts`. The X handle `blackcatalystIn` is intentional: the handle without "In" was taken.
 
