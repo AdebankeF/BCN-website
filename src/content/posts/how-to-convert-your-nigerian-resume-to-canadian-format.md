@@ -1,5 +1,5 @@
 ---
-title: How to convert your resume to Canadian format
+title: How to convert your international resume to Canadian format
 description: What to remove, how to cut the length, how to translate your experience and how to format for applicant tracking systems.
 date: 2026-08-01
 author: Banks
