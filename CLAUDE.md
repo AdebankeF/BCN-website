@@ -45,6 +45,7 @@ The public website for **Black Catalyst Network (BCN)**, blackcatalystnetwork.ca
 ## Search engines and AI answer tools (2026-10-24)
 - Every page carries Organization JSON-LD (`src/seo.ts`) whose `sameAs` lists only the social profiles in `src/site.config.ts`.
 - For employers has an FAQ whose visible questions and FAQPage schema both come from `employerFaq` in `src/seo.ts`. Keep it in the locked BCN Talent wording and never mix in the community-referral promise.
+- Guides carry BlogPosting schema. A guide can add optional `faq` ("Quick answers" in the editor): shown at the end of the post and sent as FAQPage schema from the same list. Use questions people actually search for, with two or three sentence answers.
 - `public/robots.txt` points to the sitemap and blocks `/admin/`; `public/llms.txt` is a plain summary for AI tools (same public rules); `public/images/social.png` is the 1200x630 share image.
 - After launch: submit the sitemap in Google Search Console and Bing Webmaster Tools, and link the site from BCN's Google Business Profile.
 
