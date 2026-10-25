@@ -102,7 +102,7 @@ test('every footer shows the BEBC emblem and #B8001 (Banks, 2026-10-24)', () => 
 });
 
 test('Our story shows the mission and goal Banks approved (2026-10-25)', () => {
-  const body = text(readFileSync(join(dist, 'our-story/index.html'), 'utf8'));
+  const body = text(readFileSync(join(dist, 'our-story/index.html'), 'utf8')).replace(/\s+/g, ' ');
   assert.ok(body.includes('Black Catalyst Network helps Black professionals and skilled newcomers land meaningful work in Canada faster, and helps employers hire them.'));
   assert.ok(body.includes('Our goal: 1 million Black professionals and skilled newcomers working in their chosen field by 2050.'));
 });
