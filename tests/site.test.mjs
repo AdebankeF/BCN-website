@@ -53,7 +53,7 @@ const banned = [
   // Roast Room, 2026-10-24: describe what BCN is, never what hiring through BCN does for an employer
   [/\bDEI\b|diversity targets|employment equity|50\s*[–-]\s*30/i, 'no DEI, equity or 50–30 claims until Banks clears them'],
   [/channels miss|and stay\b|stay longer/i, 'no unproven reach or retention claims'],
-  [/pre-arrival track/i, 'Pre-Arrival is parked with the Accelerator (AdebankeF/BCN: context/parked_offers.md)'],
+  [/pre-arrival (track|preparation)/i, 'Pre-Arrival is parked with the Accelerator (AdebankeF/BCN: context/parked_offers.md)'],
 ];
 
 test('no page breaks a locked rule', () => {
@@ -99,6 +99,12 @@ test('every footer shows the BEBC emblem and #B8001 (Banks, 2026-10-24)', () => 
     assert.match(footer, /images\/bebc-emblem\.png/, `${path}: no BEBC emblem in the footer`);
     assert.match(footer, /#B8001/, `${path}: no #B8001 in the footer`);
   }
+});
+
+test('Our story shows the mission and goal Banks approved (2026-10-25)', () => {
+  const body = text(readFileSync(join(dist, 'our-story/index.html'), 'utf8')).replace(/\s+/g, ' ');
+  assert.ok(body.includes('Black Catalyst Network helps Black professionals and skilled newcomers land meaningful work in Canada faster, and helps employers hire them.'));
+  assert.ok(body.includes('Our goal: 1 million Black professionals and skilled newcomers working in their chosen field by 2050.'));
 });
 
 test('every footer carries the land acknowledgement (Banks, 2026-10-24)', () => {
