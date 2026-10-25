@@ -6,6 +6,9 @@ export const site = {
   url: 'https://blackcatalystnetwork.ca',
   email: 'info@blackcatalystnetwork.ca',
   city: 'Calgary, Alberta',
+  // Mission and goal, Banks's words (2026-10-25); replace the 2026-05-03 mission. The goal is a target, never a result.
+  mission: 'Black Catalyst Network helps Black professionals and skilled newcomers land meaningful work in Canada faster, and helps employers hire them.',
+  goal: '1 million Black professionals and skilled newcomers working in their chosen field by 2050.',
   // Land acknowledgement, Banks's words (2026-10-24). In every footer, here and in the career app; change both together.
   landAcknowledgement: [
     'Black Catalyst Network is based in Calgary, on the ancestral and traditional territory of the Blackfoot Nations of the Siksika, Piikani, and Kainai First Nations; the Îethka Nakoda Wîcastabi First Nations; and the Tsuut’ina First Nation.',

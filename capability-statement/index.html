@@ -18,19 +18,21 @@
   header .title { text-align: right; }
   h1 { font-family: Outfit, sans-serif; font-size: 25pt; margin: 0; line-height: 1.05; }
   header p { margin: 4px 0 0; color: var(--muted); font-size: 10pt; }
-  .cols { display: grid; grid-template-columns: 1.4fr 1fr; gap: 26px; margin-top: 18px; flex: 1; }
-  h2 { font-family: Outfit, sans-serif; font-size: 12.5pt; margin: 14px 0 5px; color: var(--green); }
+  .cols { display: grid; grid-template-columns: 1.4fr 1fr; gap: 26px; margin-top: 14px; flex: 1; }
+  h2 { font-family: Outfit, sans-serif; font-size: 12.5pt; margin: 11px 0 4px; color: var(--green); }
   h2:first-child { margin-top: 0; }
   p { margin: 0 0 6px; }
   ul { margin: 0; padding-left: 16px; }
-  li { margin-bottom: 5px; }
+  li { margin-bottom: 4px; }
   li b { color: var(--navy); }
   aside { font-size: 9pt; line-height: 1.35; }
-  aside .box { background: #f5f7f6; border-radius: 10px; padding: 10px 12px; margin-bottom: 10px; }
+  aside .box { background: #f5f7f6; border-radius: 10px; padding: 9px 12px; margin-bottom: 8px; }
   aside h2 { margin: 0 0 8px; color: var(--navy); }
+  aside .box p { margin: 0; }
+  aside .box p.next { margin-top: 6px; }
   dl { margin: 0; }
   dt { font-weight: 700; font-size: 8pt; color: var(--muted); }
-  dd { margin: 0 0 5px; }
+  dd { margin: 0 0 3px; }
   .badge { display: flex; align-items: center; gap: 10px; margin-top: 4px; }
   .badge img { width: 50px; height: 50px; }
   aside .box.terms { background: var(--navy); color: #fff; }
@@ -79,6 +81,11 @@
 
     <aside>
       <div class="box">
+        <p><b>Mission:</b> Black Catalyst Network helps Black professionals and skilled newcomers land meaningful work in Canada faster, and helps employers hire them.</p>
+        <p class="next"><b>Goal:</b> 1 million Black professionals and skilled newcomers working in their chosen field by 2050.</p>
+      </div>
+
+      <div class="box">
         <h2>Company data</h2>
         <dl>
           <dt>D-U-N-S number</dt><dd>24-335-5290</dd>
@@ -105,7 +112,6 @@
         <dl>
           <dt>Primary contact</dt><dd>Adebanke Falade, Founder</dd>
           <dt>Email</dt><dd>info@blackcatalystnetwork.ca</dd>
-          <dt>Website</dt><dd>blackcatalystnetwork.ca</dd>
           <dt>Location</dt><dd>Calgary, Alberta · serving employers across Canada</dd>
         </dl>
       </div>
