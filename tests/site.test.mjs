@@ -18,7 +18,8 @@ const pages = htmlFiles(dist).map((path) => ({
   path: relative(dist, path),
   html: readFileSync(path, 'utf8'),
 }));
-const text = (html) => html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, '').replace(/<[^>]+>/g, ' ');
+const text = (html) => html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, '').replace(/<[^>]+>/g, ' ')
+  .replace(/&#39;|&#x27;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
 
 test('the main pages are built', () => {
   for (const p of ['index.html', 'our-story/index.html', 'employers/index.html', 'resources/index.html', 'contact/index.html', '404.html']) {
@@ -116,7 +117,7 @@ test('every footer carries the land acknowledgement (Banks, 2026-10-24)', () => 
 });
 
 // Same capitalisation as the career app (Banks, 2026-10-24): sentence case, names keep their capitals.
-const NAMES = /^(BCN|Talent|Canada|Canadian|Readiness|Gap|Black|Catalyst|Network|YouTube|ATS|I|Nigeria|Nigerian|Alberta|AAA|CACB|ExAC|BEFA|CERB|NCL|BEBC)$/;
+const NAMES = /^(BCN|Talent|Canada|Canadian|Readiness|Gap|Black|Catalyst|Network|YouTube|ATS|I|Nigeria|Nigerian|Alberta|AAA|CACB|ExAC|BEFA|CERB|NCL|BEBC|French|English|Ontario|Ottawa|Toronto|Quebec)$/;
 test('headings and menu use sentence case, like the career app', () => {
   for (const { path, html } of pages) {
     const texts = [...html.matchAll(/<(h[1-3])[^>]*>([\s\S]*?)<\/\1>/g)].map((m) => m[2])
@@ -172,8 +173,11 @@ test('every page carries Organization data with only confirmed profiles', async 
   }
 });
 
-test('the employer and job seeker FAQ schemas match the visible questions', () => {
-  for (const page of ['employers/index.html', 'resources/index.html']) {
+test('every FAQ schema (employers, job seekers, guides) matches the visible questions', () => {
+  const bilingual = readFileSync(join(dist, 'resources/bilingual-jobs-in-canada-french/index.html'), 'utf8');
+  assert.ok(ldBlocks(bilingual).some((b) => b['@type'] === 'BlogPosting'), 'guides carry BlogPosting schema');
+  const guides = readdirSync(join(dist, 'resources'), { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => `resources/${d.name}/index.html`);
+  for (const page of ['employers/index.html', 'resources/index.html', ...guides.filter((g) => ldBlocks(readFileSync(join(dist, g), 'utf8')).some((b) => b['@type'] === 'FAQPage'))]) {
     const html = readFileSync(join(dist, page), 'utf8');
     const faq = ldBlocks(html).find((b) => b['@type'] === 'FAQPage');
     assert.ok(faq, `no FAQPage schema on ${page}`);
