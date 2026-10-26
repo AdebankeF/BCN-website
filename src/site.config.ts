@@ -26,7 +26,8 @@ export const site = {
   storyFormUrl: 'https://forms.gle/svaFpCjj4Ar6eRz27',
   // Google Business Profile, for reviews (Banks, 2026-10-25). Same link as GOOGLE_REVIEW_URL in the career app.
   googleReviewUrl: 'https://maps.app.goo.gl/wp2SWk2LcFS8ABYY7',
-  newsletterUrl: 'https://black-catalyst-network.kit.com/95470e8d03', // Kit sign-up form (Banks, 2026-10-24; Kit for now)
+  webinarPlaylistId: '', // YouTube playlist of webinar recordings (the PL… part of its link); '' links to the channel
+  newsletterUrl:'https://black-catalyst-network.kit.com/95470e8d03', // Kit sign-up form (Banks, 2026-10-24; Kit for now)
   social: {
     linkedin: 'https://www.linkedin.com/company/black-catalyst-network/', // Banks, 2026-10-24
     facebook: 'https://www.facebook.com/Blackcatalystnetwork', // Banks, 2026-10-24
