@@ -4,9 +4,9 @@ import { site, mailto } from '../site.config';
 import { webinars } from '../webinars';
 import { latestVideos, CHANNEL_URL } from '../lib/youtube.mjs';
 import { formatDate } from '../posts';
-// Recordings come from a YouTube playlist when Banks sets one; otherwise the button links to the channel.
 const recordings = site.webinarPlaylistId ? await latestVideos(6, site.webinarPlaylistId) : [];
-const playlistUrl = site.webinarPlaylistId ? `https://www.youtube.com/playlist?list=${site.webinarPlaylistId}` : CHANNEL_URL;
+// Link the playlist only when YouTube returned it, so a wrong ID never leaves a broken button.
+const playlistUrl = recordings.length > 0 ? `https://www.youtube.com/playlist?list=${site.webinarPlaylistId}` : CHANNEL_URL;
 const signUp = site.newsletterUrl || mailto('Webinars');
 ---
 <Base title="Webinars" description="Free live webinars on Zoom for Black professionals and skilled newcomers in Canada: resumes, interviews, LinkedIn and careers by sector.">
