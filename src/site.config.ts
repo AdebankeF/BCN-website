@@ -9,10 +9,10 @@ export const site = {
   // Mission and goal, Banks's words (2026-10-25); replace the 2026-05-03 mission. The goal is a target, never a result.
   mission: 'Black Catalyst Network helps Black professionals and skilled newcomers land meaningful work in Canada faster, and helps employers hire them.',
   goal: '1 million Black professionals and skilled newcomers working in their chosen field by 2050.',
-  // Land acknowledgement, Banks's words (2026-10-24). In every footer, here and in the career app; change both together.
+  // Land acknowledgement (Banks, 2026-10-26): short version, footer only. Same text in the career app; change both together.
   landAcknowledgement: [
-    'Black Catalyst Network is based in Calgary, on the ancestral and traditional territory of the Blackfoot Nations of the Siksika, Piikani, and Kainai First Nations; the Îethka Nakoda Wîcastabi First Nations; and the Tsuut’ina First Nation.',
-    'We honour their histories, cultures, and contributions.',
+    'We appreciate and acknowledge that we are gathered on the ancestral and traditional territory of the Blackfoot Nations who include: the Siksika, Piikani and Kainai First Nations; the Îethka Nakoda Wîcastabi First Nations comprised of: the Chiniki, Bearspaw, and Goodstoney First Nations; and the Tsuut’ina First Nation. Calgary is also homeland to the Métis – the Otipemisiwak – and includes the Nose Hill Métis District and the Elbow Métis District, within the Battle River Territory.',
+    'We acknowledge and give gratitude to the many First Nations, Métis, and Inuit who have lived in and cared for these lands for generations and call Calgary home.',
   ],
   bebc: 'B8001',
   careerApp: 'https://careers.blackcatalystnetwork.ca',
@@ -20,6 +20,8 @@ export const site = {
 
   // TODO(Banks): paste these in when ready.
   bookingUrl: 'https://calendar.app.google/YTeGdb58SaM6V5qJ6', // Google Calendar Appointment Schedule (Banks, 2026-10-24)
+  // Cloudflare Web Analytics token (Banks, 2026-10-26): private visit counts for Banks, no cookies. Empty = off.
+  cloudflareAnalyticsToken: '',
   // Job Testimonial Google Form (Banks, 2026-10-25). Same link as STORY_FORM_URL in the career app.
   storyFormUrl: 'https://forms.gle/svaFpCjj4Ar6eRz27',
   // Google Business Profile, for reviews (Banks, 2026-10-25). Same link as GOOGLE_REVIEW_URL in the career app.
