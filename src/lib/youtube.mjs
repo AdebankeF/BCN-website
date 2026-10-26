@@ -28,9 +28,11 @@ export function parseFeed(xml, limit = 3) {
 }
 
 // Never breaks the build: if YouTube can't be reached, the page shows a link to the channel instead.
-export async function latestVideos(limit = 3) {
+// With a playlist ID it reads that playlist (e.g. the webinar recordings) instead of the whole channel.
+export async function latestVideos(limit = 3, playlistId = '') {
+  const url = playlistId ? `https://www.youtube.com/feeds/videos.xml?playlist_id=${playlistId}` : FEED_URL;
   try {
-    const res = await fetch(FEED_URL, { signal: AbortSignal.timeout(8000) });
+    const res = await fetch(url, { signal: AbortSignal.timeout(8000) });
     if (!res.ok) return [];
     return parseFeed(await res.text(), limit);
   } catch {
