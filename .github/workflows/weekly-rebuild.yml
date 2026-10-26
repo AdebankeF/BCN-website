@@ -1,0 +1,17 @@
+# Rebuilds the site every Monday so new YouTube videos appear on For job seekers without anyone pushing a change.
+# Needs the repo secret CF_DEPLOY_HOOK: a deploy hook from the Cloudflare Pages project (Settings → Builds → Deploy hooks).
+name: Weekly rebuild
+on:
+  schedule:
+    - cron: '0 13 * * 1' # Mondays 13:00 UTC (morning in Canada)
+  workflow_dispatch:
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ask Cloudflare Pages to rebuild
+        env:
+          HOOK: ${{ secrets.CF_DEPLOY_HOOK }}
+        run: |
+          if [ -z "$HOOK" ]; then echo "CF_DEPLOY_HOOK is not set yet"; exit 0; fi
+          curl -fsS -X POST "$HOOK"

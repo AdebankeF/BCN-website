@@ -1,5 +1,5 @@
 // Latest videos from BCN's YouTube channel, read from YouTube's public channel feed at build time.
-// The site rebuilds weekly (netlify/functions/weekly-rebuild.mjs), so new uploads appear on their own.
+// The site rebuilds weekly (.github/workflows/weekly-rebuild.yml), so new uploads appear on their own.
 export const CHANNEL_ID = 'UC8gldfwmjSV3zVTc_AdBaRA';
 export const CHANNEL_URL = 'https://www.youtube.com/@BlackCatalystNetwork';
 const FEED_URL = `https://www.youtube.com/feeds/videos.xml?channel_id=${CHANNEL_ID}`;
