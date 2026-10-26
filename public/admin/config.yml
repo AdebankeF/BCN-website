@@ -1,5 +1,5 @@
 # Blog editor (Decap CMS) at /admin. Fields mirror src/content.config.ts.
-# Log in with GitHub; Publish commits to main and the site rebuilds itself.
+# Log in with GitHub (sign-in runs on the site itself: functions/api/); Publish commits to main and Cloudflare Pages rebuilds the site.
 backend:
   name: github
   repo: AdebankeF/BCN-website
