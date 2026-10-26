@@ -5,7 +5,7 @@ date: 2026-10-24
 author: Black Catalyst Network
 draft: false
 ---
-A guide for BCN members, based on an interview with a Nigerian-registered architect and former firm owner. They are now in their third year in an architecture role in Alberta.
+A guide for BCN members, based on an interview with a Nigerian-registered architect and former firm owner. They are now in their third year in an architecture role in Alberta. Read [the full interview](/resources/architecture-here-is-not-for-the-faint-hearted/) in his own words.
 
 ## The short version
 1. **Don't wait for the "architect" title.** Licensing takes about 3–4 years. Get into an architecture firm in a related role now.
