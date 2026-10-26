@@ -1,5 +1,6 @@
-# Rebuilds the site every Monday so new YouTube videos appear on For job seekers without anyone pushing a change.
-# Needs the repo secret CF_DEPLOY_HOOK: a deploy hook from the Cloudflare Pages project (Settings → Builds → Deploy hooks).
+# Rebuilds and republishes the site every Monday so new YouTube videos appear on For job seekers without anyone
+# pushing a change. Needs two repo secrets: CLOUDFLARE_API_TOKEN (a Cloudflare API token from the
+# "Edit Cloudflare Workers" template) and CLOUDFLARE_ACCOUNT_ID. Until they're set, it does nothing.
 name: Weekly rebuild
 on:
   schedule:
@@ -9,9 +10,16 @@ jobs:
   rebuild:
     runs-on: ubuntu-latest
     steps:
-      - name: Ask Cloudflare Pages to rebuild
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - name: Build and publish to Cloudflare
         env:
-          HOOK: ${{ secrets.CF_DEPLOY_HOOK }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
-          if [ -z "$HOOK" ]; then echo "CF_DEPLOY_HOOK is not set yet"; exit 0; fi
-          curl -fsS -X POST "$HOOK"
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then echo "CLOUDFLARE_API_TOKEN is not set yet"; exit 0; fi
+          npx -y wrangler@4 deploy
