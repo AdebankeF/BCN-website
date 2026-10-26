@@ -88,3 +88,12 @@ p { margin: 0 0 1em; }
 
 .skip { position: absolute; left: -9999px; }
 .skip:focus { left: 16px; top: 16px; background: #fff; padding: 8px 12px; z-index: 10; }
+
+/* Photos (Banks, 2026-10-26): plain, no overlays or gradients. Free-licence stock in public/images/photos/. */
+.photo { display: block; width: 100%; height: auto; border-radius: var(--radius); object-fit: cover; }
+.photo-split { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+.photo-split.reverse > :first-child { order: 2; }
+@media (max-width: 760px) {
+  .photo-split { grid-template-columns: 1fr; gap: 28px; }
+  .photo-split.reverse > :first-child { order: 0; }
+}

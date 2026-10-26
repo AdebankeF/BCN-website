@@ -18,7 +18,7 @@ import { site, mailto, survey, talentFields } from '../site.config';
           <a class="btn ghost" href={mailto('BCN Talent: hiring')}>Contact us</a>
         </div>
       </div>
-      <img src="/images/mark.png" alt="" class="hero-mark" width="401" height="520" />
+      <img src="/images/photos/handshake.jpg" alt="Two professionals shaking hands in an office" class="photo hero-photo" width="1200" height="900" fetchpriority="high" />
     </div>
   </section>
 
@@ -59,12 +59,13 @@ import { site, mailto, survey, talentFields } from '../site.config';
   </section>
 
   <section class="section soft">
-    <div class="wrap split">
+    <div class="wrap photo-split">
+      <img src="/images/photos/professional-white-polo.jpg" alt="A smiling professional leaning against a wall outdoors" class="photo portrait" width="900" height="1125" loading="lazy" />
       <div>
         <h2>Looking for work?</h2>
         <p class="lead">Free career app, resume template, videos and guides.</p>
+        <div class="actions"><a class="btn ghost" href="/resources/">For job seekers</a></div>
       </div>
-      <div class="actions"><a class="btn ghost" href="/resources/">For job seekers</a></div>
     </div>
   </section>
 </Base>
@@ -72,13 +73,12 @@ import { site, mailto, survey, talentFields } from '../site.config';
 <style>
   .hero { padding: 88px 0 72px; }
   .hero-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 48px; align-items: center; }
-  .hero-mark { width: 100%; max-width: 300px; justify-self: center; }
+  .hero-photo { aspect-ratio: 4 / 3; }
+  .portrait { max-height: 440px; aspect-ratio: 4 / 5; width: auto; max-width: 100%; justify-self: center; }
   .fields { max-width: 760px; }
-  .split { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px; }
-  .split .actions { margin-top: 0; }
   @media (max-width: 760px) {
     .hero { padding: 48px 0; }
     .hero-grid { grid-template-columns: 1fr; }
-    .hero-mark { display: none; }
+    .portrait { max-height: 360px; }
   }
 </style>
