@@ -47,6 +47,7 @@ The public website for **Black Catalyst Network (BCN)**, blackcatalystnetwork.ca
 - For employers has an FAQ whose visible questions and FAQPage schema both come from `employerFaq` in `src/seo.ts`. Keep it in the locked BCN Talent wording and never mix in the community-referral promise.
 - Guides carry BlogPosting schema. A guide can add optional `faq` ("Quick answers" in the editor): shown at the end of the post and sent as FAQPage schema from the same list. Use questions people actually search for, with two or three sentence answers.
 - `public/robots.txt` points to the sitemap and blocks `/admin/`; `public/llms.txt` is a plain summary for AI tools (same public rules); `public/images/social.png` is the 1200x630 share image.
+- **Visitor stats (Banks, 2026-10-26):** private Cloudflare Web Analytics, for Banks only, no cookies. Off until `cloudflareAnalyticsToken` is set in `src/site.config.ts`. No other trackers (Google Analytics, Meta pixel, Hotjar…); `npm test` blocks them. The footer links `/privacy/`, which says what the site collects; update it if that ever changes.
 - After launch: submit the sitemap in Google Search Console and Bing Webmaster Tools, and link the site from BCN's Google Business Profile.
 
 ## Member stories (Banks, 2026-10-24)
@@ -58,6 +59,7 @@ The public website for **Black Catalyst Network (BCN)**, blackcatalystnetwork.ca
 ## Look and brand
 - Same look as the career app: Outfit headings, Archivo body, white header with a green pill button, navy footer with the white logo (`public/images/logo-white.png`) and the BEBC emblem. Change both together; the app's footer is in the main repo at `app/bcn_career/templates/base.html`.
 - Palette: #0579ac blue · #032742 navy · #65bc46 light green · #1f7b44 dark green · #75441b brown · #f2af32 gold. Brand files live in the main repo's `brand/`.
+- Land acknowledgement (Banks, 2026-10-26): a short version in every footer only, never a long one (`landAcknowledgement` in `src/site.config.ts`). The app footer has the same text; change both together.
 - Clear screens: no taglines, helper text or secondary labels; fix the layout instead.
 - Social links (Banks, 2026-10-24) are in `src/site.config.ts`. The X handle `blackcatalystIn` is intentional: the handle without "In" was taken.
 

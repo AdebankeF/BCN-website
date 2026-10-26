@@ -1,0 +1,18 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../site.config';
+---
+<Base title="Privacy" description="What the Black Catalyst Network website collects: no forms, no cookies, and private visit counts.">
+  <section class="section">
+    <div class="wrap narrow">
+      <h1>Privacy</h1>
+      <p>This website doesn't ask for your name or email, and it doesn't use cookies.</p>
+      {site.cloudflareAnalyticsToken && (
+        <p>We count visits with Cloudflare Web Analytics. It shows us how many people visit and which pages they read, without cookies and without following you to other websites.</p>
+      )}
+      <p>The newsletter (Kit), the booking page (Google Calendar), the story form (Google Forms), YouTube and our social profiles are run by those services, under their own privacy policies.</p>
+      <p>The BCN career app has its <a href={`${site.careerApp}/privacy/`}>own privacy policy</a>.</p>
+      <p>Questions: <a href={`mailto:${site.email}`}>{site.email}</a></p>
+    </div>
+  </section>
+</Base>
