@@ -28,7 +28,7 @@ The public website for **Black Catalyst Network (BCN)**, blackcatalystnetwork.ca
 - No Programs & Pricing page: with the paid offers parked it had nothing paid to show. Its free tools (career app, resume template, webinars) are on For job seekers.
 - For job seekers (`/resources/`, the old Resources page; the address stays so post links keep working) holds the free tools, the latest YouTube videos and the guides (the blog).
 - **Capitalisation matches the career app: sentence case** for the menu, page titles, headings and buttons; names keep their capitals (BCN Talent, Readiness Gap, Canada). `npm test` checks it.
-- **Latest YouTube videos** come from the channel's public feed at build time (`src/lib/youtube.mjs`). If YouTube can't be reached the page shows only the "Watch on YouTube" link, never an error. `.github/workflows/weekly-rebuild.yml` rebuilds every Monday through a Cloudflare Pages deploy hook (`CF_DEPLOY_HOOK` repo secret, README "Hosting" step 3).
+- **Latest YouTube videos** come from the channel's public feed at build time (`src/lib/youtube.mjs`). If YouTube can't be reached the page shows only the "Watch on YouTube" link, never an error. `.github/workflows/weekly-rebuild.yml` republishes every Monday (needs the `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` repo secrets, README "Hosting" step 3).
 
 ## Offers
 - **Parked (Banks, 2026-10-24):** the Employment Accelerator, the Pre-Arrival track and Mentor Conversations. Keep them off the site until Banks brings them back. Their old copy is in the main repo's `context/parked_offers.md`.
@@ -64,9 +64,9 @@ The public website for **Black Catalyst Network (BCN)**, blackcatalystnetwork.ca
 - Social links (Banks, 2026-10-24) are in `src/site.config.ts`. The X handle `blackcatalystIn` is intentional: the handle without "In" was taken.
 
 ## Working rules
-- **Hosting: Cloudflare Pages (Banks, 2026-10-26).** Netlify's free plan ran out of deploy credits in the first week, so the site moved for good. Each merge to `main`, each blog post from `/admin` and each Monday rebuild is one Cloudflare build; the free plan's monthly build allowance is far above what BCN uses, but still batch related work into one PR. Redirects live in `public/_redirects`; the editor's GitHub sign-in is `functions/api/` (needs `GITHUB_CLIENT_ID` / `GITHUB_CLIENT_SECRET` in the Pages project). Don't reintroduce Netlify-only files.
+- **Hosting: Cloudflare (Banks, 2026-10-26).** Netlify's free plan ran out of deploy credits in the first week, so the site moved for good. It runs as the Worker `bcn-website` serving `dist/` (`wrangler.jsonc`); each push to `main` (merges, blog posts from `/admin`) and each Monday rebuild is one build, well inside the free plan, but still batch related work into one PR. Redirects live in `public/_redirects`; the editor's GitHub sign-in is `worker/oauth.js` (needs `GITHUB_CLIENT_ID` / `GITHUB_CLIENT_SECRET` in the Worker's variables). Don't reintroduce Netlify-only files.
 - Run `npm test` before every merge. It builds the site and checks the rules above. When a rule is added in the main repo, add it to `tests/site.test.mjs` too.
 - Astro and its plugins are pinned exactly (`.npmrc` has `save-exact`). Upgrade on purpose, run `npm test`, then merge. Needs Node 22.23.4+ (Node 24 works).
 - **Always merge your own pull requests into `main` without asking Banks first.** Open the PR, then merge it straight away.
-- **Never deploy.** Banks connects Cloudflare Pages herself; merging to `main` is where your work stops.
+- **Never deploy.** Banks manages Cloudflare herself; merging to `main` is where your work stops.
 - Blog posts come from Banks through `/admin` and land as commits on `main`. Don't rewrite her posts without being asked.

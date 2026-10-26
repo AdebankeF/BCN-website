@@ -110,15 +110,17 @@ test('Our story shows the mission and goal Banks approved (2026-10-25)', () => {
   assert.ok(body.includes('Our goal: 1 million Black professionals and skilled newcomers working in their chosen field by 2050.'));
 });
 
-test('Cloudflare Pages hosting: redirects, editor sign-in and weekly rebuild (Banks, 2026-10-26)', () => {
+test('Cloudflare hosting: redirects, editor sign-in and weekly rebuild (Banks, 2026-10-26)', () => {
   const redirects = readFileSync(join(dist, '_redirects'), 'utf8');
   for (const from of ['/about-us/', '/contact-us/', '/blog/', '/pricing-table/']) assert.match(redirects, new RegExp(`^${from} /\\S+ 301$`, 'm'), `no redirect for ${from}`);
   const admin = readFileSync(join(dist, 'admin/index.html'), 'utf8');
   assert.match(admin, /base_url: location\.origin/);
   assert.match(admin, /auth_endpoint: 'api\/auth'/);
-  for (const f of ['functions/api/auth.js', 'functions/api/callback.js', '.github/workflows/weekly-rebuild.yml']) assert.ok(existsSync(new URL(`../${f}`, import.meta.url)), `${f} missing`);
+  for (const f of ['wrangler.jsonc', 'worker/index.js', 'worker/oauth.js', '.github/workflows/weekly-rebuild.yml']) assert.ok(existsSync(new URL(`../${f}`, import.meta.url)), `${f} missing`);
   // The sign-in token only ever goes back to this same site
-  assert.match(readFileSync(new URL('../functions/api/callback.js', import.meta.url), 'utf8'), /e\.origin !== window\.location\.origin/);
+  assert.match(readFileSync(new URL('../worker/oauth.js', import.meta.url), 'utf8'), /e\.origin !== window\.location\.origin/);
+  // Only /api/* wakes the Worker; pages come straight from the static files
+  assert.match(readFileSync(new URL('../wrangler.jsonc', import.meta.url), 'utf8'), /"run_worker_first": \["\/api\/\*"\]/);
 });
 
 test('privacy page, and analytics only ever from Cloudflare (Banks, 2026-10-26)', async () => {
