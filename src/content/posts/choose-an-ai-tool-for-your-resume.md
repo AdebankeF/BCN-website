@@ -36,10 +36,14 @@ One paid Claude user valued memory across chats, so they did not re-explain thei
 
 Memory is convenient, but "it always knows" is not the same as "it verified." It only knows what you gave it. And lift and drop is only helpful if you still tailor the result to each posting.
 
+Switching has a cost too. One member stays with ChatGPT because it already holds their work history, so starting over somewhere else felt like a step back.
+
 ## 4. Do you need voice, or ATS matching, first?
 Members split this job too. One free user uses the resume for ATS wording, and the cover letter to sound like them and tell their story. Another free ChatGPT user chose it because it is free and sounds like them, while noting they have not tried the others.
 
 If voice matters most to you, give the tool a sample of your own writing and compare one bullet, not a whole resume. If ATS matters most, ask for a gap check first, not a full rewrite.
+
+You don't have to pick one. Some members draft their resume in Claude, where with the right prompts it sounds more like them, and use ChatGPT for researching the company and role. That works, as long as every fact in the final version is yours.
 
 ## Test it in 15 minutes, before you commit
 Take one bullet and one job posting. Give two tools, if you have time, the exact same prompt: assess fit first, name gaps, use Canadian standards for your province, and do not invent experience.
