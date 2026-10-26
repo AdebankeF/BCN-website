@@ -131,7 +131,7 @@ test('every footer carries the land acknowledgement (Banks, 2026-10-26)', () => 
 });
 
 // Same capitalisation as the career app (Banks, 2026-10-24): sentence case, names keep their capitals.
-const NAMES = /^(BCN|Talent|Canada|Canadian|Readiness|Gap|Black|Catalyst|Network|YouTube|ATS|I|Nigeria|Nigerian|Alberta|AAA|CACB|ExAC|BEFA|CERB|NCL|BEBC|French|English|Ontario|Ottawa|Toronto|Quebec|Manitoba|Winnipeg)$/;
+const NAMES = /^(BCN|Talent|Canada|Canadian|Readiness|Gap|Black|Catalyst|Network|YouTube|ATS|I|Nigeria|Nigerian|Alberta|AAA|CACB|ExAC|BEFA|CERB|NCL|BEBC|French|English|Ontario|Ottawa|Toronto|Quebec|Manitoba|Winnipeg|AI|Claude|Grok|ChatGPT)$/;
 test('headings and menu use sentence case, like the career app', () => {
   for (const { path, html } of pages) {
     const texts = [...html.matchAll(/<(h[1-3])[^>]*>([\s\S]*?)<\/\1>/g)].map((m) => m[2])
