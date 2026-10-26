@@ -30,11 +30,12 @@ To try the editor locally, run `npx decap-server` next to `npm run dev` and open
 ## Capability statement
 `public/downloads/BCN-capability-statement.pdf` is linked from For employers. Its source is `capability-statement/index.html` (one Letter page). To update it, edit the HTML and ask Claude Code to regenerate the PDF (it renders the page with Playwright). `npm test` checks the source against the same rules as the site: no phone number, no street address, no DEI or equity claims, no unconfirmed figures.
 
-## Going live (Banks, one-time setup)
-1. In Netlify, add a new site from the `AdebankeF/BCN-website` GitHub repo. `netlify.toml` covers the rest.
-2. Turn on the editor's login: Netlify → Site configuration → Access & security → OAuth → Install provider → GitHub (with a GitHub OAuth app whose callback is `https://api.netlify.com/auth/done`).
-3. Check the Netlify preview address. When you're happy, point the domain at Netlify in Namecheap DNS. Leave `careers.` pointing at the career app server.
-4. **Weekly rebuild for new YouTube videos:** Project configuration → Build & deploy → Build hooks → Add build hook (name it "Weekly rebuild", branch main) and copy its link. Then Project configuration → Environment variables → Add a variable: key `BUILD_HOOK_URL`, value = that link. `netlify/functions/weekly-rebuild.mjs` then rebuilds the site every Monday, so the latest videos on For job seekers stay current. Without it, videos update whenever anything else changes.
-5. Recreate any WordPress pages or posts worth keeping. Export them via WordPress → Tools → Export and give the file to Claude Code.
+## Hosting: Cloudflare Pages (Banks, 2026-10-26; replaces Netlify)
+One-time setup, all free:
+1. **Connect the repo.** Cloudflare dashboard → Workers & Pages → Create → Pages → Connect to Git → GitHub → `AdebankeF/BCN-website`. Framework preset: Astro. Build command `npm run build`, output directory `dist`. `.nvmrc` sets Node 24.
+2. **Blog editor sign-in.** GitHub → Settings → Developer settings → OAuth Apps → New OAuth App. Homepage `https://blackcatalystnetwork.ca`; callback `https://<your-project>.pages.dev/api/callback` (change it to `https://blackcatalystnetwork.ca/api/callback` after the domain switch). In the Pages project → Settings → Variables and secrets, add `GITHUB_CLIENT_ID` and `GITHUB_CLIENT_SECRET` (encrypt the secret), then redeploy. `functions/api/` does the rest.
+3. **Weekly rebuild for new YouTube videos.** Pages project → Settings → Builds → Deploy hooks → add one named "Weekly rebuild" on `main` and copy its link. In GitHub → `AdebankeF/BCN-website` → Settings → Secrets and variables → Actions → New repository secret: name `CF_DEPLOY_HOOK`, value = that link. `.github/workflows/weekly-rebuild.yml` then rebuilds every Monday.
+4. **Domain switch** (when Banks is happy with the pages.dev preview): Pages project → Custom domains → add `blackcatalystnetwork.ca` and `www`. The bare domain needs Cloudflare to run the DNS: add the domain to Cloudflare, check that the imported records include Zoho mail (MX, SPF/DKIM TXT) and `careers.` (the career app server), then change the nameservers in Namecheap to the two Cloudflare gives you.
+5. Old WordPress links redirect through `public/_redirects`. Recreate any other WordPress pages or posts worth keeping: export them via WordPress → Tools → Export and give the file to Claude Code.
 
 WooCommerce goes away. The Employment Accelerator is off the site for now (Banks, 2026-10-24).
