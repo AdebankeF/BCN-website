@@ -22,7 +22,7 @@ const text = (html) => html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/
   .replace(/&#39;|&#x27;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
 
 test('the main pages are built', () => {
-  for (const p of ['index.html', 'our-story/index.html', 'employers/index.html', 'resources/index.html', 'contact/index.html', '404.html']) {
+  for (const p of ['index.html', 'our-story/index.html', 'employers/index.html', 'resources/index.html', 'contact/index.html', 'webinars/index.html', '404.html']) {
     assert.ok(existsSync(join(dist, p)), `${p} is missing`);
   }
 });
