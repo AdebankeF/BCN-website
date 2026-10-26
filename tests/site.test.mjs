@@ -110,6 +110,17 @@ test('Our story shows the mission and goal Banks approved (2026-10-25)', () => {
   assert.ok(body.includes('Our goal: 1 million Black professionals and skilled newcomers working in their chosen field by 2050.'));
 });
 
+test('privacy page, and analytics only ever from Cloudflare (Banks, 2026-10-26)', async () => {
+  const { site } = await import('../src/site.config.ts');
+  assert.ok(existsSync(join(dist, 'privacy/index.html')));
+  for (const { path, html } of pages) {
+    assert.match(html.slice(html.indexOf('<footer')), /href="\/privacy\/"/, `${path}: no privacy link in the footer`);
+    assert.doesNotMatch(html, /googletagmanager|google-analytics|gtag\(|facebook\.net\/|hotjar|clarity\.ms/, `${path}: only Cloudflare Web Analytics is allowed`);
+    if (site.cloudflareAnalyticsToken) assert.match(html, /static\.cloudflareinsights\.com\/beacon\.min\.js/, `${path}: analytics missing`);
+    else assert.doesNotMatch(html, /cloudflareinsights/, `${path}: analytics on without a token`);
+  }
+});
+
 test('every footer carries the land acknowledgement (Banks, 2026-10-26)', () => {
   for (const { path, html } of pages) {
     const footer = html.slice(html.indexOf('<footer'));

@@ -39,6 +39,7 @@ const canonical = new URL(Astro.url.pathname, site.url);
     <meta name="twitter:card" content="summary_large_image" />
     <script type="application/ld+json" set:html={ldJson(organizationSchema())} />
     <slot name="head" />
+    {site.cloudflareAnalyticsToken && <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon={JSON.stringify({ token: site.cloudflareAnalyticsToken })}></script>}
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
