@@ -5,7 +5,7 @@ import Videos from '../../components/Videos.astro';
 import Faq from '../../components/Faq.astro';
 import { jobSeekerFaq } from '../../seo';
 import { publishedPosts } from '../../posts';
-import { site, mailto } from '../../site.config';
+import { site } from '../../site.config';
 import { stories, FEATURED } from '../../stories';
 const featured = stories.slice(0, FEATURED);
 const more = stories.slice(FEATURED);
@@ -35,7 +35,7 @@ const posts = await publishedPosts();
           <div class="bar"></div>
           <h3>Webinars</h3>
           <p>Live sessions with professionals working in your field.</p>
-          <a class="more" href={site.newsletterUrl || mailto('Webinars')}>Get invites →</a>
+          <a class="more" href="/webinars/">See past webinars →</a>
         </div>
       </div>
     </div>
