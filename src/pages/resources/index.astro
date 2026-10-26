@@ -14,7 +14,10 @@ const posts = await publishedPosts();
 <Base title="For job seekers" description="Free tools, videos and guides for Black professionals and skilled newcomers building a career in Canada.">
   <section class="section">
     <div class="wrap">
-      <h1>For job seekers</h1>
+      <div class="photo-split head">
+        <h1>For job seekers</h1>
+        <img src="/images/photos/job-search-laptop.jpg" alt="A job seeker working on a laptop at home" class="photo" width="1200" height="900" fetchpriority="high" />
+      </div>
       <div class="grid">
         <div class="card">
           <div class="bar"></div>
@@ -88,6 +91,8 @@ const posts = await publishedPosts();
 </Base>
 
 <style>
+  .head { margin-bottom: 40px; }
+  .head .photo { aspect-ratio: 4 / 3; }
   .share { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
   .stories { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
   .stories figure { margin: 0; }
