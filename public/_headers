@@ -1,0 +1,20 @@
+# Security headers for every page (security review, Banks said set them up, 2026-10-27).
+# Cloudflare serves the site's files with these (Workers static assets read this file).
+# Content-Security-Policy: browsers run only this site's own scripts, styles and fonts, plus
+# Cloudflare's visit counter; images may also come from YouTube (video thumbnails).
+# Adding an outside script, font, embed or form? Add its address here too, or the browser blocks it
+# (tests/site.test.mjs checks the built pages against this policy).
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self' https://static.cloudflareinsights.com; style-src 'self'; img-src 'self' data: https://i.ytimg.com; font-src 'self'; connect-src 'self' https://cloudflareinsights.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests
+  Strict-Transport-Security: max-age=31536000
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+
+# The blog editor (Decap CMS) needs its own inline start-up script, unpkg and GitHub, so it gets a
+# looser policy instead. Only Banks and the repo's collaborators can sign in (worker/oauth.js + GitHub).
+/admin/*
+  ! Content-Security-Policy
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://unpkg.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self' https://api.github.com https://unpkg.com; frame-src 'self' blob:; object-src 'none'; base-uri 'self'; frame-ancestors 'none'
+  X-Robots-Tag: noindex
