@@ -43,10 +43,13 @@ Most AI governance roles involve some mix of these tasks:
 | Nursing or health care | Patient safety, clinical judgement | Oversight of AI in health care |
 | Teaching or training | Explaining complex ideas | AI literacy and policy training |
 | Engineering or inspection | Traceability, tolerances, sign-off | Assurance for AI used in the field |
+| Customer service or customer success | Spotting where processes break, complaints, escalation | AI incident handling and customer impact |
 | Data or database work | Data quality, access, lineage | Data governance for AI |
 | Policy, political science or public administration | How rules are made and applied | AI policy and public-sector AI |
 
 The skill that carries across is the same in every row: knowing what could go wrong, who is accountable, and how to prove the right checks were done.
+
+From customer-facing roles the move is often two steps: first into work close to AI in your own team, like checking the quality of an AI chatbot or handling complaints about it, then into governance.
 
 This holds early in your career too. An internship or first job in risk, audit or compliance already gives you the habits AI risk work needs.
 
@@ -68,11 +71,12 @@ This holds early in your career too. An internship or first job in risk, audit o
 Certifications can help, but you don't need one to start applying. Many postings list them as preferred, not required.
 
 ## Build proof, not just knowledge
-Employers want to see that you can do the work. Three small projects make a strong portfolio:
+Employers want to see that you can do the work. A few small projects make a strong portfolio:
 
 1. **An AI inventory and risk register** for a made-up company with five AI tools.
 2. **An impact assessment** of a made-up hiring chatbot, using the federal Algorithmic Impact Assessment questions.
 3. **A vendor questionnaire** you would send before buying an AI tool.
+4. **An AI complaint case:** take a made-up customer complaint about an AI decision and write down the decision, the evidence, who owned it and how it was escalated.
 
 Keep each one to two or three pages. Share them as PDFs on LinkedIn, or bring them to interviews.
 
