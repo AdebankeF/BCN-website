@@ -27,6 +27,7 @@ Most AI governance roles involve some mix of these tasks:
 - **Third-party AI risk:** checking the AI inside the tools a company buys.
 - **Controls and evidence:** setting the checks, then keeping the records that show they happened.
 - **Policy and training:** writing the rules for using AI at work, and teaching people to follow them.
+- **Overseeing AI agents:** as AI tools start taking actions on their own, someone has to decide what each agent may do, watch what it does, and be able to switch it off. This is becoming a job duty of its own.
 
 ## Where your background already fits
 | If you work in | You already bring | AI governance angle |
@@ -43,8 +44,11 @@ Most AI governance roles involve some mix of these tasks:
 | Teaching or training | Explaining complex ideas | AI literacy and policy training |
 | Engineering or inspection | Traceability, tolerances, sign-off | Assurance for AI used in the field |
 | Data or database work | Data quality, access, lineage | Data governance for AI |
+| Policy, political science or public administration | How rules are made and applied | AI policy and public-sector AI |
 
 The skill that carries across is the same in every row: knowing what could go wrong, who is accountable, and how to prove the right checks were done.
+
+This holds early in your career too. An internship or first job in risk, audit or compliance already gives you the habits AI risk work needs.
 
 ## What governs AI in Canada right now
 - **No federal AI act.** The proposed Artificial Intelligence and Data Act (AIDA) ended when Parliament was prorogued in January 2025. Canada's national AI strategy, launched in June 2026, is a plan and investment, not a law.
@@ -82,6 +86,9 @@ Keep each one to two or three pages. Share them as PDFs on LinkedIn, or bring th
 - Privacy analyst, with AI in the duties
 - Third-party or vendor risk analyst
 - IT risk or GRC analyst
+- AI policy analyst (government and public bodies)
+
+If you have a technical background, look at AI security architect, AI red team specialist, privacy engineer and GRC engineer roles too.
 
 Many postings only mention AI in the duties, not the title. Search for "responsible AI" or "AI risk" in the full description too.
 
