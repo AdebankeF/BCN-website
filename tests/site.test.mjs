@@ -251,3 +251,40 @@ test('member stories leave out the No answers and off-rule rows', async () => {
   assert.equal(new Set(rows).size, rows.length, 'a story appears twice');
 });
 
+
+// Security headers (public/_headers, 2026-10-27): the policy blocks anything inline or from another site
+// that it doesn't name, so the built pages must stay inside it or they would silently break.
+test('security headers are set for every page', () => {
+  const headers = readFileSync(join(dist, '_headers'), 'utf8');
+  for (const h of ['Content-Security-Policy:', 'Strict-Transport-Security:', 'X-Content-Type-Options: nosniff',
+    'X-Frame-Options: DENY', 'Referrer-Policy:', 'Permissions-Policy:']) {
+    assert.ok(headers.includes(h), `public/_headers is missing ${h}`);
+  }
+  const sitePolicy = headers.split('/admin/*')[0];
+  assert.doesNotMatch(sitePolicy, /unsafe-inline|unsafe-eval/, 'the site-wide policy allows inline code');
+});
+
+test('pages have no inline scripts, styles or handlers, and load nothing from other sites', () => {
+  const allowedScripts = ['https://static.cloudflareinsights.com/'];
+  for (const { path, html } of pages) {
+    for (const tag of html.match(/<script\b[^>]*>/g) || []) {
+      if (/type="application\/ld\+json"/.test(tag)) continue;  // data, not code
+      const src = (tag.match(/\bsrc="([^"]+)"/) || [])[1];
+      assert.ok(src, `${path}: inline <script> (move it to a file)`);
+      assert.ok(src.startsWith('/') || allowedScripts.some((a) => src.startsWith(a)), `${path}: script from ${src}`);
+    }
+    assert.doesNotMatch(html, /<style\b/, `${path}: inline <style>`);
+    assert.doesNotMatch(html, /\sstyle="/, `${path}: inline style=""`);
+    assert.doesNotMatch(html, /\son[a-z]+="/, `${path}: inline event handler`);
+    assert.doesNotMatch(html, /fonts\.googleapis|fonts\.gstatic/, `${path}: fonts come from this site`);
+    for (const m of html.matchAll(/<(?:link[^>]*rel="stylesheet"|img|iframe|source)[^>]*\b(?:href|src|srcset)="(https?:\/\/[^"/]+)/g)) {
+      assert.ok(['https://i.ytimg.com'].includes(m[1]), `${path}: loads ${m[1]} (add it to public/_headers first)`);
+    }
+    assert.doesNotMatch(html, /<form[^>]*action="https?:/, `${path}: forms post to this site only`);
+  }
+});
+
+test('the blog editor script is pinned to an exact file', () => {
+  const admin = readFileSync(join(dist, 'admin', 'index.html'), 'utf8');
+  assert.match(admin, /decap-cms@\d+\.\d+\.\d+\/dist\/decap-cms\.js" integrity="sha384-[^"]+" crossorigin="anonymous"/);
+});
