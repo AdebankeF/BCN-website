@@ -1,0 +1,91 @@
+---
+title: How to move into AI governance in Canada from the job you already have
+description: What AI governance work is, which backgrounds already fit, the rules that apply in Canada today, what to learn first and the job titles to search.
+date: 2026-10-27
+author: Black Catalyst Network
+draft: false
+faq:
+  - q: Do I need a tech background to work in AI governance?
+    a: No. Much of the work is risk, law, audit, privacy, procurement and project management applied to AI systems. You need to understand how AI systems are built and used, but most roles do not ask you to build models yourself.
+  - q: Is there an AI law in Canada?
+    a: As of October 2026 there is no single federal AI act. The proposed Artificial Intelligence and Data Act ended in January 2025. AI use in Canada is governed by privacy laws, sector rules such as OSFI Guideline E-23 for banks and insurers, Ontario's AI disclosure rule for job postings, and the federal Directive on Automated Decision-Making for government. Check official sources, because this is changing.
+  - q: Do I need a certification to get an AI governance job?
+    a: Usually not. Employers often list certifications as preferred, not required. A small portfolio that shows you can run a risk assessment or an AI inventory often says more than a certificate on its own.
+---
+*Rules in this area change quickly. This guide reflects what applies in Canada as of October 2026, so check the official sources before you rely on any of it.*
+
+AI governance is the work of making sure an organisation uses AI safely, fairly and within the law. Someone has to know which AI tools the organisation uses, what could go wrong with each one, who signed off, and what evidence proves the checks were done.
+
+That work rarely needs a brand new career. It needs people who already understand risk, controls, law, people or projects, and who learn how AI changes that work. If you built that experience before moving to Canada, it still counts here.
+
+## What the work looks like
+Most AI governance roles involve some mix of these tasks:
+
+- **AI inventory:** listing every AI system the organisation uses or buys, who owns it and what it decides.
+- **Risk assessments:** rating each system for harm to people, the business and the law.
+- **Impact assessments:** looking at who a system affects and how, before it goes live.
+- **Third-party AI risk:** checking the AI inside the tools a company buys.
+- **Controls and evidence:** setting the checks, then keeping the records that show they happened.
+- **Policy and training:** writing the rules for using AI at work, and teaching people to follow them.
+
+## Where your background already fits
+| If you work in | You already bring | AI governance angle |
+|---|---|---|
+| Accounting or audit | Controls, testing, evidence | AI controls and audit |
+| Compliance or AML | Regulation, monitoring, reporting | Model risk and AI compliance |
+| Law or privacy | Privacy law, consent, contracts | AI and privacy compliance |
+| HR or recruiting | Fair hiring, employee records | AI in hiring |
+| Project management | Delivery, risks, stakeholders | AI governance or AI implementation programs |
+| IT risk, GRC or cybersecurity | Risk frameworks, security controls | AI risk and AI security |
+| Procurement | Vendor checks, contracts | Third-party AI risk |
+| Quality assurance or testing | Test plans, defects, sign-off | AI testing and assurance |
+| Nursing or health care | Patient safety, clinical judgement | Oversight of AI in health care |
+| Teaching or training | Explaining complex ideas | AI literacy and policy training |
+| Engineering or inspection | Traceability, tolerances, sign-off | Assurance for AI used in the field |
+| Data or database work | Data quality, access, lineage | Data governance for AI |
+
+The skill that carries across is the same in every row: knowing what could go wrong, who is accountable, and how to prove the right checks were done.
+
+## What governs AI in Canada right now
+- **No federal AI act.** The proposed Artificial Intelligence and Data Act (AIDA) ended when Parliament was prorogued in January 2025. Canada's national AI strategy, launched in June 2026, is a plan and investment, not a law.
+- **Privacy laws apply.** The federal privacy law (PIPEDA) and provincial laws cover personal information used by AI. Quebec's Law 25 requires organisations to tell people when a decision about them is made only by automated processing.
+- **Banks and insurers:** OSFI's Guideline E-23 on model risk management, which covers AI and machine learning models, takes effect for federally regulated financial institutions on May 1, 2027. Banks are hiring for this now.
+- **Hiring in Ontario:** since January 1, 2026, employers with 25 or more employees must say in public job postings if they use AI to screen, assess or select applicants.
+- **Federal government:** the Treasury Board's Directive on Automated Decision-Making requires an Algorithmic Impact Assessment before a federal institution uses an automated decision system. The assessment tool is public, so you can practise with it.
+- **Frameworks employers use:** the NIST AI Risk Management Framework (free), ISO/IEC 42001 for AI management systems, and the EU AI Act for Canadian companies that sell into Europe.
+
+## What to learn first
+1. **How AI systems work:** what training data, models and outputs are, and the AI lifecycle from idea to retirement.
+2. **One framework, well:** start with the NIST AI Risk Management Framework. It is free and widely used.
+3. **ISO/IEC 42001:** enough to explain what an AI management system is.
+4. **The Canadian rules for your sector:** from the list above.
+5. **The core tasks:** an AI inventory, a risk assessment, an impact assessment and a third-party AI questionnaire.
+
+Certifications can help, but you don't need one to start applying. Many postings list them as preferred, not required.
+
+## Build proof, not just knowledge
+Employers want to see that you can do the work. Three small projects make a strong portfolio:
+
+1. **An AI inventory and risk register** for a made-up company with five AI tools.
+2. **An impact assessment** of a made-up hiring chatbot, using the federal Algorithmic Impact Assessment questions.
+3. **A vendor questionnaire** you would send before buying an AI tool.
+
+Keep each one to two or three pages. Share them as PDFs on LinkedIn, or bring them to interviews.
+
+## Job titles to search in Canada
+- AI governance analyst or lead
+- Responsible AI analyst
+- AI risk analyst or manager
+- Model risk analyst (banks and insurers)
+- AI governance program manager
+- AI implementation project manager
+- Privacy analyst, with AI in the duties
+- Third-party or vendor risk analyst
+- IT risk or GRC analyst
+
+Many postings only mention AI in the duties, not the title. Search for "responsible AI" or "AI risk" in the full description too.
+
+## See where you fit
+The free [BCN career app](https://careers.blackcatalystnetwork.ca) includes AI governance and responsible AI analyst, IT risk and GRC, privacy, data governance and vendor risk roles. Upload your resume and it shows your match and the gaps to close for each one.
+
+Most people who move into AI governance don't start from zero. Find where your experience fits, close a few gaps, and show your work.
