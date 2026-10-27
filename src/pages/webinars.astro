@@ -9,11 +9,11 @@ const recordings = site.webinarPlaylistId ? await latestVideos(6, site.webinarPl
 const playlistUrl = recordings.length > 0 ? `https://www.youtube.com/playlist?list=${site.webinarPlaylistId}` : CHANNEL_URL;
 const signUp = site.newsletterUrl || mailto('Webinars');
 ---
-<Base title="Webinars" description="Free live webinars on Google Meet for Black professionals and skilled newcomers in Canada: resumes, interviews, LinkedIn and careers by sector.">
+<Base title="Webinars" description="Free live online webinars for Black professionals and skilled newcomers in Canada: resumes, interviews, LinkedIn and careers by sector.">
   <section class="section">
     <div class="wrap narrow">
       <h1>Webinars</h1>
-      <p class="lead">Free live sessions on Google Meet with professionals working in their field. Resumes, interviews, LinkedIn and careers by sector, with time for your questions.</p>
+      <p class="lead">Free live online sessions with professionals working in their field. Resumes, interviews, LinkedIn and careers by sector, with time for your questions.</p>
       <div class="actions">
         <a class="btn" href={signUp}>Get webinar invites</a>
         <a class="btn ghost" href={playlistUrl}>Watch recordings</a>
