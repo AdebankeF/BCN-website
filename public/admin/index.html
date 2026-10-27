@@ -9,7 +9,10 @@
   </head>
   <body>
     <script>window.CMS_MANUAL_INIT = true;</script>
-    <script src="https://unpkg.com/decap-cms@3.16.3/dist/decap-cms.js"></script>
+    <!-- integrity: the browser refuses the editor if unpkg ever serves anything but this exact file.
+         Changing the version? Get the new hash: npm pack decap-cms@X.Y.Z, then
+         openssl dgst -sha384 -binary package/dist/decap-cms.js | openssl base64 -A -->
+    <script src="https://unpkg.com/decap-cms@3.16.3/dist/decap-cms.js" integrity="sha384-A/Gdn928CNLufmnGWGs9RM4Q9o8bSNLeJERqBFrBjwzL7FRpoLT3MPF8Tl0+Wd2p" crossorigin="anonymous"></script>
     <script>
       // GitHub sign-in runs on this same site (worker/oauth.js on Cloudflare), whatever its address.
       // Everything else comes from config.yml.
