@@ -17,8 +17,9 @@ import { site, mailto, survey, talentFields } from '../site.config';
           <a class="btn" href="/employers/">Hire through BCN Talent</a>
           <a class="btn ghost" href={mailto('BCN Talent: hiring')}>Contact us</a>
         </div>
+        <p class="seeker">Looking for work? <a href={site.careerApp}>Try the free career app</a></p>
       </div>
-      <img src="/images/photos/handshake.jpg" alt="Two professionals shaking hands in an office" class="photo hero-photo" width="1200" height="900" fetchpriority="high" />
+      <img src="/images/photos/handshake.jpg" srcset="/images/photos/handshake-750.jpg 750w, /images/photos/handshake.jpg 1200w" sizes="(max-width: 760px) 100vw, 45vw" alt="Two professionals shaking hands in an office" class="photo hero-photo" width="1200" height="900" fetchpriority="high" />
     </div>
   </section>
 
@@ -60,7 +61,7 @@ import { site, mailto, survey, talentFields } from '../site.config';
 
   <section class="section soft">
     <div class="wrap photo-split">
-      <img src="/images/photos/professional-white-polo.jpg" alt="A smiling professional leaning against a wall outdoors" class="photo portrait" width="900" height="1125" loading="lazy" />
+      <img src="/images/photos/professional-white-polo.jpg" srcset="/images/photos/professional-white-polo-600.jpg 600w, /images/photos/professional-white-polo.jpg 900w" sizes="(max-width: 760px) 100vw, 360px" alt="A smiling professional leaning against a wall outdoors" class="photo portrait" width="900" height="1125" loading="lazy" />
       <div>
         <h2>Looking for work?</h2>
         <p class="lead">Free career app, resume template, videos and guides.</p>
@@ -76,6 +77,8 @@ import { site, mailto, survey, talentFields } from '../site.config';
   .hero-photo { aspect-ratio: 4 / 3; }
   .portrait { max-height: 440px; aspect-ratio: 4 / 5; width: auto; max-width: 100%; justify-self: center; }
   .fields { max-width: 760px; }
+  .seeker { margin: 20px 0 0; }
+  .seeker a { display: inline-block; padding: 10px 0; font-weight: 600; color: var(--green-dark); }
   @media (max-width: 760px) {
     .hero { padding: 48px 0; }
     .hero-grid { grid-template-columns: 1fr; }
