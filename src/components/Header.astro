@@ -33,7 +33,7 @@ const current = (href: string) => path === href || path.startsWith(href);
   @media (max-width: 920px) {
     .links { display: none; }
     .mobile { display: block; }
-    .mobile summary { list-style: none; cursor: pointer; padding: 10px; display: grid; gap: 5px; }
+    .mobile summary { list-style: none; cursor: pointer; padding: 10px; min-height: 44px; min-width: 44px; display: grid; gap: 5px; align-content: center; justify-items: center; }
     .mobile summary::-webkit-details-marker { display: none; }
     .mobile summary span { display: block; width: 24px; height: 2px; background: var(--navy); }
     .mobile summary .close { display: none; color: var(--navy); }
