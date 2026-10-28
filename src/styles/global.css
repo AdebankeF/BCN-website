@@ -81,7 +81,7 @@ p { margin: 0 0 1em; }
 }
 .card p { color: var(--muted); }
 .card .btn, .card .more { margin-top: auto; align-self: flex-start; }
-.card .more { font-weight: 600; text-decoration: none; }
+.card .more { font-weight: 600; text-decoration: none; display: inline-block; padding: 10px 0; }
 .card .price { font-size: 1.75rem; font-weight: 700; margin: 0 0 0.5em; }
 .bar { width: 48px; height: 5px; border-radius: 3px; background: var(--gold); margin-bottom: 16px; }
 

@@ -15,8 +15,11 @@ const posts = await publishedPosts();
   <section class="section">
     <div class="wrap">
       <div class="photo-split head">
-        <h1>For job seekers</h1>
-        <img src="/images/photos/job-search-laptop.jpg" alt="A job seeker working on a laptop at home" class="photo" width="1200" height="900" fetchpriority="high" />
+        <div>
+          <h1>For job seekers</h1>
+          <div class="actions"><a class="btn" href={site.careerApp}>Open the free career app</a></div>
+        </div>
+        <img src="/images/photos/job-search-laptop.jpg" srcset="/images/photos/job-search-laptop-750.jpg 750w, /images/photos/job-search-laptop.jpg 1200w" sizes="(max-width: 760px) 100vw, 45vw" alt="A job seeker working on a laptop at home" class="photo" width="1200" height="900" fetchpriority="high" />
       </div>
       <div class="grid">
         <div class="card">
@@ -28,8 +31,8 @@ const posts = await publishedPosts();
         <div class="card">
           <div class="bar"></div>
           <h3>Resume template</h3>
-          <p>ATS-friendly template and guide.</p>
-          <a class="more" href={site.resumeTemplate}>Download →</a>
+          <p>A template that hiring software (ATS, applicant tracking systems) can read, plus a guide.</p>
+          <a class="more" href={site.resumeTemplate}>See the templates →</a>
         </div>
         <div class="card">
           <div class="bar"></div>
