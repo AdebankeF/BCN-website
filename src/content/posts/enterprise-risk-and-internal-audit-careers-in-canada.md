@@ -69,6 +69,14 @@ Employers hire risk and audit staff mostly on experience. Credentials help you s
 - Audit and consulting firms, in their risk advisory teams
 - Large employers in retail, telecom, health and transport
 
+## A 30-day plan to get started
+1. **Week 1, the frameworks:** read the basics of COSO ERM and ISO 31000. If you lean towards IT risk or GRC, add the NIST Cybersecurity Framework 2.0, which is free.
+2. **Week 2, a risk assessment:** pick a made-up company, list ten risks, and rate each one for likelihood and impact.
+3. **Week 3, a risk register and audit findings:** turn that assessment into a risk register in Excel, with owners, controls and key risk indicators. Then write three short audit findings, each with what you found, the rule or standard it breaks, the cause, the effect and your recommendation.
+4. **Week 4, the market:** read ten Canadian job descriptions for your target title. Note the words and tools that keep coming up, update your resume to match your real experience to them, and start applying.
+
+At the end you have two work samples to bring to interviews, and you speak the same language as the postings.
+
 ## Make your resume read as Canadian
 - Name the work in Canadian terms: RCSA (risk and control self-assessment), key risk indicators (KRIs), control testing, audit findings and remediation.
 - Show scope with real numbers you can back up, such as how many audits you led, how many controls you tested or how many business units your risk register covered.
