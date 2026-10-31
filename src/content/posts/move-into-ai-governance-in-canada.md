@@ -74,15 +74,18 @@ This holds early in your career too. An internship or first job in risk, audit o
 Certifications can help, but you don't need one to start applying. Many postings list them as preferred, not required.
 
 ## Build proof, not just knowledge
-Employers want to see that you can do the work. A few small projects make a strong portfolio:
+Employers want to see that you can do the work. Start by reading five Canadian AI governance postings and marking the duties you already do, even under a different name. That tells you what your projects need to prove, and gives you the words for your resume.
 
-1. **An AI inventory and risk register** for a made-up company with five AI tools.
-2. **An impact assessment** of a made-up hiring chatbot, using the federal Algorithmic Impact Assessment questions.
-3. **A vendor questionnaire** you would send before buying an AI tool.
-4. **An AI content policy** for a marketing team: what may be made with AI, what must be labelled, and who approves it.
-5. **An AI complaint case:** take a made-up customer complaint about an AI decision and write down the decision, the evidence, who owned it and how it was escalated.
+A few small projects make a strong portfolio:
 
-Keep each one to two or three pages. Share them as PDFs on LinkedIn, or bring them to interviews.
+1. **An AI hiring tool policy and risk register.** Write a one-page policy for a made-up AI tool that screens job applicants: what applicant data it may use, who approves it, and when a person must review its decisions. Then build a risk register with the risk, its impact, likelihood, owner, recommended control and status. Our free [AI risk register template (Excel)](/downloads/BCN-AI-risk-register-template.xlsx) comes with five sample risks to start from, including international resumes being misread, a risk many newcomers know first-hand.
+2. **An AI inventory** for a made-up company with five AI tools: what each one does, who owns it and what it decides.
+3. **An impact assessment** of a made-up hiring chatbot, using the federal Algorithmic Impact Assessment questions.
+4. **A vendor questionnaire** you would send before buying an AI tool.
+5. **An AI content policy** for a marketing team: what may be made with AI, what must be labelled, and who approves it.
+6. **An AI complaint case:** take a made-up customer complaint about an AI decision and write down the decision, the evidence, who owned it and how it was escalated.
+
+Keep each one to two or three pages. Share them as PDFs on LinkedIn, or bring them to interviews: when you're asked about AI risk, walk through one risk from your register, how you rated it and the control you chose.
 
 ## Job titles to search in Canada
 - AI governance analyst or lead
