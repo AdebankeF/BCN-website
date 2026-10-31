@@ -84,6 +84,8 @@ Employers want to see that you can do the work. A few small projects make a stro
 
 Keep each one to two or three pages. Share them as PDFs on LinkedIn, or bring them to interviews.
 
+For a step-by-step version of the first two, with a free Excel template, see [your first AI governance portfolio project](/resources/first-ai-governance-portfolio-project/).
+
 ## Job titles to search in Canada
 - AI governance analyst or lead
 - Responsible AI analyst
