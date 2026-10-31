@@ -78,7 +78,7 @@ Employers want to see that you can do the work. Start by reading five Canadian A
 
 A few small projects make a strong portfolio:
 
-1. **An AI hiring tool policy and risk register.** Write a one-page policy for a made-up AI tool that screens job applicants: what applicant data it may use, who approves it, and when a person must review its decisions. Then build a risk register with the risk, its impact, likelihood, owner, recommended control and status. Our free [AI risk register template (Excel)](/downloads/BCN-AI-risk-register-template.xlsx) comes with five sample risks to start from, including international resumes being misread, a risk many newcomers know first-hand.
+1. **An AI hiring tool policy and risk register.** Write a one-page policy for a made-up AI tool that screens job applicants: what applicant data it may use, who approves it, and when a person must review its decisions. Then build a risk register with the risk, its impact, likelihood, owner, recommended control and status. Our free [AI risk register template (Excel)](/downloads/BCN-AI-risk-register-template.xlsx) comes with five sample risks to start from, including international resumes being misread, a risk many newcomers know first-hand. If you work in HR, our guide on [moving from HR to AI governance](/resources/hr-to-ai-governance-in-canada/) walks through this project step by step.
 2. **An AI inventory** for a made-up company with five AI tools: what each one does, who owns it and what it decides.
 3. **An impact assessment** of a made-up hiring chatbot, using the federal Algorithmic Impact Assessment questions.
 4. **A vendor questionnaire** you would send before buying an AI tool.
