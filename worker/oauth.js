@@ -8,7 +8,8 @@ export async function auth(request, env) {
   const github = new URL('https://github.com/login/oauth/authorize');
   github.searchParams.set('client_id', env.GITHUB_CLIENT_ID);
   github.searchParams.set('redirect_uri', `${origin}/api/callback`);
-  github.searchParams.set('scope', 'repo,user');
+  // 'repo' is all Decap needs to save posts; 'user' (changing the GitHub profile) was never used
+  github.searchParams.set('scope', 'repo');
   github.searchParams.set('state', state);
   return new Response(null, {
     status: 302,
@@ -60,6 +61,12 @@ function reply(status, content) {
     headers: {
       'Content-Type': 'text/html; charset=utf-8',
       'Cache-Control': 'no-store',
+      // This page skips public/_headers (the Worker answers it), so it carries its own: only its own
+      // short script runs, no other site can frame it, and the token never leaks in a Referer
+      'Content-Security-Policy': "default-src 'none'; script-src 'unsafe-inline'; base-uri 'none'; frame-ancestors 'none'",
+      'X-Frame-Options': 'DENY',
+      'X-Content-Type-Options': 'nosniff',
+      'Referrer-Policy': 'no-referrer',
       'Set-Cookie': 'decap_oauth_state=; Path=/api; HttpOnly; Secure; SameSite=Lax; Max-Age=0',
     },
   });
