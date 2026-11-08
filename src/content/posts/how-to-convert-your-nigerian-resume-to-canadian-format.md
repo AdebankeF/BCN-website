@@ -4,6 +4,13 @@ description: What to remove, how to cut the length, how to translate your experi
 date: 2026-08-01
 author: Banks
 draft: false
+faq:
+  - q: Should I put a photo or my date of birth on a Canadian resume?
+    a: No. Leave out your photo, date of birth, marital status, gender, nationality, religion and number of children. Canadian employers are not allowed to consider these, and including them can make a recruiter uncomfortable.
+  - q: How long should a Canadian resume be?
+    a: One page early in your career and two pages at most for experienced professionals. Give your two most recent roles the most detail and older roles a line or two.
+  - q: Do I need a WES or other credential assessment to apply for jobs in Canada?
+    a: It depends on your field. Regulated professions such as engineering, nursing, accounting and teaching generally need one. Many roles in tech, marketing, customer success and operations do not, so check what your target roles ask for before you pay.
 ---
 Resume formatting is the single most discussed topic in our community. Not because people write bad CVs — most of our members have strong, well-organised documents that worked perfectly well at home. The problem is that a Canadian recruiter reads a resume differently than a Nigerian one, and a document that signals “thorough and credentialed” in Lagos can signal “doesn’t know the market” in Calgary.
 
@@ -112,3 +119,8 @@ If you don’t have status yet, don’t claim otherwise. Be accurate about where
 Whether you need a WES or other credential evaluation depends entirely on your sector. Regulated professions — engineering, nursing, accounting, teaching — generally do. Many roles in tech, marketing, customer success, and operations do not, and paying for an assessment nobody asked for is a common and expensive mistake.
 
 Check the specific requirements for your target roles before spending the money. If you’ve already had an assessment done, list it under Education.
+
+## Next steps
+- Start from our free [ATS-friendly resume template](https://careers.blackcatalystnetwork.ca/careers/resume-template/), which already follows the formatting rules above.
+- Upload your new resume to the free [BCN career app](https://careers.blackcatalystnetwork.ca) to see which Canadian roles it matches and the gaps to close.
+- Choosing an AI tool to help with the rewrite? Read [how to choose which AI agent to use for your resume](/resources/choose-an-ai-tool-for-your-resume/).

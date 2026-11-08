@@ -4,6 +4,13 @@ description: Roles to target, the two licensing pathways and what changes when y
 date: 2026-10-24
 author: Black Catalyst Network
 draft: false
+faq:
+  - q: Can I work as an architect in Canada with a licence from another country?
+    a: Not under the title "architect" until you are licensed by the provincial association, such as the AAA in Alberta. You can work in an architecture firm in a related role, such as architectural designer or technologist, while you go through licensing.
+  - q: How long does it take an internationally trained architect to get licensed in Canada?
+    a: For most newcomers it takes about three to four years through credential certification with the CACB, supervised hours, the ExAC exam and an interview. Architects with long practice at home may qualify for the faster BEFA pathway. Check current requirements with the CACB and your provincial association.
+  - q: What jobs can an internationally trained architect get while licensing?
+    a: Architectural designer, architectural technologist and architecture project coordinator are the closest fits. Residential, interior or kitchen design roles can also be stepping stones that count as relevant experience.
 ---
 A guide for BCN members, based on an interview with a Nigerian-registered architect and former firm owner. They are now in their third year in an architecture role in Alberta. Read [the full interview](/resources/architecture-here-is-not-for-the-faint-hearted/) in his own words.
 
