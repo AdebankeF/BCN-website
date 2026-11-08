@@ -119,6 +119,13 @@ test('Cloudflare hosting: redirects, editor sign-in and weekly rebuild (Banks, 2
   for (const f of ['wrangler.jsonc', 'worker/index.js', 'worker/oauth.js', '.github/workflows/weekly-rebuild.yml']) assert.ok(existsSync(new URL(`../${f}`, import.meta.url)), `${f} missing`);
   // The sign-in token only ever goes back to this same site
   assert.match(readFileSync(new URL('../worker/oauth.js', import.meta.url), 'utf8'), /e\.origin !== window\.location\.origin/);
+  // Security audit (2026-11-07): GitHub sign-in asks only for 'repo', its page sends its own headers,
+  // and the weekly rebuild uses the exact wrangler in package.json
+  const oauth = readFileSync(new URL('../worker/oauth.js', import.meta.url), 'utf8');
+  assert.match(oauth, /set\('scope', 'repo'\)/);
+  assert.match(oauth, /'Content-Security-Policy': "default-src 'none'/);
+  assert.doesNotMatch(readFileSync(new URL('../.github/workflows/weekly-rebuild.yml', import.meta.url), 'utf8'), /wrangler@/);
+  assert.match(readFileSync(new URL('../package.json', import.meta.url), 'utf8'), /"wrangler": "\d+\.\d+\.\d+"/);
   // Only /api/* wakes the Worker; pages come straight from the static files
   assert.match(readFileSync(new URL('../wrangler.jsonc', import.meta.url), 'utf8'), /"run_worker_first": \["\/api\/\*"\]/);
 });
