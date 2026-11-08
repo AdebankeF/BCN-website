@@ -4,6 +4,13 @@ description: Takeaways from BCN's expert panel on moving into Canadian marketing
 date: 2026-07-25
 author: Banks
 draft: false
+faq:
+  - q: What marketing and communications roles should newcomers look for in Canada?
+    a: Look beyond the titles you held at home. Roles such as communications specialist, change management and issues management often need the writing and strategy skills you already have. Canadian employers also value specialists, for example in content strategy, performance marketing or corporate communications.
+  - q: How is marketing work in Canada different from Nigeria?
+    a: Canadian employers tend to hire specialists rather than generalists, expect you to handle some of your own design, video or content work, and welcome people who speak up, challenge ideas and negotiate.
+  - q: Should I take an entry-level marketing job to get into the Canadian market?
+    a: Not if you have senior experience and are staying in the same lane. Aim for roles that match your level, and step down only if you are deliberately changing to a new specialization.
 ---
 Entering the Canadian marketing and communications job market as a skilled newcomer can feel like a daunting hurdle. However, success is not only possible—it is achievable with the right strategy, mindset, and adaptability.
 
