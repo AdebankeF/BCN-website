@@ -19,9 +19,9 @@ AI tools let marketers do work that used to need an engineer or an agency: build
 This guide gives you 11 projects, each with what to **learn**, what to **practise** and **why** it matters. Projects 1 to 5 need no ad budget, so you can start today, with or without a marketing job. Projects 6 to 11 need access to real ad, website or email accounts, through a job, a small project of your own or volunteer work. If you worked in marketing before moving to Canada, your experience still counts: these skills sit on top of it.
 
 ## Pick a lane, then build around it
-AI makes it easy for anyone to launch a product, so getting noticed is harder than ever. That puts strong marketers in demand, especially specialists. Being "good" at a bit of everything is the weakest position. Choose one lane, such as paid social, search, email and lifecycle, content, founder or personal branding, or creator-led campaigns, and go deep. Keep a working knowledge of the rest, so you can see how your lane fits the whole picture.
+AI makes it easy for anyone to launch a product, so getting noticed is harder than ever. That puts strong marketers in demand, especially specialists. Being "good" at a bit of everything is the weakest position. Choose one lane, such as paid social, search, email and lifecycle, content, founder or personal branding, or creator-led campaigns, and go deep. Keep a working knowledge of the rest, so you can see how your lane fits the whole picture. This matches what our panel of marketers said about Canadian employers valuing specialists over generalists.
 
-Don't chase labels either. New titles for marketers appear every year. What lasts is being the person who asks "what problem do we have here, and how can we solve it?", then sets up tests to find the answer. This matches what our panel of marketers said about Canadian employers valuing specialists over generalists.
+Don't chase labels either. New titles for marketers appear every year. What lasts is being the person who asks "what problem do we have here, and how can we solve it?", then sets up tests to find the answer.
 
 Whatever your lane, the strongest marketers tend to share the same habits:
 - **Start from the problem,** not the tactic or the tool.
