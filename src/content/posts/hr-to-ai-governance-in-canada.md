@@ -89,6 +89,14 @@ Steps 1 and 2 are for everyone.
 - **Practise:** map one process, such as onboarding a new hire, step by step. Mark where AI or automation could help and where a person must check or sign off.
 - **Why:** most AI in HR arrives inside the systems you already use. People who understand both the process and the system are the ones asked to set it up.
 
+## What the tools can't do for you
+Learning the tools takes a weekend. Knowing what to point them at takes longer, and that is the part employers pay for.
+
+- **AI amplifies your judgement, good or bad.** A tool that drafts job ads will copy a biased requirement as quickly as a fair one. Your HR knowledge is what catches it.
+- **Messy data gives confident wrong answers.** If job titles are spelled five ways or half the exit reasons are blank, a dashboard or an AI summary will still look polished. Clean and check the data first.
+- **Don't build something only you can run.** If a prompt library, dashboard or workflow lives on one person's laptop, it stops the week they're on leave. Write down how it works, store it where the team can reach it, and keep a record of what it did and why.
+- **Learning is not the same as being hired.** These skills make you stronger in any HR role, but they don't replace applying, networking and interview practice. Build them alongside your job search, not instead of it.
+
 ## Show your work
 Pick two or three of the projects above, ideally ones that fit your path.
 
