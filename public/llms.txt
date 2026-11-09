@@ -10,7 +10,8 @@ Goal: 1 million Black professionals and skilled newcomers working in their chose
 - [Capability statement (PDF)](https://blackcatalystnetwork.ca/downloads/BCN-capability-statement.pdf)
 
 ## For job seekers
-- [For job seekers](https://blackcatalystnetwork.ca/resources/): free career app, resume template, webinars, videos and guides
+- [For job seekers](https://blackcatalystnetwork.ca/resources/): free career app, resume template, job tracker, webinars, videos and guides
+- [Job tracker (Excel)](https://blackcatalystnetwork.ca/downloads/BCN-job-tracker-template.xlsx): free spreadsheet to track applications, follow-ups and interviews
 - [Webinars](https://blackcatalystnetwork.ca/webinars/): free live online sessions, past topics and recordings
 - [BCN career app](https://careers.blackcatalystnetwork.ca): matches your experience to Canadian roles and shows your skill gaps
 
