@@ -182,6 +182,12 @@ test('the job seekers page always links to the YouTube channel', () => {
   assert.match(page, /href="https:\/\/www\.youtube\.com\/@BlackCatalystNetwork"/);
 });
 
+test('the job tracker template is published and linked from For job seekers', () => {
+  assert.ok(existsSync(join(dist, 'downloads/BCN-job-tracker-template.xlsx')), 'job tracker missing from public/downloads');
+  const page = readFileSync(join(dist, 'resources/index.html'), 'utf8');
+  assert.match(page, /href="\/downloads\/BCN-job-tracker-template\.xlsx"/);
+});
+
 test('the capability statement is published and follows the locked rules', () => {
   assert.ok(existsSync(join(dist, 'downloads/BCN-capability-statement.pdf')), 'PDF missing from public/downloads');
   const employers = readFileSync(join(dist, 'employers/index.html'), 'utf8');
