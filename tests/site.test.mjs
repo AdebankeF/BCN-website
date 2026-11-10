@@ -101,6 +101,7 @@ test('every footer shows the BEBC emblem and #B8001 (Banks, 2026-10-24)', () => 
     assert.match(footer, /#B8001/, `${path}: no #B8001 in the footer`);
     assert.match(footer, /href="https:\/\/maps\.app\.goo\.gl\/wp2SWk2LcFS8ABYY7"/, `${path}: no Google review link in the footer`);
     assert.match(footer, /href="https:\/\/forms\.gle\/svaFpCjj4Ar6eRz27"/, `${path}: no testimonial form link in the footer`);
+    assert.match(footer, /href="https:\/\/calendar\.app\.google\/YTeGdb58SaM6V5qJ6"/, `${path}: no Book a call link in the footer (the phone stays off the site, so this is the call route)`);
   }
 });
 

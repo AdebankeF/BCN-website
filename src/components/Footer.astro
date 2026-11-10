@@ -28,6 +28,7 @@ const names: Record<string, string> = { linkedin: 'LinkedIn', facebook: 'Faceboo
     <div>
       <span class="head">Contact</span>
       <a href={`mailto:${site.email}`}>{site.email}</a>
+      {site.bookingUrl && <a href={site.bookingUrl}>Book a call</a>}
       <span>{site.city}</span>
       {site.newsletterUrl && <a href={site.newsletterUrl}>Newsletter</a>}
       {site.storyFormUrl && <a href={site.storyFormUrl}>Share your story</a>}
