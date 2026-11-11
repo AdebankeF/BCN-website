@@ -36,7 +36,6 @@ test('every page has a title and a description', () => {
 
 // Each entry: what must never appear on the public site, and why.
 const banned = [
-  [/403[\s.-]*889[\s.-]*4257/, 'admin phone stays off the website'],
   [/belvedere|T2A\s*0M3/i, 'the street address stays off the website (emails only, for CASL)'],
   [/5,000/, 'community size is 3,000+'],
   [/buy social/i, 'Buy Social Canada was removed; only BEBC #B8001'],
@@ -60,6 +59,8 @@ const banned = [
 test('no page breaks a locked rule', () => {
   for (const { path, html } of pages) {
     const body = text(html);
+    // The phone goes in the footer only (Banks, 2026-11-11), never in page copy.
+    assert.doesNotMatch(text(html.slice(0, html.indexOf('<footer'))), /403[\s.-]*889[\s.-]*4257/, `${path}: the phone number belongs in the footer only`);
     for (const [pattern, why] of banned) {
       assert.doesNotMatch(body, pattern, `${path}: ${why}`);
     }
@@ -101,6 +102,7 @@ test('every footer shows the BEBC emblem and #B8001 (Banks, 2026-10-24)', () => 
     assert.match(footer, /#B8001/, `${path}: no #B8001 in the footer`);
     assert.match(footer, /href="https:\/\/maps\.app\.goo\.gl\/wp2SWk2LcFS8ABYY7"/, `${path}: no Google review link in the footer`);
     assert.match(footer, /href="https:\/\/forms\.gle\/svaFpCjj4Ar6eRz27"/, `${path}: no testimonial form link in the footer`);
+    assert.match(footer, /href="tel:\+1-403-889-4257"[^>]*>403-889-4257</, `${path}: no tap-to-call phone in the footer (Banks, 2026-11-11)`);
   }
 });
 
