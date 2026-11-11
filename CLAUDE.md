@@ -19,7 +19,7 @@ The public website for **Black Catalyst Network (BCN)**, blackcatalystnetwork.ca
 - **Community referrals:** "Community referrals, no vouching, no guarantees." Never mix this with the BCN Talent wording.
 - No employment agency licence number is held yet; never claim one. Never claim immigration or sponsorship help.
 - Booking uses Google Calendar Appointment Schedules, not Calendly.
-- Keep the admin phone off the website. Never publish WhatsApp messages, employer names from the groups, salaries or member emails, and say "sector community groups", not WhatsApp.
+- Phone 403-889-4257 goes in every footer as a tap-to-call link and nowhere else on the site (Banks, 2026-11-11; `site.phone`, same in the app footer). Never publish WhatsApp messages, employer names from the groups, salaries or member emails, and say "sector community groups", not WhatsApp.
 - Never mention Western Financial Group.
 - Referrals are one route among several (events, interview prep, resumes, the career app). Never suggest people can't get a job without one.
 
