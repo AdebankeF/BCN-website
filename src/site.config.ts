@@ -6,6 +6,8 @@ export const site = {
   url: 'https://blackcatalystnetwork.ca',
   email: 'info@blackcatalystnetwork.ca',
   city: 'Calgary, Alberta',
+  // Footer only, every page (Banks, 2026-11-11). Same number in the career app footer; change both together.
+  phone: '403-889-4257',
   // Mission and goal, Banks's words (2026-10-25); replace the 2026-05-03 mission. The goal is a target, never a result.
   mission: 'Black Catalyst Network helps Black professionals and skilled newcomers land meaningful work in Canada faster, and helps employers hire them.',
   goal: '1 million Black professionals and skilled newcomers working in their chosen field by 2050.',
