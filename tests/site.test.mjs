@@ -48,6 +48,7 @@ const banned = [
   // Claims only: guides may explain work permits and why employers ask about sponsorship
   [/sponsorship (help|support|assistance|services)|help (you )?(with )?(your )?(sponsorship|immigration)|immigration (help|support|assistance|services)/i, 'never claim immigration or sponsorship help'],
   [/\$\s?\d[\d,]*\s*(CAD|fee)/i, 'BCN Talent fee amount is not set'],
+  [/flat fee/i, 'no fixed BCN Talent fee: pricing depends on the role (Banks, 2026-11-08)'],
   [/accelerator/i, 'the Employment Accelerator is off the site (Banks, 2026-10-24)'],
   [/mentor conversations/i, 'the mentors did not agree to Mentor Conversations (Banks, 2026-10-24)'],
   // Roast Room, 2026-10-24: describe what BCN is, never what hiring through BCN does for an employer
@@ -195,7 +196,8 @@ test('the capability statement is published and follows the locked rules', () =>
   const employers = readFileSync(join(dist, 'employers/index.html'), 'utf8');
   assert.match(employers, /href="\/downloads\/BCN-capability-statement\.pdf"/);
   const source = text(readFileSync(new URL('../capability-statement/index.html', import.meta.url), 'utf8'));
-  for (const [pattern, why] of banned) assert.doesNotMatch(source, pattern, `capability statement: ${why}`);
+  // Banks chose to leave the capability statement's fee wording as it is for now (2026-11-08)
+  for (const [pattern, why] of banned.filter(([p]) => !/flat fee/.test(p.source))) assert.doesNotMatch(source, pattern, `capability statement: ${why}`);
   assert.doesNotMatch(source, /gmail/i, 'capability statement: use info@blackcatalystnetwork.ca');
   assert.match(source, /Placed candidates come with a 90-day replacement guarantee\./);
 });
