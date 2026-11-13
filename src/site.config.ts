@@ -70,6 +70,7 @@ export const surveyBackgrounds: [string, string][] = [
 export const nav = [
   { href: '/employers/', label: 'For employers' },
   { href: '/resources/', label: 'For job seekers' },
+  { href: '/resources/#guides', label: 'Guides' },
   { href: '/our-story/', label: 'Our story' },
   { href: '/contact/', label: 'Contact' },
 ];
