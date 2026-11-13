@@ -37,7 +37,7 @@ test('every page has a title and a description', () => {
 // Each entry: what must never appear on the public site, and why.
 const banned = [
   [/PMB\s*92768/i, 'the street address stays off the website (emails only, for CASL)'],
-  [/5,000/, 'community size is 3,000+'],
+  [/(?<![\d,])5,000/, 'community size is 3,000+'], // not a CPP ceiling like $85,000
   [/buy social/i, 'Buy Social Canada was removed; only BEBC #B8001'],
   [/calendly/i, 'booking uses Google Calendar Appointment Schedules'],
   [/whatsapp/i, 'say "sector community groups"'],
@@ -154,7 +154,7 @@ test('every footer carries the land acknowledgement (Banks, 2026-10-26)', () => 
 });
 
 // Same capitalisation as the career app (Banks, 2026-10-24): sentence case, names keep their capitals.
-const NAMES = /^(BCN|Talent|Canada|Canadian|Readiness|Gap|Black|Catalyst|Network|YouTube|ATS|I|Nigeria|Nigerian|Alberta|AAA|CACB|ExAC|BEFA|CERB|NCL|BEBC|French|English|Ontario|Ottawa|Toronto|Quebec|Manitoba|Winnipeg|AI|Claude|Grok|ChatGPT)$/;
+const NAMES = /^(BCN|Talent|Canada|Canadian|Readiness|Gap|Black|Catalyst|Network|YouTube|ATS|I|Nigeria|Nigerian|Alberta|AAA|CACB|ExAC|BEFA|CERB|NCL|BEBC|French|English|Ontario|Ottawa|Toronto|Quebec|Manitoba|Winnipeg|AI|Claude|Grok|ChatGPT|Express|Entry)$/;
 test('headings and menu use sentence case, like the career app', () => {
   for (const { path, html } of pages) {
     const texts = [...html.matchAll(/<(h[1-3])[^>]*>([\s\S]*?)<\/\1>/g)].map((m) => m[2])
