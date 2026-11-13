@@ -29,10 +29,12 @@ The hardest part of a first job in Canada is often the same question: "Do you ha
 - **You become an internal candidate.** Many permanent roles are filled from people already on the team, and some are never posted publicly at all.
 - **You learn how Canadian workplaces run.** Meetings, email style, how decisions get made: you pick it up on the job, with pay.
 
-## 2. One newcomer's story
+## 2. Two newcomers' stories
 A newcomer joined that same company on a data analyst contract. About three months in, they offered to make her permanent. Around the same time, another company offered her a permanent role. When she told her manager she was leaving, the company matched the offer. In her last full-time job she earned about $67,000; she now earns about $140,000.
 
-That is one person's story, not a typical result. But it shows how a contract can work: the team saw her work up close, and she had a second offer to negotiate with.
+We also know a newcomer whose one-year contract turned into a permanent role at the end of the year. It took longer, but the result was the same: a team that already knew their work chose to keep them.
+
+These are two people's stories, not typical results. But they show how a contract can work: the team sees your work up close, and you have something real to negotiate with.
 
 Keep the trade-off in view. A contract can end on time, be extended or turn into an offer, and none of these is promised. Contracts are one route in, alongside events, referrals, interview prep and a strong Canadian resume.
 
@@ -57,13 +59,24 @@ Job postings don't always say which kind they mean, so ask: **"Is this a T4 role
 ## 5. Use recruitment agencies
 Many contract roles in Canada, especially T4 contracts, are filled through recruitment and staffing agencies. The company pays the agency, the agency pays you, and you work at the company. For a newcomer, a good recruiter can be a way in that a job board isn't: they know which teams are hiring, can put your resume in front of a hiring manager and can tell you why you weren't picked.
 
-Some agencies that place contract workers across Canada, including in Calgary:
+Some agencies that place contract workers, grouped by where they have offices:
+
+**Across Canada, including Alberta and Ontario**
 - **[Robert Half](https://www.roberthalf.com/ca/en)**: finance, accounting, administrative, legal and technology roles.
 - **[Randstad](https://www.randstad.ca/)**: office, administrative, IT, engineering and industrial roles.
 - **[Adecco](https://www.adecco.com/en-ca)**: office, administrative, customer service and industrial roles.
 - **[Hays](https://www.hays.ca/)**: professional, IT, finance and engineering roles, contract and permanent.
-- **[Procom](https://procomservices.com/)**: IT and project management contracts.
-- **[Agilus Work Solutions](https://www.agilus.ca/)** (formerly Design Group Staffing): engineering, technology and professional roles, with deep roots in Western Canada.
+- **[Aplin](https://www.aplin.com/)**: temporary, contract and permanent roles, including IT.
+- **[Summit Search Group](https://summitsearchgroup.com/)**: professional roles, with offices from Vancouver to Halifax, including Calgary, Edmonton, Toronto and Ottawa.
+
+**Alberta**
+- **[Procom](https://procomservices.com/en-ca/calgary/)**: IT and project management contracts, with a Calgary office.
+- **[Agilus Work Solutions](https://www.agilus.ca/)** (formerly Design Group Staffing): engineering, technology, professional and administrative roles, with deep roots in Western Canada.
+
+**Ontario**
+- **[Fuze HR Solutions](https://fuzehr.com/)**: many types of roles, with offices in Brampton and around the Greater Toronto Area.
+- **[Recruiting in Motion](https://recruitinginmotion.ca/)**: temporary and permanent roles across the Greater Toronto Area, Hamilton, Waterloo Region, London and Ottawa.
+- **[Liberty Staffing Services](https://www.libertystaffing.ca/)**: temporary and permanent roles across Southwestern Ontario, including Cambridge, Kitchener, Guelph, London, Stratford and Woodstock.
 
 BCN isn't connected to any of these agencies, and the list isn't complete: search for agencies that specialize in your field too.
 
