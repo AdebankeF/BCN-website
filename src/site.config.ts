@@ -52,7 +52,20 @@ export const survey = {
   ontario: '52%',
   alberta: '26%',
   threePlusYears: '82%',
+  ontarioOrAlberta: '78%',
 };
+
+// What newer members did before coming to Canada, grouped from the intake survey's free-text answer
+// "What work were you doing before coming to Canada?" (565 answers; shares of all 565). Banks approved
+// these for public use on 2026-11-13. Licensed roles (healthcare, engineering) are left out on purpose:
+// BCN Talent doesn't fill them (Banks, 2026-11-13). Keep the list short; it sits on For employers.
+export const surveyBackgrounds: [string, string][] = [
+  ['Technology', '18%'],
+  ['Banking, finance and accounting', '15%'],
+  ['Project and operations management', '13%'],
+  ['Marketing and sales', '8%'],
+  ['Compliance, risk and legal', '7%'],
+];
 
 export const nav = [
   { href: '/employers/', label: 'For employers' },

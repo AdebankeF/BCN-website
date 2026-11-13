@@ -1,6 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import { site, mailto, talentFields } from '../site.config';
+import { site, mailto, talentFields, survey, surveyBackgrounds } from '../site.config';
 import Faq from '../components/Faq.astro';
 import { employerFaq } from '../seo';
 // BCN Talent and community referrals are two different promises. Keep them in
@@ -25,8 +25,8 @@ import { employerFaq } from '../seo';
         </div>
         <div class="card">
           <div class="bar"></div>
-          <h3>Flat fee on hire</h3>
-          <p>You pay one flat fee when you hire. Candidates never pay.</p>
+          <h3>Nothing upfront</h3>
+          <p>You only pay if you hire, and pricing depends on the role. Candidates never pay.</p>
         </div>
         <div class="card">
           <div class="bar"></div>
@@ -56,13 +56,37 @@ import { employerFaq } from '../seo';
     </div>
   </section>
 
+  {/* Intake-survey totals only (Banks approved 2026-11-13): no names, no past employers, no group under 5,
+      no licensed roles. Kept short on purpose: two tiles and five tags. */}
   <section class="section soft">
+    <div class="wrap">
+      <h2>Who our members are</h2>
+      <p class="lead">What 565 newer members told us when they joined in 2026.</p>
+      <div class="grid stats">
+        <div class="card">
+          <p class="stat">{survey.threePlusYears}</p>
+          <p>have 3 or more years of professional experience, of the newer members we surveyed.</p>
+        </div>
+        <div class="card">
+          <p class="stat">{survey.ontarioOrAlberta}</p>
+          <p>live in Ontario or Alberta, of the newer members we surveyed.</p>
+        </div>
+      </div>
+      <h3 class="roles-title">Top backgrounds before Canada</h3>
+      <ul class="tags">
+        {surveyBackgrounds.map(([field, share]) => <li>{field} <strong>{share}</strong></li>)}
+      </ul>
+      <p class="note">Shares of the newer members we surveyed in BCN's 2026 intake survey, a sample of the 3,000+ community.</p>
+    </div>
+  </section>
+
+  <section class="section">
     <div class="wrap narrow">
       <Faq title="Questions employers ask" faq={employerFaq} />
     </div>
   </section>
 
-  <section class="section">
+  <section class="section soft">
     <div class="wrap narrow">
       <h2>Community referrals</h2>
       <p>Share an open role with the BCN community and members can refer people they know. Community referrals, no vouching, no guarantees.</p>
@@ -74,4 +98,11 @@ import { employerFaq } from '../seo';
 <style>
   .roles-title { margin-top: 40px; }
   .fields { max-width: 760px; font-size: 1.125rem; }
+  .stats { margin-top: 24px; }
+  .stat { font-family: var(--heading); font-size: 2.5rem; font-weight: 700; line-height: 1; color: var(--green-dark); margin: 0 0 8px; }
+  .stats .card p:last-child { color: var(--ink); margin: 0; }
+  .tags { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+  .tags li { border: 1px solid var(--line); border-radius: 12px; padding: 8px 16px; background: #fff; }
+  .tags strong { color: var(--green-dark); }
+  .note { margin-top: 20px; font-size: 0.9rem; color: var(--muted); max-width: 760px; }
 </style>
