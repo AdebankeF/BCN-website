@@ -153,6 +153,21 @@ test('every footer carries the land acknowledgement (Banks, 2026-10-26)', () => 
   }
 });
 
+// Guides sit in the menu on phone and desktop (Banks, 2026-11-13), pointing at the Guides section of For job seekers.
+test('the menu links to the guides, and the link lands on them', () => {
+  for (const { path, html } of pages) {
+    const header = html.match(/<header[\s\S]*?<\/header>/)?.[0] ?? '';
+    if (!header) continue; // e.g. the blog editor
+    for (const label of ['Main', 'Mobile']) {
+      const menu = header.match(new RegExp(`<nav[^>]*aria-label="${label}"[^>]*>([\\s\\S]*?)<\/nav>`))?.[1] ?? '';
+      assert.match(menu, /href="\/resources\/#guides"[^>]*>Guides</, `${path}: no Guides link in the ${label.toLowerCase()} menu`);
+    }
+  }
+  const resources = pages.find((p) => p.path.replace(/index\.html$/, '').replace(/\/$/, '').endsWith('resources'));
+  assert.ok(resources, 'For job seekers page not built');
+  assert.match(resources.html, /id="guides"/, 'For job seekers has no #guides section for the menu link');
+});
+
 // Same capitalisation as the career app (Banks, 2026-10-24): sentence case, names keep their capitals.
 const NAMES = /^(BCN|Talent|Canada|Canadian|Readiness|Gap|Black|Catalyst|Network|YouTube|ATS|I|Nigeria|Nigerian|Alberta|AAA|CACB|ExAC|BEFA|CERB|NCL|BEBC|French|English|Ontario|Ottawa|Toronto|Quebec|Manitoba|Winnipeg|AI|Claude|Grok|ChatGPT)$/;
 test('headings and menu use sentence case, like the career app', () => {
