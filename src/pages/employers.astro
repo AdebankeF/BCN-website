@@ -7,39 +7,64 @@ import { employerFaq } from '../seo';
 // separate sections and never mix the guarantee wording (BCN CLAUDE.md, locked 2026-10-07).
 ---
 <Base title="For employers" description="BCN Talent places pre-screened Black professionals into hard-to-fill roles, with a 90-day replacement guarantee.">
-  <section class="section">
-    <div class="wrap narrow">
-      <h1>For employers</h1>
-      <p class="lead">Pre-screened candidates for hard-to-fill roles across Canada.</p>
+  {/* Bolder employer hero, stats strip and four reasons (trial, Banks 2026-11-14, ideas borrowed from a Lovable mock-up).
+      Brand colours only, one-colour headline, no figures beyond the cleared ones. */}
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">For employers</p>
+      <h1>Hire pre-screened talent for hard-to-fill roles</h1>
+      <p class="hero-lead">BCN Talent finds candidates from a community of 3,000+ Black professionals across Canada. Nothing upfront, and you only pay if you hire.</p>
+      <div class="actions">
+        {site.bookingUrl && <a class="btn" href={site.bookingUrl}>Book a call</a>}
+        <a class="btn ghost" href={mailto('BCN Talent: hiring')}>Contact us for pricing</a>
+      </div>
+      <ul class="strip">
+        <li><span class="big">3,000+</span>Black professionals in our community</li>
+        <li><span class="big">Pay on hire</span>Nothing upfront</li>
+        <li><span class="big">90 days</span>Replacement guarantee on placements</li>
+        <li><span class="big">#{site.bebc}</span>Certified Black business (BEBC)</li>
+      </ul>
     </div>
   </section>
 
   <section class="section soft">
     <div class="wrap">
-      <h2>BCN Talent</h2>
-      <div class="grid">
-        <div class="card">
-          <div class="bar"></div>
-          <h3>Pre-screened candidates</h3>
-          <p>An in-house HR professional screens every candidate before you see them.</p>
-        </div>
-        <div class="card">
-          <div class="bar"></div>
-          <h3>Nothing upfront</h3>
-          <p>You only pay if you hire, and pricing depends on the role. Candidates never pay.</p>
-        </div>
-        <div class="card">
-          <div class="bar"></div>
-          <h3>90-day guarantee</h3>
-          <p>Placed candidates come with a 90-day replacement guarantee.</p>
-        </div>
-      </div>
+      <h2>Why employers hire through BCN Talent</h2>
+      <ol class="reasons">
+        <li class="card">
+          <span class="num">01</span>
+          <div>
+            <h3>Pre-screened candidates</h3>
+            <p>An in-house HR professional screens every candidate before you see them.</p>
+          </div>
+        </li>
+        <li class="card">
+          <span class="num">02</span>
+          <div>
+            <h3>Nothing upfront</h3>
+            <p>You only pay if you hire, and pricing depends on the role. Candidates never pay.</p>
+          </div>
+        </li>
+        <li class="card">
+          <span class="num">03</span>
+          <div>
+            <h3>90-day guarantee</h3>
+            <p>Placed candidates come with a 90-day replacement guarantee.</p>
+          </div>
+        </li>
+        <li class="card">
+          <span class="num">04</span>
+          <div>
+            <h3>Certified Black business</h3>
+            <p>Certified by Black Entrepreneurs and Businesses of Canada Society, #{site.bebc}.</p>
+          </div>
+        </li>
+      </ol>
       <h3 class="roles-title">Roles we fill</h3>
       <p class="fields">{talentFields} Tell us the role you're struggling to fill.</p>
       <div class="actions">
         <a class="btn" href={mailto('BCN Talent: hiring')}>Contact us for pricing</a>
         <a class="btn ghost" href="/downloads/BCN-capability-statement.pdf">Capability statement (PDF)</a>
-        {site.bookingUrl && <a class="btn ghost" href={site.bookingUrl}>Book a call</a>}
       </div>
     </div>
   </section>
@@ -96,6 +121,26 @@ import { employerFaq } from '../seo';
 </Base>
 
 <style>
+  .hero { background: var(--navy); color: #fff; padding: 80px 0 64px; }
+  .eyebrow { font-weight: 600; color: var(--gold); margin-bottom: 12px; }
+  .hero h1 { font-size: clamp(2.25rem, 6vw, 4rem); line-height: 1.05; max-width: 820px; }
+  .hero-lead { font-size: 1.25rem; color: #d4e2ec; max-width: 640px; margin-top: 16px; }
+  .hero .btn.ghost { color: #fff; border-color: #fff; }
+  .hero .btn.ghost:hover { background: #fff; color: var(--navy); }
+  .strip { list-style: none; margin: 56px 0 0; padding: 32px 0 0; border-top: 1px solid rgba(255, 255, 255, 0.2);
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; color: #d4e2ec; font-size: 0.95rem; }
+  .strip .big { display: block; font-family: var(--heading); font-weight: 700; font-size: clamp(1.5rem, 3vw, 2.25rem);
+    line-height: 1.1; color: var(--gold); margin-bottom: 6px; }
+  .reasons { list-style: none; margin: 24px 0 0; padding: 0; display: grid; gap: 20px; grid-template-columns: repeat(2, 1fr); }
+  .reasons .card { flex-direction: row; gap: 20px; }
+  .reasons h3 { margin-bottom: 0.3em; }
+  .reasons p { margin: 0; }
+  .num { min-width: 2.2ch; flex-shrink: 0; font-family: var(--heading); font-weight: 700; font-size: 2rem; line-height: 1; color: var(--green-dark); }
+  @media (max-width: 760px) {
+    .hero { padding: 56px 0 48px; }
+    .strip { grid-template-columns: repeat(2, 1fr); margin-top: 40px; }
+    .reasons { grid-template-columns: 1fr; }
+  }
   .roles-title { margin-top: 40px; }
   .fields { max-width: 760px; font-size: 1.125rem; }
   .stats { margin-top: 24px; }
