@@ -91,6 +91,15 @@ test('internal links point at pages that exist', () => {
   }
 });
 
+test('every guide is linked from at least two other pages, not just the guide list (internal links for search, 2026-11-15)', () => {
+  const guides = pages.map((p) => p.path).filter((p) => /^resources\/[^/]+\/index\.html$/.test(p)).map((p) => `/${p.replace('index.html', '')}`);
+  assert.ok(guides.length > 0, 'no guides found');
+  for (const guide of guides) {
+    const from = pages.filter(({ path, html }) => `/${path.replace('index.html', '')}` !== guide && html.includes(`href="${guide}"`));
+    assert.ok(from.length >= 2, `${guide} is linked from ${from.length} page(s); the More guides block should add more`);
+  }
+});
+
 test('the blog editor is published', () => {
   assert.ok(existsSync(join(dist, 'admin/index.html')));
   assert.match(readFileSync(join(dist, 'admin/config.yml'), 'utf8'), /folder: src\/content\/posts/);
