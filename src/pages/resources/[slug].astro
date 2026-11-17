@@ -1,15 +1,17 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { render } from 'astro:content';
-import { publishedPosts, formatDate } from '../../posts';
+import { publishedPosts, relatedPosts, formatDate } from '../../posts';
+import PostCard from '../../components/PostCard.astro';
 import Faq from '../../components/Faq.astro';
 import { ldJson } from '../../seo';
 import { site } from '../../site.config';
 
 export async function getStaticPaths() {
-  return (await publishedPosts()).map((post) => ({ params: { slug: post.id }, props: { post } }));
+  const posts = await publishedPosts();
+  return posts.map((post) => ({ params: { slug: post.id }, props: { post, related: relatedPosts(post, posts) } }));
 }
-const { post } = Astro.props;
+const { post, related } = Astro.props;
 const { Content } = await render(post);
 const url = new URL(`/resources/${post.id}/`, site.url).href;
 const schema = {
@@ -38,6 +40,12 @@ const faq = post.data.faq.map(({ q, a }) => [q, a] as [string, string]);
       {post.data.image && <img src={post.data.image} alt={post.data.imageAlt ?? ''} class="cover" />}
       <div class="prose"><Content /></div>
       {faq.length > 0 && <div class="answers"><Faq title="Quick answers" faq={faq} /></div>}
+      {related.length > 0 && (
+        <section class="more">
+          <h2>More guides</h2>
+          <div class="grid">{related.map((p) => <PostCard post={p} />)}</div>
+        </section>
+      )}
     </div>
   </article>
 </Base>
@@ -47,5 +55,6 @@ const faq = post.data.faq.map(({ q, a }) => [q, a] as [string, string]);
   h1 { max-width: 820px; }
   .meta { color: var(--muted); }
   .answers { max-width: 820px; margin-top: 48px; }
+  .more { margin-top: 56px; }
   .cover { border-radius: var(--radius); margin: 8px 0 32px; max-width: 820px; width: 100%; }
 </style>
