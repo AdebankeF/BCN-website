@@ -11,6 +11,10 @@ faq:
     a: Common starting points are clinical application analyst, EMR or clinical systems trainer, implementation specialist, business analyst and project coordinator. These roles sit between clinicians and technology teams, which is where a medical background helps most.
   - q: Which associations should I join for health leadership and health IT in Canada?
     a: The Canadian College of Health Leaders (CCHL) for health leadership and administration, and HIMSS and Digital Health Canada for health IT and digital health. CCHL has local chapters across the country, and HIMSS has three Canadian chapters.
+  - q: Do I need a PMP or CAPM to get a project management job in Canada?
+    a: Not to start. Many project coordinator and junior project roles hire on experience. The CAPM needs only 23 hours of project management education, and the PMP needs three years of experience managing projects with a degree, so many people add them once they're working in the field.
+  - q: Which healthcare jobs in Canada don't need a licence?
+    a: Many administrative, health IT and project roles, plus some hands-on roles like ophthalmic assistant or technician and medical office assistant, where employers often train on the job. Radiography is not one of them, since it needs an accredited program and is regulated in several provinces.
   - q: Why am I not hearing back from provincial health employers?
     a: Public health employers get many applications, often fill roles from internal staff first, and screen resumes against the posting's exact wording. Widen your search to other provinces and other job titles, apply to temporary and casual roles too, and use the words from each posting in your resume.
 ---
@@ -26,6 +30,8 @@ An experienced member replied with five pieces of advice, in no particular order
 
 And then: "Just keep at it, and the offer will show face."
 
+Other members added more: look at hands-on technician roles that train you on the job, don't let the lack of a certificate stop you applying for project roles, and use your first weeks in a new job to ask questions.
+
 It's good advice, and it works across Canada, not only in Alberta. Here's each step in more detail, with the employers and associations to look at in every province.
 
 ## 1. Know which roles your background fits
@@ -39,7 +45,17 @@ A medical degree from outside Canada doesn't let you practise here until you're 
 
 **Describe your background accurately.** In most provinces, titles like "physician" and "doctor" are protected for licensed professionals. On a Canadian resume, write your degree plainly, for example "Medical degree (MBBS), University of Lagos", and lead with what you did: patients seen, teams coordinated, systems used, problems fixed.
 
-## 2. Join the associations
+## 2. Look at hands-on technician roles
+If you want to stay close to patients while you build Canadian experience, some technician and assistant roles aren't regulated professions, and many employers train new staff on the job. Your medical background makes them quicker to learn.
+
+- **Ophthalmic assistant or technician:** works with eye doctors, taking histories and running eye tests before the doctor sees the patient. It isn't a licensed profession in Canada. Certification such as the [COA from IJCAHPO](https://www.jcahpo.org/certification/certifications/certified-ophthalmic-assistant/) is optional, and you can earn it later through supervised work hours plus a study course.
+- **Medical office or clinic assistant:** runs the front and back office of a clinic: booking, charting, referrals and billing. Many clinics hire people with healthcare experience and train them on their own systems.
+
+**What they pay.** On the Government of Canada's Job Bank, ophthalmic assistants usually earn [$18 to $31 an hour](https://www.jobbank.gc.ca/marketreport/wages-occupation/4434/ca) (median $24), ophthalmic technicians [$20 to $38 an hour](https://www.jobbank.gc.ca/marketreport/wages-occupation/4453/ca) (median about $28), and medical office assistants [$16 to $29 an hour](https://www.jobbank.gc.ca/marketreport/wages-occupation/24389/ca). Pay depends on the province, the city and your experience, so check the figures for where you live.
+
+**Radiography is different.** X-ray and other medical radiation technologist roles need an accredited program. The occupation is [regulated in Alberta, Saskatchewan, Ontario, Québec, New Brunswick and Nova Scotia](https://www.cicic.ca/938/medical_radiation_technologists.canada?id=61), and elsewhere employers usually ask for national certification from the [CAMRT](https://camrt.ca/). It's a good career, but not one you can learn on the job.
+
+## 3. Join the associations
 Hiring managers in health care go to these events too. Showing up, asking good questions and volunteering is one of the best ways to meet them.
 
 - **[Canadian College of Health Leaders (CCHL)](https://cchl-ccls.ca/)**: the national association for health leaders and administrators, with a [student rate and other membership types](https://cchl-ccls.ca/individual-membership/categories-and-fees/). Its [local chapters](https://cchl-ccls.ca/chapters-overview/) run events across the country:
@@ -56,7 +72,7 @@ Hiring managers in health care go to these events too. Showing up, asking good q
 
 You don't need all four. Start with one CCHL chapter and one health IT association near you, and go to an event this month.
 
-## 3. Widen your search to other provinces
+## 4. Widen your search to other provinces
 Every province runs its public health system a little differently, and many have one or a few large employers. If one province isn't answering, the next one might.
 
 | Province | Public health employers | Where to look |
@@ -75,7 +91,7 @@ Every province runs its public health system a little differently, and many have
 
 Don't forget the private side: health tech companies, EMR and software vendors, clinic groups, insurers, pharmacies and consulting firms all hire people who understand clinical work.
 
-## 4. Widen the job titles you search for
+## 5. Widen the job titles you search for
 Searching only for "health administration" hides most of the jobs you could do. Try these titles too, on their own and with "health", "clinical" or "hospital" in front:
 
 - Project coordinator, project manager
@@ -85,9 +101,14 @@ Searching only for "health administration" hides most of the jobs you could do. 
 - Program coordinator, quality improvement advisor
 - Data analyst, reporting analyst
 
-A project or business analysis certificate can help once you're in the field, but it isn't a requirement to apply. Read a few postings first and see what they actually ask for.
+**You don't need a certificate to start in project work.** Many project coordinator and junior project roles hire on experience: if you've organized clinics, outreach programs, rotas or audits, that's project work, so describe it that way. Certificates help later:
 
-## 5. Pick a niche where your background stands out
+- **[CAPM](https://www.pmi.org/certifications/certified-associate-capm)** (Certified Associate in Project Management) is the entry-level certificate. It needs 23 hours of project management education, and no project experience.
+- **[PMP](https://www.pmi.org/certifications/project-management-pmp)** (Project Management Professional) is the one many senior postings ask for. With a bachelor's degree you need three years of experience managing projects, plus 35 hours of training (an active CAPM counts for the training).
+
+So apply now, and add the CAPM or PMP once you're in the field. Read a few postings first to see what employers in your city actually ask for.
+
+## 6. Pick a niche where your background stands out
 A medical background is most valuable where clinical knowledge is hard to find. Mental health and substance use, including harm reduction, is a good example: governments and health systems across Canada are investing in it, and teams need people who understand the clinical side.
 
 - **Public employers:** Recovery Alberta runs mental health and addiction services in Alberta, BC's health authorities have mental health and substance use teams, and Shared Health runs mental health and addictions services in Manitoba.
@@ -96,12 +117,15 @@ A medical background is most valuable where clinical knowledge is hard to find. 
 
 Other niches worth a look: chronic disease programs, primary care, seniors' and continuing care, public health and Indigenous health.
 
-## 6. Make your applications land
+## 7. Make your applications land
 - **Use the posting's words.** Public employers screen resumes against the posting. If it says "stakeholder engagement" and "Epic", your resume should too, wherever it's true.
 - **Apply to temporary, casual and part-time roles.** In many unionized health employers, internal staff get first look at new postings. A temporary role makes you an internal candidate. Our guide to [contract roles in Canada](/resources/contract-roles-in-canada-for-newcomers/) explains why that matters.
 - **Follow the employer on LinkedIn and talk to people who work there.** Ask what the team does and how they got in, not for a job.
 - **Keep a list.** Track where you applied and when, and follow up where it makes sense.
 
 And keep going. Health employers can be slow, and one "no answer" isn't a verdict on your experience.
+
+## 8. Use your first weeks to ask questions
+When you land the role, use the first one to four weeks to ask your team everything: how the systems work, who to go to for what, why things are done the way they are. In health tech there are hardly any silly questions, and people are usually supportive of a new team member. Asking early is how you learn fast, and it shows you care about getting it right.
 
 Want to see which Canadian roles fit your experience? Try the free [BCN career app](https://careers.blackcatalystnetwork.ca).
