@@ -19,6 +19,8 @@ export const site = {
   bebc: 'B8001',
   careerApp: 'https://careers.blackcatalystnetwork.ca',
   resumeTemplate: 'https://careers.blackcatalystnetwork.ca/careers/resume-template/',
+  resumeCheck: 'https://careers.blackcatalystnetwork.ca/careers/resume-check/',
+  jobTitles: 'https://careers.blackcatalystnetwork.ca/careers/job-titles/',
 
   // TODO(Banks): paste these in when ready.
   bookingUrl: 'https://calendar.app.google/YTeGdb58SaM6V5qJ6', // Google Calendar Appointment Schedule (Banks, 2026-10-24)
