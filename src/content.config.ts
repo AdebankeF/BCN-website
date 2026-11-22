@@ -14,6 +14,8 @@ const posts = defineCollection({
     image: z.string().optional(),
     imageAlt: z.string().optional(),
     draft: z.boolean().default(false),
+    // Optional "In short" points: shown under the title, so readers and AI answer tools get the answer first
+    summary: z.array(z.string()).default([]),
     // Optional quick answers: shown at the end of the post and sent to search engines as FAQPage schema
     faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
   }),
