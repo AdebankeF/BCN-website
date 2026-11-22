@@ -7,3 +7,11 @@
 /how-to-convert-your-nigerian-resume-to-canadian-format/ /resources/how-to-convert-your-nigerian-resume-to-canadian-format/ 301
 /how-to-get-in-job-in-marketing-communications-in-canada/ /resources/how-to-get-a-job-in-marketing-communications-in-canada/ 301
 /architecture-here-is-not-for-the-faint-hearted-how-a-foreign-trained-architect-rebuilt-his-career-in-canada/ /resources/nigerian-architect-to-working-in-canada/ 301
+# Addresses crawlers and AI tools ask for by habit (old WordPress feeds and sitemaps, the root favicon).
+/sitemap.xml /sitemap-index.xml 301
+/wp-sitemap.xml /sitemap-index.xml 301
+/sitemap_index.xml /sitemap-index.xml 301
+/feed/ /resources/rss.xml 301
+/feed /resources/rss.xml 301
+/rss.xml /resources/rss.xml 301
+/favicon.ico /favicon.png 301
