@@ -1,9 +1,14 @@
 ---
 title: "From HR to AI: 10 skills that move HR professionals into AI work in Canada"
-description: Ten practical steps for HR professionals moving into AI work, each with what to learn, a project to practise on and why it matters, plus the Canadian rules on AI in hiring and a free Excel risk register.
+description: 'Ten practical steps for HR professionals moving into AI work, plus the Canadian rules on AI in hiring and a free Excel risk register.'
 date: 2026-11-08
 author: Black Catalyst Network
 draft: false
+summary:
+  - 'AI is already inside HR, and every tool needs someone who understands people, fairness, privacy and the law.'
+  - 'You don''t need to become an AI engineer. Pick a path: people analytics, HR technology, responsible AI or AI training.'
+  - 'Each of the ten skills comes with a project you can practise on and show in interviews.'
+  - 'Human rights and privacy laws apply to AI hiring tools, and Ontario has its own rules for job postings.'
 faq:
   - q: Can someone in HR move into AI work?
     a: Yes. AI tools now write job ads, screen applicants, answer employee questions and analyse workforce data, and HR already owns hiring, employee privacy and fair treatment. Learning how those tools work, and building a few small projects with them, turns HR experience into AI experience.
