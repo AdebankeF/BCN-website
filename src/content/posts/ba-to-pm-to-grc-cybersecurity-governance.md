@@ -1,6 +1,7 @@
 ---
 title: 'From BA to PM to GRC: why I moved into cybersecurity governance'
-description: A business analyst turned project manager on moving into cybersecurity governance, risk and compliance (GRC) in Canada, the skills and certifications that carried over, what got him hired and his first 90 days.
+seoTitle: 'From BA to PM to GRC: moving into cybersecurity governance'
+description: 'A business analyst turned project manager on moving into GRC in Canada: the skills and certifications that carried over, what got him hired, his first 90 days.'
 date: 2026-11-22
 author: Black Catalyst Network
 draft: false
@@ -19,6 +20,8 @@ faq:
 Business Analyst (BA). Project Manager (PM). Scrum Master. Now Cyber Risk and Compliance Analyst, working in Governance, Risk and Compliance (GRC).
 
 On paper, that path can look scattered. In practice, every role moved me a step closer to risk and governance, even when I didn't call it that yet. This post covers why I made the move, which skills carried over, how I closed the gaps, what landed the offer and what my first months looked like, in case you're thinking about the same switch.
+
+*Not sure what your own job is called in Canada? [What's my job called in Canada?](https://careers.blackcatalystnetwork.ca/careers/job-titles/) gives you the title employers here use, for free.*
 
 ## How I got here
 

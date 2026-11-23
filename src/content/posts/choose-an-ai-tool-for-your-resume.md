@@ -25,6 +25,8 @@ As an immigrant, the choice matters for a specific reason. You are not just look
 
 There is no single best agent. There is a best fit for what you need right now. Start with these four questions.
 
+Before you pick a tool, you can run your resume through BCN's [free resume check](https://careers.blackcatalystnetwork.ca/careers/resume-check/). It uses no AI, so your resume never goes to an outside tool.
+
 ## 1. What is your budget?
 Start free. Most members in our early replies started free, and only one paid for continuity across many applications. Pay only if you are applying to many roles and the free limit keeps stopping you mid-tailor, not because a list told you the paid version is "best."
 

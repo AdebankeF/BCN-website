@@ -25,6 +25,8 @@ Someone who hires at a large Canadian company recently told us that roughly 60% 
 
 Here is what newcomers need to know about contract roles: why they work, how they differ from full-time jobs, and what to check before you say yes.
 
+Contract postings often use different titles from the ones you held at home. [What's my job called in Canada?](https://careers.blackcatalystnetwork.ca/careers/job-titles/) gives you the Canadian title to search for, for free.
+
 ## 1. Why contracts work for newcomers
 The hardest part of a first job in Canada is often the same question: "Do you have Canadian experience?" A contract is one of the quickest ways to answer yes.
 

@@ -21,6 +21,8 @@ Resume formatting is the single most discussed topic in our community. Not becau
 
 This isn’t about starting over. Most of the work is subtraction and translation.
 
+When you've made the changes below, run your resume through BCN's [free resume check](https://careers.blackcatalystnetwork.ca/careers/resume-check/). It points out what Canadian resumes usually leave out, and you don't need an account.
+
 ## First, the vocabulary
 In Nigeria, “CV” and “resume” are used interchangeably. In Canada they are two different documents.
 

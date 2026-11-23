@@ -1,5 +1,6 @@
 ---
 title: From internationally trained electrical engineer to P.Eng in Manitoba
+seoTitle: 'Internationally trained electrical engineer to P.Eng'
 description: How one electrical engineer found work within three weeks of landing in Winnipeg and became a licensed P.Eng in about two years, with his advice for newcomers.
 date: 2026-10-25
 author: Black Catalyst Network
@@ -15,6 +16,8 @@ faq:
     a: Not always. He found power generation open to newcomers with relevant experience, even without Canadian experience. Getting your P.Eng licence does require at least one year of Canadian work experience.
 ---
 A guide for BCN members, based on an interview with a Nigerian-trained electrical engineer. He landed in Winnipeg in August 2022 and is now a licensed Professional Engineer (P.Eng) working in power generation.
+
+To see what your own job is called in Canada, try [What's my job called in Canada?](https://careers.blackcatalystnetwork.ca/careers/job-titles/). It's free and gives you the title employers here use.
 
 ## The short version
 1. **Start before you land.** He began seven months before arriving: a Canadian phone number, an updated resume and applications sent from Nigeria.

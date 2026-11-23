@@ -1,5 +1,6 @@
 ---
 title: "From HR to AI: 10 skills that move HR professionals into AI work in Canada"
+seoTitle: 'From HR to AI: 10 skills for HR professionals in Canada'
 description: 'Ten practical steps for HR professionals moving into AI work, plus the Canadian rules on AI in hiring and a free Excel risk register.'
 date: 2026-11-08
 author: Black Catalyst Network
@@ -24,6 +25,8 @@ faq:
 AI is already inside HR. It writes job ads, screens resumes, drafts interview questions, answers employee questions and predicts who might leave. Every one of those tools needs someone who understands people, fairness, privacy and the law to decide how it is used. That is HR's job, and it is a strong way into AI work.
 
 You don't need to become an AI engineer. Technical AI teams often lack exactly what HR brings. This guide gives you ten skills to build, each with what to **learn**, a project to **practise** on and **why** it matters. If you worked in HR before moving to Canada, all of that experience still counts.
+
+If your HR title from home reads differently here, [What's my job called in Canada?](https://careers.blackcatalystnetwork.ca/careers/job-titles/) gives you the title Canadian employers use, for free.
 
 ## Pick your path first
 Most HR professionals move into one or two of these. The steps that matter most for each are in brackets:
