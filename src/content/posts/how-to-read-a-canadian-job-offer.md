@@ -1,9 +1,14 @@
 ---
 title: 'How to read a Canadian job offer: pay, bonus, raises and pension'
-description: What base pay, bonuses, merit increases, pension plans and group RRSP matches mean in a Canadian job offer, which ones are green flags, and the questions newcomers should ask before signing.
+description: 'What base pay, bonuses, raises, pensions and RRSP matches mean in a Canadian job offer, and the questions newcomers should ask before signing.'
 date: 2026-11-19
 author: Black Catalyst Network
 draft: false
+summary:
+  - 'Base pay matters most, because bonuses and raises are usually worked out from it.'
+  - 'Most bonuses and merit increases aren''t guaranteed, so ask how they have paid out.'
+  - 'How much the employer puts into a pension or RRSP matters more than the plan''s name.'
+  - 'Treat these as green flags, not must-haves, and ask before you sign.'
 faq:
   - q: What is a DCPP in Canada?
     a: A defined contribution pension plan (DCPP) is a workplace pension where you and your employer each put in a set amount, often a percentage of your pay. The money is invested in your name and is locked in for retirement, so you can't spend it early.

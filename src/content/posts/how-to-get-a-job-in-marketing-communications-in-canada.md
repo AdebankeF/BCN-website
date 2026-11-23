@@ -4,6 +4,11 @@ description: Takeaways from BCN's expert panel on moving into Canadian marketing
 date: 2026-07-25
 author: Banks
 draft: false
+summary:
+  - 'Search beyond your old job titles, and tailor your resume to every job description.'
+  - 'Canadian employers value specialists, so choose one lane.'
+  - 'Many roles are filled through people who know your work, so build visibility on LinkedIn and at events.'
+  - 'If you have senior experience, aim for senior roles.'
 faq:
   - q: What marketing and communications roles should newcomers look for in Canada?
     a: Look beyond the titles you held at home. Roles such as communications specialist, change management and issues management often need the writing and strategy skills you already have. Canadian employers also value specialists, for example in content strategy, performance marketing or corporate communications.

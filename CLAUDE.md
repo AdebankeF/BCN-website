@@ -46,8 +46,8 @@ The public website for **Black Catalyst Network (BCN)**, blackcatalystnetwork.ca
 ## Search engines and AI answer tools (2026-10-24)
 - Every page carries Organization JSON-LD (`src/seo.ts`) whose `sameAs` lists only the social profiles in `src/site.config.ts`.
 - For employers has an FAQ whose visible questions and FAQPage schema both come from `employerFaq` in `src/seo.ts`. Keep it in the locked BCN Talent wording and never mix in the community-referral promise.
-- Guides carry BlogPosting schema. A guide can add optional `faq` ("Quick answers" in the editor): shown at the end of the post and sent as FAQPage schema from the same list. Use questions people actually search for, with two or three sentence answers.
-- `public/robots.txt` points to the sitemap and blocks `/admin/`; `public/llms.txt` is a plain summary for AI tools (same public rules); `public/images/social.png` is the 1200x630 share image.
+- Guides carry BlogPosting schema, and the sitemap gives each guide its date. A guide can add optional `summary` ("In short" in the editor: three or four one-sentence points shown under the title) and optional `faq` ("Quick answers" in the editor): shown at the end of the post and sent as FAQPage schema from the same list. Use questions people actually search for, with two or three sentence answers.
+- `public/robots.txt` points to the sitemap and blocks `/admin/`; `src/pages/llms.txt.ts` builds the plain summary for AI tools (same public rules) and lists every published guide automatically; `public/images/social.png` is the 1200x630 share image.
 - **Visitor stats (Banks, 2026-10-26):** private Cloudflare Web Analytics, for Banks only, no cookies. On since 2026-10-26 (`cloudflareAnalyticsToken` in `src/site.config.ts`; set it to '' to switch off). Dashboard: dash.cloudflare.com → Web analytics, Banks's account. No other trackers (Google Analytics, Meta pixel, Hotjar…); `npm test` blocks them. The footer links `/privacy/`, which says what the site collects; update it if that ever changes.
 - After launch: submit the sitemap in Google Search Console and Bing Webmaster Tools, and link the site from BCN's Google Business Profile.
 

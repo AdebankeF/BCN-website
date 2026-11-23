@@ -4,6 +4,11 @@ description: Four questions to pick a free or low-cost AI tool to review your re
 date: 2026-10-26
 author: Black Catalyst Network
 draft: false
+summary:
+  - 'There is no single best AI tool for your resume. Start free.'
+  - 'Decide whether you want a tool that pushes back on weak fits or one that does what you ask.'
+  - 'Test two tools on one bullet and one job posting before you commit.'
+  - 'Use a redacted copy, and check every number and title the tool gives back.'
 faq:
   - q: Which AI tool is best for reviewing my resume?
     a: There is no single best one. Start free, decide whether you want a tool that pushes back on weak fits or one that does what you ask, and test two tools on the same bullet and job posting. Pick the one that keeps your facts true, sounds like you and names real gaps.
