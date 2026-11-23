@@ -257,6 +257,18 @@ test('every FAQ schema (employers, job seekers, guides) matches the visible ques
   }
 });
 
+test('guide titles fit in Google and guides carry breadcrumbs (2026-11-23)', () => {
+  const guides = readdirSync(join(dist, 'resources'), { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => `resources/${d.name}/index.html`);
+  for (const page of guides) {
+    const html = readFileSync(join(dist, page), 'utf8');
+    const title = text(html.match(/<title>([^<]+)<\/title>/)[1]);
+    assert.ok(title.length <= 60, `${page}: title is ${title.length} characters, Google shows about 60. Add a Search title in /admin.`);
+    const crumbs = ldBlocks(html).find((b) => b['@type'] === 'BreadcrumbList');
+    assert.ok(crumbs, `${page}: no BreadcrumbList schema`);
+    assert.deepEqual(crumbs.itemListElement.map((i) => i.name).slice(0, 2), ['Home', 'For job seekers']);
+  }
+});
+
 test('robots.txt, llms.txt and the share image are published', () => {
   assert.match(readFileSync(join(dist, 'robots.txt'), 'utf8'), /Sitemap: https:\/\/blackcatalystnetwork\.ca\/sitemap-index\.xml/);
   const llms = readFileSync(join(dist, 'llms.txt'), 'utf8');

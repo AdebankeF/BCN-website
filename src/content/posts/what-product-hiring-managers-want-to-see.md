@@ -1,6 +1,7 @@
 ---
 title: 'What product hiring managers want to see: 8 interview tips for newcomers in Canada'
-description: Why product manager candidates get turned down after the interview, and how to fix it with work links on your resume, mock interviews, thinking out loud and a plan for product sense and root cause questions.
+seoTitle: 'What product hiring managers want: 8 interview tips'
+description: 'Why product manager candidates get turned down after the interview, and how to fix it: work links on your resume, mock interviews and thinking out loud.'
 date: 2026-11-22
 author: Black Catalyst Network
 draft: false

@@ -1,5 +1,6 @@
 ---
 title: How to move into AI governance in Canada from the job you already have
+seoTitle: 'How to move into AI governance in Canada'
 description: What AI governance work is, which backgrounds already fit, the rules that apply in Canada today, what to learn first and the job titles to search.
 date: 2026-10-27
 author: Black Catalyst Network
@@ -22,6 +23,8 @@ faq:
 AI governance is the work of making sure an organisation uses AI safely, fairly and within the law. Someone has to know which AI tools the organisation uses, what could go wrong with each one, who signed off, and what evidence proves the checks were done.
 
 That work rarely needs a brand new career. It needs people who already understand risk, controls, law, people or projects, and who learn how AI changes that work. If you built that experience before moving to Canada, it still counts here.
+
+To see what your current job is called in Canada, try [What's my job called in Canada?](https://careers.blackcatalystnetwork.ca/careers/job-titles/). It's free and gives you the title employers here use.
 
 ## What the work looks like
 Most AI governance roles involve some mix of these tasks:
