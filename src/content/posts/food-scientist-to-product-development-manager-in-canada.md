@@ -1,5 +1,6 @@
 ---
 title: 'From food scientist in Nigeria to product development manager in Canada'
+seoTitle: 'Food scientist to product development manager in Canada'
 description: A Nigerian food scientist on landing her first food job in Canada in 8 months by applying cold, rewriting her résumé around results, turning contract roles into a permanent one, and where to look beyond the big food brands.
 date: 2026-11-22
 author: Black Catalyst Network
@@ -8,6 +9,8 @@ draft: false
 Head of research and development (R&D) and production in Nigeria. Customer care in Toronto. Now Manager of Product Development at a large multinational food company.
 
 On paper, that middle step can look like starting over. It wasn't. My experience from home counted the whole way. This post covers how I got back into my field, what I changed on my résumé, and where to look for food jobs, in case you're a food scientist making the same move.
+
+*Updating your own resume? BCN's [free resume check](https://careers.blackcatalystnetwork.ca/careers/resume-check/) points out common problems on Canadian resumes, with no account needed.*
 
 ## How I got here
 

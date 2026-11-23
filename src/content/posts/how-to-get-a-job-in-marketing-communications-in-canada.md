@@ -18,6 +18,8 @@ Recently, the Black Catalyst Network hosted an expert panel of seasoned professi
 
 Here are the key takeaways from our discussion.
 
+Not sure what your old job is called here? [What's my job called in Canada?](https://careers.blackcatalystnetwork.ca/careers/job-titles/) gives you the title Canadian employers use, for free.
+
 ## 1. Master the “tactical” job hunt
 Landing your first role requires more than just submitting applications; it requires treating your job search as a structured, full-time campaign.
 

@@ -1,5 +1,6 @@
 ---
 title: 'How to read a Canadian job offer: pay, bonus, raises and pension'
+seoTitle: 'How to read a Canadian job offer: pay, bonus and pension'
 description: What base pay, bonuses, merit increases, pension plans and group RRSP matches mean in a Canadian job offer, which ones are green flags, and the questions newcomers should ask before signing.
 date: 2026-11-19
 author: Black Catalyst Network

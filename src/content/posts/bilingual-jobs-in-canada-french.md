@@ -1,5 +1,6 @@
 ---
 title: 'Bilingual jobs in Canada: the unspoken rules for French speakers'
+seoTitle: 'Bilingual jobs in Canada: unspoken rules for French speakers'
 description: How Canadian French differs from classroom French, how bilingual interviews test you, why Ontario has so many bilingual roles, and how to apply from another province.
 date: 2026-10-25
 author: Black Catalyst Network
@@ -17,6 +18,8 @@ faq:
 When newcomers arrive in Canada with French on their resume, the standard advice is simple: take a language test, polish your resume and start applying.
 
 The reality is different. From the gap between classroom French and Canadian French to interviews that switch language without warning, here is what bilingual job seekers need to know.
+
+If your job title from home reads differently here, [What's my job called in Canada?](https://careers.blackcatalystnetwork.ca/careers/job-titles/) gives you the title Canadian employers use, for free.
 
 ## 1. Classroom French won't prepare you for Canadian French
 If you learned French outside Canada, you most likely learned European French. The first time you hear Canadian French at a normal pace, it can sound like a different language.

@@ -28,10 +28,20 @@ const schema = {
   author: { '@type': 'Organization', name: post.data.author, url: site.url },
   publisher: { '@type': 'Organization', name: site.name, logo: new URL('/images/logo.png', site.url).href },
 };
+const breadcrumbs = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: site.url },
+    { '@type': 'ListItem', position: 2, name: 'For job seekers', item: new URL('/resources/', site.url).href },
+    { '@type': 'ListItem', position: 3, name: post.data.title, item: url },
+  ],
+};
 const faq = post.data.faq.map(({ q, a }) => [q, a] as [string, string]);
 ---
-<Base title={post.data.title} description={post.data.description} image={post.data.image}>
+<Base title={post.data.seoTitle ?? post.data.title} description={post.data.description} image={post.data.image}>
   <script type="application/ld+json" slot="head" set:html={ldJson(schema)} />
+  <script type="application/ld+json" slot="head" set:html={ldJson(breadcrumbs)} />
   <article class="section">
     <div class="wrap">
       <a href="/resources/" class="back">← For job seekers</a>

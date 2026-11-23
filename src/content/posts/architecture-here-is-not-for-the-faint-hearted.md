@@ -1,5 +1,6 @@
 ---
 title: '"Architecture here is not for the faint-hearted": how a foreign-trained architect rebuilt his career in Canada'
+seoTitle: 'How a foreign-trained architect rebuilt his career in Canada'
 description: A senior architect and former firm owner from Nigeria on Canadian codes and construction, the CACB/IAP and BEFA licensing pathways, and how he landed an architectural designer role within four weeks.
 date: 2026-10-07
 author: Banks
@@ -19,6 +20,8 @@ But experience does not automatically translate across borders.
 Like many internationally trained professionals, RMO had to learn a new regulatory environment, adapt to different construction methods, and understand how Canadian firms approach design and documentation, as well as how Canadian building codes shape architectural practice.
 
 Today, he works as an architectural designer in Canada. In this interview, he shares what surprised him about the industry, how he is navigating the Canadian architectural licensing process, and what he learned about getting back into professional work without losing sight of his long-term career.
+
+*Not sure what your own job is called in Canada? [What's my job called in Canada?](https://careers.blackcatalystnetwork.ca/careers/job-titles/) gives you the title employers here use, for free.*
 
 ## 1. The initial reality check: codes, climate and construction
 
