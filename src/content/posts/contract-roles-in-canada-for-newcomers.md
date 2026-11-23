@@ -1,9 +1,14 @@
 ---
 title: 'Contract roles in Canada: a faster way in for newcomers'
-description: Why contract roles are one of the best ways for newcomers to get Canadian experience and a permanent offer, how they differ from full-time jobs, and how recruitment agencies can get you in.
+description: 'Why contract roles are one of the fastest ways for newcomers to get Canadian experience, how they differ from full-time jobs, and how agencies can help.'
 date: 2026-11-13
 author: Black Catalyst Network
 draft: false
+summary:
+  - 'A contract is one of the fastest ways to get Canadian experience and a Canadian reference.'
+  - 'Contractors already on the team are often first in line when a permanent role opens.'
+  - 'Ask whether a role is a T4 contract or an invoiced contract, because pay, tax and benefits differ.'
+  - 'Recruitment agencies fill many contract roles, and you should never pay one to find you a job.'
 faq:
   - q: Should newcomers take contract jobs in Canada?
     a: Often, yes. A contract gets you Canadian experience, references and a hiring manager who has seen your work, and many permanent roles go to people already on the team.

@@ -1,9 +1,14 @@
 ---
 title: 'Bilingual jobs in Canada: the unspoken rules for French speakers'
-description: How Canadian French differs from classroom French, how bilingual interviews test you, why Ontario has so many bilingual roles, and how to apply from another province.
+description: 'How Canadian French differs from classroom French, how bilingual interviews test you, and how to apply for Ontario''s many bilingual roles from another province.'
 date: 2026-10-25
 author: Black Catalyst Network
 draft: false
+summary:
+  - 'Canadian French sounds different from classroom French, so train your ear with Canadian media.'
+  - 'Most private employers test your French in the interview, not with a certificate.'
+  - 'Ontario has many bilingual roles, in Ottawa and in the provincial public service.'
+  - 'Apply before you move, and say on your resume when you are relocating.'
 faq:
   - q: Do I need a TEF, TCF or DELF certificate to get a bilingual job in Canada?
     a: Usually not for the job itself. Private employers tend to test your French in the interview instead. Federal government jobs use their own test, the Public Service Commission's Second Language Evaluation, which checks reading, writing and speaking.
