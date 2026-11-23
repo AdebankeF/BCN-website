@@ -14,6 +14,8 @@ faq:
 ---
 A guide for BCN members, based on an interview with a Nigerian-registered architect and former firm owner. They are now in their third year in an architecture role in Alberta. Read [the full interview](/resources/architecture-here-is-not-for-the-faint-hearted/) in his own words.
 
+To find the Canadian name for your current role, try [What's my job called in Canada?](https://careers.blackcatalystnetwork.ca/careers/job-titles/). It's free and gives you the title employers here use.
+
 ## The short version
 1. **Don't wait for the "architect" title.** Licensing takes about 3–4 years. Get into an architecture firm in a related role now.
 2. **Apply for architecture roles, not generic PM roles.** The interviewee spent two months applying for project manager and coordinator jobs without an offer. After switching to architecture roles, they were hired within four weeks.

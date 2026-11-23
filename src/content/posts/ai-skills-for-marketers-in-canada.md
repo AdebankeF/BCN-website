@@ -18,6 +18,8 @@ AI tools let marketers do work that used to need an engineer or an agency: build
 
 This guide gives you 11 projects, each with what to **learn**, what to **practise** and **why** it matters. Projects 1 to 5 need no ad budget, so you can start today, with or without a marketing job. Projects 6 to 11 need access to real ad, website or email accounts, through a job, a small project of your own or volunteer work. If you worked in marketing before moving to Canada, your experience still counts: these skills sit on top of it.
 
+If your old job title doesn't match Canadian postings, [What's my job called in Canada?](https://careers.blackcatalystnetwork.ca/careers/job-titles/) gives you the title employers here use, for free.
+
 ## Pick a lane, then build around it
 AI makes it easy for anyone to launch a product, so getting noticed is harder than ever. That puts strong marketers in demand, especially specialists. Being "good" at a bit of everything is the weakest position. Choose one lane, such as paid social, search, email and lifecycle, content, founder or personal branding, or creator-led campaigns, and go deep. Keep a working knowledge of the rest, so you can see how your lane fits the whole picture. This matches what our panel of marketers said about Canadian employers valuing specialists over generalists.
 

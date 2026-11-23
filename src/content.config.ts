@@ -8,6 +8,8 @@ const posts = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/posts' }),
   schema: z.object({
     title: z.string(),
+    // Optional shorter title for Google and AI answers (the <title> tag). Google shows about 60 characters.
+    seoTitle: z.string().max(60).optional(),
     description: z.string(),
     date: z.coerce.date(),
     author: z.string().default('Black Catalyst Network'),
