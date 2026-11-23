@@ -1,10 +1,22 @@
 ---
 title: 'From food scientist in Nigeria to product development manager in Canada'
 seoTitle: 'Food scientist to product development manager in Canada'
-description: A Nigerian food scientist on landing her first food job in Canada in 8 months by applying cold, rewriting her résumé around results, turning contract roles into a permanent one, and where to look beyond the big food brands.
+description: 'A Nigerian food scientist on landing her first food job in Canada in 8 months, rewriting her résumé around results and turning contracts into a permanent role.'
 date: 2026-11-22
 author: Black Catalyst Network
 draft: false
+summary:
+  - 'She landed her first food job in Canada about 8 months after arriving, by applying cold with no referrals.'
+  - 'Her experience from Nigeria counted, and her master''s was enough: she didn''t need to go back to school.'
+  - 'She rewrote her résumé around results instead of duties.'
+  - 'Most of her roles started as contracts, and one became permanent with a bigger role.'
+faq:
+  - q: 'Do I need to go back to school to work as a food scientist in Canada?'
+    a: 'Not always. The food scientist in this guide nearly started a diploma she didn''t need, because her master''s in food science was enough. Check what the roles you want ask for before you enrol.'
+  - q: 'Do Canadian food employers ask for a WES assessment?'
+    a: 'In her experience, no. She only needed her World Education Services (WES) evaluation for her immigration application, never for a job.'
+  - q: 'Where can food scientists look for jobs in Canada beyond the big brands?'
+    a: 'Look at flavour houses, ingredient suppliers and co-manufacturers too. Register on the job boards of the companies you want to work for, and use LinkedIn.'
 ---
 Head of research and development (R&D) and production in Nigeria. Customer care in Toronto. Now Manager of Product Development at a large multinational food company.
 
@@ -68,3 +80,5 @@ These days I mentor newcomers through TRIEC (Toronto Region Immigrant Employment
 - **Apply for the jobs you're qualified for.** A lot of newcomers are scared to. Apply anyway.
 
 Your experience from home counts, so don't assume you need to start over. Apply with confidence and talk about your wins.
+
+Read more in our guides to [contract roles in Canada](/resources/contract-roles-in-canada-for-newcomers/) and [converting your resume to Canadian format](/resources/how-to-convert-your-nigerian-resume-to-canadian-format/). To see which Canadian roles fit your experience, try the free [BCN career app](https://careers.blackcatalystnetwork.ca).

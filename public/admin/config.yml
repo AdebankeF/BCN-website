@@ -40,6 +40,13 @@ collections:
       - { name: image, label: Cover image, widget: image, required: false }
       - { name: imageAlt, label: Cover image description, widget: string, required: false }
       - { name: draft, label: Hide from the site, widget: boolean, default: false }
+      - name: summary
+        label: In short
+        label_singular: Point
+        widget: list
+        required: false
+        hint: 'Optional. Three or four one-sentence points that sum up the post. Shown under the title, where readers, Google and AI answer tools see them first.'
+        field: { name: point, label: Point, widget: string }
       - name: faq
         label: Quick answers
         label_singular: Question

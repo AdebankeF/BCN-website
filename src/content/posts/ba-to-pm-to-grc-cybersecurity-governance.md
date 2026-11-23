@@ -1,7 +1,7 @@
 ---
 title: 'From BA to PM to GRC: why I moved into cybersecurity governance'
 seoTitle: 'From BA to PM to GRC: moving into cybersecurity governance'
-description: A business analyst turned project manager on moving into cybersecurity governance, risk and compliance (GRC) in Canada, the skills and certifications that carried over, what got him hired and his first 90 days.
+description: 'A business analyst turned project manager on moving into GRC in Canada: the skills and certifications that carried over, what got him hired, his first 90 days.'
 date: 2026-11-22
 author: Black Catalyst Network
 draft: false
