@@ -1,7 +1,7 @@
 ---
-title: '"Architecture here is not for the faint-hearted": how a foreign-trained architect rebuilt his career in Canada'
+title: '"Not for the faint-hearted": rebuilding an architecture career in Canada'
 seoTitle: 'How a foreign-trained architect rebuilt his career in Canada'
-description: A senior architect and former firm owner from Nigeria on Canadian codes and construction, the CACB/IAP and BEFA licensing pathways, and how he landed an architectural designer role within four weeks.
+description: 'A Nigerian architect and former firm owner on Canadian codes, the CACB and BEFA licensing pathways, and landing an architectural designer role in four weeks.'
 date: 2026-10-07
 author: Banks
 draft: false

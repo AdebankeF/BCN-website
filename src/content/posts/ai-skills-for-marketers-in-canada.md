@@ -1,9 +1,14 @@
 ---
 title: "AI skills for marketers in Canada: 11 practical projects"
-description: Eleven practical AI projects for marketers, starting with five that need no ad budget, each with what to learn, what to build and why it matters, plus the Canadian rules and a free Excel template.
+description: 'Eleven practical AI projects for marketers, five of them with no ad budget, plus the Canadian rules and a free Excel template.'
 date: 2026-11-08
 author: Black Catalyst Network
 draft: false
+summary:
+  - 'Pick one marketing lane and go deep: Canadian employers value specialists.'
+  - 'Projects 1 to 5 need no ad budget, so you can start building skills today.'
+  - 'Canada''s anti-spam law, privacy laws and the Competition Act all apply to AI in marketing.'
+  - 'Write up two or three projects and use them on your resume, on LinkedIn and in interviews.'
 faq:
   - q: Do marketers need to learn to code to use AI?
     a: Not in the traditional sense. AI coding assistants now let marketers build small tools, such as a weekly report or a review-analysis sheet, by describing what they want in plain words. What matters more is knowing what to build, checking the results and keeping the data clean.

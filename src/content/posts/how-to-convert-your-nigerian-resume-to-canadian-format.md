@@ -4,6 +4,11 @@ description: What to remove, how to cut the length, how to translate your experi
 date: 2026-08-01
 author: Banks
 draft: false
+summary:
+  - 'Remove your photo, date of birth, marital status, religion, state of origin and referees.'
+  - 'Keep it to one or two pages, with the most detail on your two most recent roles.'
+  - 'Use Canadian job titles where they fit, and write achievements, not duties.'
+  - 'Use a simple format that applicant tracking systems can read: no tables, columns or graphics.'
 faq:
   - q: Should I put a photo or my date of birth on a Canadian resume?
     a: No. Leave out your photo, date of birth, marital status, gender, nationality, religion and number of children. Canadian employers are not allowed to consider these, and including them can make a recruiter uncomfortable.

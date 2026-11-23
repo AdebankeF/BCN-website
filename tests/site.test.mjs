@@ -276,6 +276,26 @@ test('robots.txt, llms.txt and the share image are published', () => {
   assert.ok(existsSync(join(dist, 'images/social.png')));
 });
 
+// Search and AI answers check (2026-11-22): llms.txt and the sitemap follow the guides with nothing to maintain by hand
+test('llms.txt lists every published guide, and the sitemap dates each one', () => {
+  const llms = readFileSync(join(dist, 'llms.txt'), 'utf8');
+  const sitemap = readFileSync(join(dist, 'sitemap-0.xml'), 'utf8');
+  const guides = pages.filter((p) => /^resources\/[^/]+\/index\.html$/.test(p.path)).map((p) => p.path.split('/')[1]);
+  assert.ok(guides.length > 0);
+  for (const slug of guides) {
+    assert.ok(llms.includes(`/resources/${slug}/`), `llms.txt is missing ${slug}`);
+    assert.match(sitemap, new RegExp(`/resources/${slug}/</loc><lastmod>`), `sitemap has no date for ${slug}`);
+  }
+});
+
+test('every guide has a description search results show in full and a Quick answers block', () => {
+  for (const { path, html } of pages.filter((p) => /^resources\/[^/]+\/index\.html$/.test(p.path))) {
+    const description = text(html.match(/<meta name="description" content="([^"]+)"/)[1]);
+    assert.ok(description.length <= 160, `${path}: description is ${description.length} characters; search results cut it off after about 160`);
+    assert.ok(ldBlocks(html).some((b) => b['@type'] === 'FAQPage'), `${path}: add Quick answers in the editor`);
+  }
+});
+
 // Guides are exempt: their percentages are writing examples ("a 95% satisfaction rating"), not BCN figures
 test('every percentage on the site is a survey figure and says so', () => {
   for (const { path, html } of pages.filter((p) => !/^resources\/[^/]+\//.test(p.path))) {

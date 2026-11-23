@@ -5,6 +5,11 @@ description: What AI governance work is, which backgrounds already fit, the rule
 date: 2026-10-27
 author: Black Catalyst Network
 draft: false
+summary:
+  - 'AI governance makes sure an organisation uses AI safely, fairly and within the law.'
+  - 'Experience in risk, audit, compliance, privacy, law, HR or projects already fits.'
+  - 'Canada has no federal AI act, but privacy laws and sector rules already apply.'
+  - 'You don''t need a certification to start applying. Build two or three small projects that show the work.'
 faq:
   - q: Do I need a tech background to work in AI governance?
     a: No. Much of the work is risk, law, audit, privacy, procurement and project management applied to AI systems. You need to understand how AI systems are built and used, but most roles do not ask you to build models yourself.
