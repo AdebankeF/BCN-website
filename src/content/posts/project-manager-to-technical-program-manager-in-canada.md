@@ -28,7 +28,7 @@ I never set out to become a program manager. My curiosity about computers kept p
 
 ## How I got here
 
-I grew up in Nigeria and studied engineering. Honestly, I chose it because I enjoyed physics and wanted to study something hard that would lead to a good career. In an economy built on oil and gas, engineers were doing well, so I decided to try it.
+I grew up in Nigeria and studied engineering at Covenant University. Honestly, I chose it because I enjoyed physics and wanted to study something hard that would lead to a good career. In an economy built on oil and gas, engineers were doing well, so I decided to try it.
 
 I've always enjoyed figuring out how computers work. In my second year, I got invited to classes on computer networking. I enjoyed them so much that I studied for my Cisco Certified Network Associate (CCNA) certification while still in school. I didn't realize at the time what a big deal that was.
 
