@@ -277,10 +277,8 @@
     if (e.target.closest("#qShare")) copy("My Christmas is " + (qscore * 10) + "% African. How African is yours? Take the BCN Holiday Exchange quiz: " + home + "#quiz", "Result copied. Paste it in the group chat.");
   });
 
-  // ---------- support link (shown only once Banks sets SUPPORT_URL) ----------
-  api("GET", "/api/config").then(function (j) {
-    if (j.supportUrl) { $("supportBtn").href = j.supportUrl; $("support").hidden = false; $("supportNav").hidden = false; }
-  }, function () {});
+  // ---------- support BCN: Interac e-Transfer to info@ (Banks, 2026-11-26) ----------
+  $("copyEmail").addEventListener("click", function () { copy("info@blackcatalystnetwork.ca", "Email address copied. Paste it into your bank's Interac e-Transfer."); });
 
   $("copyLink").addEventListener("click", function () { copy(home, "Link copied"); });
 
