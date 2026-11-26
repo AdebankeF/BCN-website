@@ -149,12 +149,18 @@ async function postClaim(request, env) {
 }
 
 // ---------- review routes (Banks, and Claude's intro-drafting task) ----------
-function authorised(request, env) {
-  const pw = env.REVIEW_PASSWORD;
-  const got = (request.headers.get('authorization') || '').replace(/^Bearer\s+/i, '');
-  if (!pw || pw.length < 12 || got.length !== pw.length) return false;
+// Returns '' when the password matches, or the reason it doesn't (shown as the 401 message).
+// Lenient about the header's shape: "Bearer <pw>", "Bearer Bearer <pw>" (a secret saved with the prefix
+// twice) and stray spaces all work, so a network secret set up either way still signs in.
+function authProblem(request, env) {
+  const pw = (env.REVIEW_PASSWORD || '').trim();
+  if (pw.length < 12) return 'The review password isn\'t set up on the Worker (REVIEW_PASSWORD, 12+ characters).';
+  const header = (request.headers.get('authorization') || '').trim();
+  if (!header) return 'No password was sent.';
+  const got = header.replace(/^(bearer\s+)+/i, '').trim();
+  if (got.length !== pw.length) return 'Wrong password.';
   let diff = 0; for (let i = 0; i < pw.length; i++) diff |= pw.charCodeAt(i) ^ got.charCodeAt(i);
-  return diff === 0;
+  return diff === 0 ? '' : 'Wrong password.';
 }
 
 async function reviewData(env) {
@@ -225,7 +231,8 @@ export default {
         if (p === '/api/offers' && m === 'POST') return postOffer(request, env);
         if (p === '/api/claims' && m === 'POST') return postClaim(request, env);
         if (p.startsWith('/api/review')) {
-          if (!authorised(request, env)) return bad('Wrong password.', 401);
+          const problem = authProblem(request, env);
+          if (problem) return bad(problem, 401);
           if (p === '/api/review' && m === 'GET') return reviewData(env);
           if (p === '/api/review' && m === 'POST') return reviewAction(request, env);
         }
