@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Review · BCN Holiday Exchange</title>
+<meta name="theme-color" content="#032742">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/images/logo-white.png">
+<link rel="stylesheet" href="/app.css">
+<link rel="stylesheet" href="/pages.css">
+<script src="/review.js" defer></script>
+</head>
+<body class="review">
+<header class="top"><div class="wrap"><a href="/"><img src="/images/logo-white.png" alt="Black Catalyst Network" width="89" height="44"></a><nav aria-label="Main"><a href="/">BCN Holiday Exchange</a></nav></div></header>
+<main class="page wrap wide">
+  <form id="login" class="card narrow" novalidate>
+    <h1>Review wishes</h1>
+    <div class="field">
+      <label for="pw">Password</label>
+      <input type="password" id="pw" autocomplete="current-password">
+    </div>
+    <p class="error" id="loginErr" role="alert"></p>
+    <button class="btn" type="submit">Sign in</button>
+  </form>
+  <div id="app" hidden>
+    <div class="rv-head">
+      <h1>Review wishes</h1>
+      <div class="rv-tabs" role="group" aria-label="Show">
+        <button type="button" data-tab="pending" aria-pressed="true">To approve <b id="nPending"></b></button>
+        <button type="button" data-tab="grants" aria-pressed="false">Grant offers <b id="nGrants"></b></button>
+        <button type="button" data-tab="offers" aria-pressed="false">Gifts on offer <b id="nOffers"></b></button>
+        <button type="button" data-tab="live" aria-pressed="false">On the wall <b id="nLive"></b></button>
+      </div>
+      <button class="btn small ghost" type="button" id="refresh">Refresh</button>
+    </div>
+    <p class="error" id="appErr" role="alert"></p>
+    <div id="list" class="rv-list"></div>
+  </div>
+</main>
+<div class="toast" id="toast" hidden></div>
+</body>
+</html>
