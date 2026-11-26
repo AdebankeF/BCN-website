@@ -216,7 +216,7 @@ export default {
     try {
       if (p.startsWith('/api/')) {
         await ensureSchema(env);
-        if (p === '/api/config' && m === 'GET') return json({ supportUrl: env.SUPPORT_URL || '', open: Date.now() < DELETE_ALL_AFTER });
+        if (p === '/api/config' && m === 'GET') return json({ open: Date.now() < DELETE_ALL_AFTER });
         if (p === '/api/wishes' && m === 'GET') return listWishes(env);
         if (p === '/api/wishes' && m === 'POST') return postWish(request, env);
         if (p === '/api/remove' && m === 'POST') return removeWish(request, env);

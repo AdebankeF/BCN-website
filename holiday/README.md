@@ -1,6 +1,6 @@
 # BCN Holiday Exchange
 
-holiday.blackcatalystnetwork.ca (Banks, 2026-11-26): a holiday wish wall for the BCN community. People post one wish with their city. Others offer to grant it, or list "gifts on offer" for several people. BCN makes every introduction privately. The page also has the "How African is your Christmas?" quiz and an optional Support BCN button.
+holiday.blackcatalystnetwork.ca (Banks, 2026-11-26): a holiday wish wall for the BCN community. People post one wish with their city. Others offer to grant it, or list "gifts on offer" for several people. BCN makes every introduction privately. The page also has the "How African is your Christmas?" quiz and a Support BCN section (Interac e-Transfer to info@, Banks 2026-11-26; kept separate from wishes, which can never ask for money).
 
 It is a **separate Cloudflare Worker (`bcn-holiday`)** from the main website (`bcn-website`) and doesn't change the main site's build.
 
@@ -24,8 +24,7 @@ Banks approves wishes. Claude drafts each intro email from info@ for every new g
 ## One-time setup in Cloudflare (Banks)
 1. **Create the Worker.** Workers & Pages → Create → Import a repository → `AdebankeF/BCN-website`. Name it `bcn-holiday`. Under advanced settings set **Root directory** to `holiday` and leave the build command empty. Deploy command: `npx wrangler deploy`. Under Build watch paths, include only `holiday/*` so blog posts don't rebuild it. The first deploy creates the `bcn-holiday` D1 database, and the tables are created on the first visit.
 2. **Review password.** `bcn-holiday` → Settings → Variables and secrets → add a **Secret** called `REVIEW_PASSWORD`: a long passphrase (at least 12 characters) that only you know. This is what you type on `/review`.
-3. **Support button (optional).** Add a **Text** variable `SUPPORT_URL` set to your payment link (Stripe, PayPal, Zeffy…). The Support BCN section stays hidden until it's set.
-4. **Address.** `bcn-holiday` → Settings → Domains & routes → Add → Custom domain → `holiday.blackcatalystnetwork.ca`. This needs the domain's DNS on Cloudflare (main README, Hosting step 4). Until then the page works at the `bcn-holiday.<your-account>.workers.dev` address shown on the Worker's overview.
+3. **Address.** `bcn-holiday` → Settings → Domains & routes → Add → Custom domain → `holiday.blackcatalystnetwork.ca`. This needs the domain's DNS on Cloudflare (main README, Hosting step 4). Until then the page works at the `bcn-holiday.<your-account>.workers.dev` address shown on the Worker's overview.
 
 ## Local testing
 ```
