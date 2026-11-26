@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BCN Holiday Exchange</title>
+<meta name="description" content="Make a holiday wish or grant one. The BCN Holiday Exchange connects Black professionals, newcomers and their neighbours across Canada this Christmas.">
+<meta property="og:title" content="BCN Holiday Exchange">
+<meta property="og:description" content="Make a wish, grant a wish, and find out how African your Christmas is.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#032742">
+<link rel="icon" href="/images/logo-white.png">
+<link rel="preload" href="/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/app.css">
+<script src="/app.js" defer></script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a href="https://blackcatalystnetwork.ca"><img src="/images/logo-white.png" alt="Black Catalyst Network" width="89" height="44"></a>
+    <nav aria-label="Page sections">
+      <a href="#letter">Make a wish</a>
+      <a href="#wall">Wishes</a>
+      <a href="#offers">Gifts on offer</a>
+      <a href="#quiz">Holiday quiz</a>
+      <a href="#faq">FAQ</a>
+      <a href="#support" id="supportNav" hidden>Support BCN</a>
+    </nav>
+    <div class="counts" id="counts"></div>
+  </div>
+</header>
+
+<div class="hero">
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <div class="lights" aria-hidden="true"><svg id="lights" preserveAspectRatio="none"></svg></div>
+  <div class="wrap">
+    <div class="eyebrow">BCN Holiday Exchange · 2026 · Across Canada</div>
+    <h1>One wish. One community. <span>Somebody's got you.</span></h1>
+    <p class="lede">Christmas is better shared. Tell us one thing that would make your season brighter, like a warm coat, a holiday dinner, a gift for your little one, or a helping hand with your job search. Your wish goes up on the BCN Holiday Exchange, and someone in the community may grant it.</p>
+    <div class="cta">
+      <a class="btn" href="#letter">Make a wish</a>
+      <a class="btn ghost" href="#wall">Grant a wish</a>
+      <a class="btn ghost" href="#offers">Offer a gift</a>
+      <a class="btn ghost" href="#quiz">Play the quiz</a>
+    </div>
+    <div class="promises">
+      <div class="promise"><strong>Your details stay private</strong>Only your wish and your city show on the wall. Your contact details never do.</div>
+      <div class="promise"><strong>BCN makes the introduction</strong>When someone offers to grant a wish, BCN connects you both privately.</div>
+      <div class="promise"><strong>Every wish is read first</strong>The BCN team reads each wish before it goes up, usually within a day.</div>
+    </div>
+  </div>
+</div>
+
+<section id="letter" class="alt">
+  <div class="wrap">
+    <div class="letter-grid">
+      <div class="letter">
+        <div class="stamp" aria-hidden="true"><div><b>✦</b>BCN<br>POST</div></div>
+        <div id="formView">
+          <div class="to">To: The BCN community, everywhere in Canada</div>
+          <h3>Dear BCN,</h3>
+          <p class="hint">Write it the way you'd say it. Ask for a thing or some help, not an amount of money. Small, specific wishes get granted fastest.</p>
+          <form id="wishForm" novalidate>
+            <div class="field">
+              <label for="wish">My wish</label>
+              <textarea id="wish" maxlength="200" placeholder="This season I wish for…"></textarea>
+              <div class="counter" id="counter">0 / 160</div>
+            </div>
+            <div class="field">
+              <span class="lbl">Need an idea? Tap one, then make it yours.</span>
+              <div class="chips" id="chips"></div>
+            </div>
+            <div class="row2">
+              <div class="field">
+                <label for="city">Where are you?</label>
+                <select id="city"></select>
+              </div>
+              <div class="field">
+                <label for="kind">What kind of wish?</label>
+                <select id="kind">
+                  <option value="career">Career boost</option>
+                  <option value="winter">Winter essentials</option>
+                  <option value="joy">Family and joy</option>
+                </select>
+              </div>
+            </div>
+            <fieldset class="seg">
+              <legend class="lbl">How should BCN reach you?</legend>
+              <label><input type="radio" name="via" value="email" checked> Email</label>
+              <label><input type="radio" name="via" value="whatsapp"> WhatsApp</label>
+              <label><input type="radio" name="via" value="text"> Text</label>
+            </fieldset>
+            <div class="field">
+              <label for="contact" id="contactLabel">Your email (kept private)</label>
+              <input type="email" id="contact" autocomplete="email">
+              <small>Only the BCN team sees this. It never appears on the wall.</small>
+            </div>
+            <label class="check"><input type="checkbox" id="agree"> <span>I'm 18 or older and I've read the <a href="/privacy" target="_blank" rel="noopener">privacy notice</a>.</span></label>
+            <p class="error" id="formError" role="alert"></p>
+            <div class="hp" aria-hidden="true"><label for="website">Website</label><input type="text" id="website" tabindex="-1" autocomplete="off"></div>
+            <button class="btn" type="submit" id="wishSubmit">Post my wish</button>
+          </form>
+        </div>
+        <div id="thanksView" class="thanks" hidden>
+          <div class="to">Received</div>
+          <h3>Thank you. Your wish is with BCN.</h3>
+          <p class="hint">The team will read it and put it on the wall, usually within a day. It's on the wall below now, marked "Waiting for review".</p>
+          <p class="keep">Keep this private link. It lets you take your wish down any time, and it won't be shown again:</p>
+          <code id="removeLink"></code>
+          <button class="btn green" id="again" type="button">Make another wish</button>
+        </div>
+      </div>
+
+      <div class="rules">
+        <h3>House rules</h3>
+        <ul>
+          <li>Wishes are things, services and help. Think coats, grocery gift cards, a resume review, a mock interview, a ride.</li>
+          <li class="no">No cash, e-transfers or money amounts. Wishes that ask for money don't go up.</li>
+          <li class="no">No addresses, phone numbers, emails or links in a wish.</li>
+          <li>Adults only (18+). One open wish per person, so more people get a turn.</li>
+          <li>Every wish and every offer is read by the BCN team before anything happens.</li>
+        </ul>
+        <div class="ideas">
+          <h3>Not sure what to wish for?</h3>
+          <p>Think small and specific. A turkey for Christmas dinner, a toy for your daughter, gloves for the walk to work, or a coffee chat with someone in your field. The clearer the wish, the easier it is for someone to say yes.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="wall">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2>Wishes from the community</h2>
+        <p>Find a wish you can make happen. Tap "Grant this wish" and BCN connects you with the person privately.</p>
+      </div>
+    </div>
+    <div class="toolbar">
+      <div class="tabs" role="group" aria-label="Show">
+        <button type="button" data-f="all" aria-pressed="true">All</button>
+        <button type="button" data-f="open" aria-pressed="false">Open</button>
+        <button type="button" data-f="granted" aria-pressed="false">Granted</button>
+      </div>
+      <select id="cityFilter" aria-label="City"></select>
+      <select id="kindFilter" aria-label="Kind of wish">
+        <option value="">Every kind</option>
+        <option value="career">Career boost</option>
+        <option value="winter">Winter essentials</option>
+        <option value="joy">Family and joy</option>
+      </select>
+      <input type="text" id="search" placeholder="Search wishes" aria-label="Search wishes">
+    </div>
+    <div class="wall" id="wallGrid"></div>
+  </div>
+</section>
+
+<section id="offers" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2>Gifts on offer</h2>
+        <p>Members, neighbours and employers who'd like to give something. Claim one and BCN sets it up.</p>
+      </div>
+      <button class="btn ghost" type="button" id="offerBtn">Offer a gift</button>
+    </div>
+    <div class="offers" id="offerGrid"></div>
+  </div>
+</section>
+
+<section id="quiz">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2>How African is your Christmas?</h2>
+        <p>Ten quick this-or-that picks. Steak or garri and meat? Snow or sunshine? No wrong answers, just your score on the jollof meter.</p>
+      </div>
+    </div>
+    <div class="quiz">
+      <div>
+        <div class="bauble" aria-live="polite"><div><div class="score" id="qScore">0</div><div class="of" id="qOf">African Christmas</div></div></div>
+      </div>
+      <div class="qcard" id="qCard"></div>
+    </div>
+  </div>
+</section>
+<section id="faq" class="alt">
+  <div class="wrap">
+    <div class="sec-head"><div><h2>Questions</h2></div></div>
+    <div class="faq">
+      <details open><summary>Who can make a wish?</summary><p>Any adult in Canada who is part of the BCN community, or a newcomer who'd like to be. You don't need to be looking for work to make a wish.</p></details>
+      <details><summary>Why can't I ask for money?</summary><p>Wishes for things and help are easier to grant safely and fairly, and they protect both sides from scams. A gift card for groceries is fine; an e-transfer isn't.</p></details>
+      <details><summary>How does granting work?</summary><p>You tell BCN which wish you'd like to grant and how. The team checks in with both of you and makes a private introduction. Nobody's contact details are shared until both people agree.</p></details>
+      <details><summary>Can I take my wish down?</summary><p>Yes. When you post, you get a private link that removes it. Keep it safe. If you lose it, email info@blackcatalystnetwork.ca and we'll take it down.</p></details>
+      <details><summary>How long do you keep my details?</summary><p>Only as long as the Holiday Exchange runs. Everything is deleted by January 31, 2027.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="support" class="support" hidden>
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Optional</div>
+      <h2>Support BCN</h2>
+      <p>The Holiday Exchange is free, and it always will be. Making a wish or granting one never costs anything.</p>
+      <p>If you'd like to help keep BCN running, you can chip in toward the tools behind it: the job alerts, the employer outreach, and the software subscriptions that keep the community connected all year.</p>
+      <p class="note">Black Catalyst Network is not a registered charity, so support isn't tax-deductible and no tax receipt is issued.</p>
+    </div>
+    <div class="fund">
+      <h3>Where your support goes</h3>
+      <ul>
+        <li>Job alerts and employer outreach tools</li>
+        <li>Website, email and community app subscriptions</li>
+        <li>Free webinars and career sessions for members</li>
+      </ul>
+      <a class="btn" href="#support" id="supportBtn" target="_blank" rel="noopener">Support BCN</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <img src="/images/logo-white.png" alt="Black Catalyst Network" width="122" height="60">
+      <p>BCN Holiday Exchange, by Black Catalyst Network. Wishes are public; contact details never are.</p>
+      <div class="share">
+        <span>Pass it on:</span>
+        <button class="btn small ghost" type="button" id="copyLink">Copy link</button>
+      </div>
+    </div>
+    <div class="foot-contact">
+      <a href="https://blackcatalystnetwork.ca">blackcatalystnetwork.ca</a>
+      <span>info@blackcatalystnetwork.ca</span>
+      <a href="tel:+14038894257">403-889-4257</a>
+      <a href="/privacy">Privacy</a>
+    </div>
+    <div class="foot-bebc">
+      <img src="/images/bebc-emblem.webp" alt="BEBC certified Black-owned business emblem" width="64" height="64">
+      <span>Certified Black Business<br><b>#B8001</b></span>
+    </div>
+  </div>
+  <div class="wrap land">
+    <p>We appreciate and acknowledge that we are gathered on the ancestral and traditional territory of the Blackfoot Nations who include: the Siksika, Piikani and Kainai First Nations; the Îethka Nakoda Wîcastabi First Nations comprised of: the Chiniki, Bearspaw, and Goodstoney First Nations; and the Tsuut’ina First Nation. Calgary is also homeland to the Métis – the Otipemisiwak – and includes the Nose Hill Métis District and the Elbow Métis District, within the Battle River Territory.</p>
+    <p>We acknowledge and give gratitude to the many First Nations, Métis, and Inuit who have lived in and cared for these lands for generations and call Calgary home.</p>
+  </div>
+</footer>
+
+<dialog id="grantDialog">
+  <div class="inner">
+    <form id="grantForm" method="dialog" novalidate>
+      <h3 id="grantTitle">Grant this wish</h3>
+      <blockquote id="grantQuote"></blockquote>
+      <div class="field">
+        <label for="gName">Your first name</label>
+        <input type="text" id="gName" autocomplete="given-name">
+      </div>
+      <div class="field">
+        <label for="gHow">How would you like to help?</label>
+        <textarea id="gHow" class="short" placeholder="For example: I can do a 30-minute resume review over video."></textarea>
+      </div>
+      <div class="field">
+        <label for="gEmail">Your email (kept private)</label>
+        <input type="email" id="gEmail" autocomplete="email">
+      </div>
+      <div class="hp" aria-hidden="true"><label for="gWebsite">Website</label><input type="text" id="gWebsite" tabindex="-1" autocomplete="off"></div>
+      <p class="error" id="grantError" role="alert"></p>
+      <div class="actions">
+        <button class="btn ghost" type="button" id="grantCancel">Cancel</button>
+        <button class="btn green" type="submit" id="grantSubmit">Send my offer</button>
+      </div>
+    </form>
+  </div>
+</dialog>
+
+<div class="toast" id="toast" hidden></div>
+</body>
+</html>

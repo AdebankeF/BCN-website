@@ -1,0 +1,25 @@
+// BCN Holiday Exchange (Banks, 2026-11-26): its own Worker, separate from the main website's `bcn-website`.
+// Set up once in Cloudflare by Banks (holiday/README.md). Every page is a static file in public/;
+// only /api/* wakes the Worker. A daily cron clears old data and deletes everything on 2027-01-31.
+{
+  "name": "bcn-holiday",
+  "main": "worker.js",
+  "compatibility_date": "2025-09-01",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "html_handling": "drop-trailing-slash",
+    "run_worker_first": ["/api/*"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      // No database_id on purpose: the first deploy creates the bcn-holiday database in Banks's account,
+      // and the Worker creates its tables (schema.sql) on its first request.
+      "database_name": "bcn-holiday"
+    }
+  ],
+  "triggers": { "crons": ["17 9 * * *"] }
+  // holiday.blackcatalystnetwork.ca is added in the dashboard (README step 4) once the domain's DNS runs on
+  // Cloudflare. Until then the Worker answers at bcn-holiday.<account>.workers.dev.
+}
