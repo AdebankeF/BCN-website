@@ -288,6 +288,16 @@ test('llms.txt lists every published guide, and the sitemap dates each one', () 
   }
 });
 
+// Banks, 2026-11-28: llms-full.txt carries every published guide in full, public content only
+test('llms-full.txt has every guide and breaks no locked rule', () => {
+  const full = readFileSync(join(dist, 'llms-full.txt'), 'utf8');
+  for (const [pattern, why] of banned) assert.doesNotMatch(full, pattern, `llms-full.txt: ${why}`);
+  assert.doesNotMatch(full, /403[\s.-]*889[\s.-]*4257/, 'llms-full.txt: the phone number belongs in the footer only');
+  const guides = pages.filter((p) => /^resources\/[^/]+\/index\.html$/.test(p.path)).map((p) => p.path.split('/')[1]);
+  for (const slug of guides) assert.ok(full.includes(`/resources/${slug}/`), `llms-full.txt is missing ${slug}`);
+  assert.match(readFileSync(join(dist, 'llms.txt'), 'utf8'), /## Quick facts/);
+});
+
 test('every guide has a description search results show in full and a Quick answers block', () => {
   for (const { path, html } of pages.filter((p) => /^resources\/[^/]+\/index\.html$/.test(p.path))) {
     const description = text(html.match(/<meta name="description" content="([^"]+)"/)[1]);
