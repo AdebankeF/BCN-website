@@ -7,7 +7,7 @@ import { formatDate } from '../posts';
 const recordings = site.webinarPlaylistId ? await latestVideos(6, site.webinarPlaylistId) : [];
 // Link the playlist only when YouTube returned it, so a wrong ID never leaves a broken button.
 const playlistUrl = recordings.length > 0 ? `https://www.youtube.com/playlist?list=${site.webinarPlaylistId}` : CHANNEL_URL;
-const signUp = site.newsletterUrl || mailto('Webinars');
+const signUp = mailto('Webinars'); // newsletter form removed 2026-11-28 (Banks sends it from Gmail)
 ---
 <Base title="Webinars" description="Free live online webinars for Black professionals and skilled newcomers in Canada: resumes, interviews, LinkedIn and careers by sector.">
   <section class="section">
