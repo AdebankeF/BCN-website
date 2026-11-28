@@ -77,5 +77,6 @@ const faq = post.data.faq.map(({ q, a }) => [q, a] as [string, string]);
   .summary li + li { margin-top: 6px; }
   .answers { max-width: 820px; margin-top: 48px; }
   .more { margin-top: 56px; }
-  .cover { border-radius: var(--radius); margin: 8px 0 32px; max-width: 820px; width: 100%; }
+  /* Every guide cover is the same 16:9 shape, whatever size is uploaded in /admin (Banks, 2026-11-28). */
+  .cover { border-radius: var(--radius); margin: 8px 0 32px; max-width: 820px; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
 </style>

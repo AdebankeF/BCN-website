@@ -68,7 +68,7 @@ import { site, mailto, survey, talentFields } from '../site.config';
 
   <section class="section soft">
     <div class="wrap photo-split">
-      <img src="/images/photos/professional-white-polo.jpg" srcset="/images/photos/professional-white-polo-600.jpg 600w, /images/photos/professional-white-polo.jpg 900w" sizes="(max-width: 760px) 100vw, 360px" alt="A smiling professional leaning against a wall outdoors" class="photo portrait" width="900" height="1125" loading="lazy" />
+      <img src="/images/photos/professional-white-polo.jpg" srcset="/images/photos/professional-white-polo-600.jpg 600w, /images/photos/professional-white-polo.jpg 900w" sizes="(max-width: 760px) 100vw, 45vw" alt="A smiling professional leaning against a wall outdoors" class="photo" width="900" height="1125" loading="lazy" />
       <div>
         <h2>Looking for work?</h2>
         <p class="lead">Free career app, resume template, videos and guides.</p>
@@ -80,9 +80,7 @@ import { site, mailto, survey, talentFields } from '../site.config';
 
 <style>
   .hero { padding: 88px 0 72px; }
-  .hero-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 48px; align-items: center; }
-  .hero-photo { aspect-ratio: 4 / 3; }
-  .portrait { max-height: 440px; aspect-ratio: 4 / 5; width: auto; max-width: 100%; justify-self: center; }
+  .hero-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
   .fields { max-width: 760px; }
   .why { align-items: start; }
   .why .grid { grid-template-columns: repeat(2, 1fr); }
@@ -92,6 +90,5 @@ import { site, mailto, survey, talentFields } from '../site.config';
   @media (max-width: 760px) {
     .hero { padding: 48px 0; }
     .hero-grid { grid-template-columns: 1fr; }
-    .portrait { max-height: 360px; }
   }
 </style>
