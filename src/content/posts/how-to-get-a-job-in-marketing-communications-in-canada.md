@@ -2,6 +2,8 @@
 title: How to get a job in marketing and communications in Canada
 description: Takeaways from BCN's expert panel on moving into Canadian marketing and communications roles as a skilled newcomer.
 date: 2026-07-25
+image: /images/uploads/guide-how-to-get-a-job-in-marketing-communications-in-canada.jpg
+imageAlt: 'A team working at a long table in a bright office'
 author: Banks
 draft: false
 summary:

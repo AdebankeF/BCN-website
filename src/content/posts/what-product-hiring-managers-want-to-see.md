@@ -3,6 +3,8 @@ title: 'What product hiring managers want to see: 8 interview tips for newcomers
 seoTitle: 'What product hiring managers want: 8 interview tips'
 description: 'Why product manager candidates get turned down after the interview, and how to fix it: work links on your resume, mock interviews and thinking out loud.'
 date: 2026-11-22
+image: /images/uploads/guide-what-product-hiring-managers-want-to-see.jpg
+imageAlt: 'A team putting their hands together over a meeting table'
 author: Black Catalyst Network
 draft: false
 faq:
