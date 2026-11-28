@@ -3,6 +3,8 @@ title: From internationally trained electrical engineer to P.Eng in Manitoba
 seoTitle: 'Internationally trained electrical engineer to P.Eng'
 description: How one electrical engineer found work within three weeks of landing in Winnipeg and became a licensed P.Eng in about two years, with his advice for newcomers.
 date: 2026-10-25
+image: /images/uploads/guide-electrical-engineer-nigeria-to-canada.jpg
+imageAlt: 'Two workers in hard hats and safety vests on a job site'
 author: Black Catalyst Network
 draft: false
 faq:

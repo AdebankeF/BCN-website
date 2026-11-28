@@ -3,6 +3,8 @@ title: "From HR to AI: 10 skills that move HR professionals into AI work in Cana
 seoTitle: 'From HR to AI: 10 skills for HR professionals in Canada'
 description: 'Ten practical steps for HR professionals moving into AI work, plus the Canadian rules on AI in hiring and a free Excel risk register.'
 date: 2026-11-08
+image: /images/uploads/guide-hr-to-ai-governance-in-canada.jpg
+imageAlt: 'A group working through papers together at a meeting table'
 author: Black Catalyst Network
 draft: false
 summary:

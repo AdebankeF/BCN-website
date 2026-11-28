@@ -60,11 +60,16 @@ import { employerFaq } from '../seo';
           </div>
         </li>
       </ol>
-      <h3 class="roles-title">Roles we fill</h3>
-      <p class="fields">{talentFields} Tell us the role you're struggling to fill.</p>
-      <div class="actions">
-        <a class="btn" href={mailto('BCN Talent: hiring')}>Contact us for pricing</a>
-        <a class="btn ghost" href="/downloads/BCN-capability-statement.pdf">Capability statement (PDF)</a>
+      <div class="photo-split roles reverse">
+        <img src="/images/photos/colleagues-papers.jpg" srcset="/images/photos/colleagues-papers-750.jpg 750w, /images/photos/colleagues-papers.jpg 1200w" sizes="(max-width: 760px) 100vw, 45vw" alt="Two colleagues going over documents at a desk" class="photo" width="1200" height="900" loading="lazy" />
+        <div>
+          <h3>Roles we fill</h3>
+          <p class="fields">{talentFields} Tell us the role you're struggling to fill.</p>
+          <div class="actions">
+            <a class="btn" href={mailto('BCN Talent: hiring')}>Contact us for pricing</a>
+            <a class="btn ghost" href="/downloads/BCN-capability-statement.pdf">Capability statement (PDF)</a>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -111,11 +116,15 @@ import { employerFaq } from '../seo';
     </div>
   </section>
 
+  {/* Photo added 2026-11-27 (Banks: add pictures, text unchanged). Free-licence stock model(s): never present them as BCN members, candidates or Banks. */}
   <section class="section soft">
-    <div class="wrap narrow">
+    <div class="wrap photo-split">
+      <img src="/images/photos/team-hands.jpg" srcset="/images/photos/team-hands-750.jpg 750w, /images/photos/team-hands.jpg 1200w" sizes="(max-width: 760px) 100vw, 45vw" alt="A group of colleagues putting their hands together over a meeting table" class="photo" width="1200" height="900" loading="lazy" />
+      <div>
       <h2>Community referrals</h2>
       <p>Share an open role with the BCN community and members can refer people they know. Community referrals, no vouching, no guarantees.</p>
       <div class="actions"><a class="btn ghost" href={mailto('Share a role with the BCN community')}>Share a role</a></div>
+      </div>
     </div>
   </section>
 </Base>
@@ -142,6 +151,7 @@ import { employerFaq } from '../seo';
     .reasons { grid-template-columns: 1fr; }
   }
   .roles-title { margin-top: 40px; }
+  .roles { margin-top: 48px; }
   .fields { max-width: 760px; font-size: 1.125rem; }
   .stats { margin-top: 24px; }
   .stat { font-family: var(--heading); font-size: 2.5rem; font-weight: 700; line-height: 1; color: var(--green-dark); margin: 0 0 8px; }
