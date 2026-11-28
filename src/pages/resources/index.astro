@@ -10,10 +10,6 @@ import { stories, FEATURED } from '../../stories';
 const featured = stories.slice(0, FEATURED);
 const more = stories.slice(FEATURED);
 const posts = await publishedPosts();
-// Six newest guides show; the rest open under "More guides" so the page isn't a wall of text (2026-11-27).
-const GUIDES_SHOWN = 6;
-const latestPosts = posts.slice(0, GUIDES_SHOWN);
-const olderPosts = posts.slice(GUIDES_SHOWN);
 ---
 <Base title="For job seekers" description="Free tools, videos and guides for Black professionals and skilled newcomers building a career in Canada.">
   <section class="section">
@@ -25,7 +21,7 @@ const olderPosts = posts.slice(GUIDES_SHOWN);
         </div>
         <img src="/images/photos/job-search-laptop.jpg" srcset="/images/photos/job-search-laptop-750.jpg 750w, /images/photos/job-search-laptop.jpg 1200w" sizes="(max-width: 760px) 100vw, 45vw" alt="A job seeker working on a laptop at home" class="photo" width="1200" height="900" fetchpriority="high" />
       </div>
-      <div class="grid tools">
+      <div class="grid">
         <div class="card">
           <div class="bar"></div>
           <h3>Career app</h3>
@@ -103,20 +99,16 @@ const olderPosts = posts.slice(GUIDES_SHOWN);
     <section class="section" id="guides">
       <div class="wrap">
         <h2>Guides</h2>
-        <div class="grid tools">{latestPosts.map((post) => <PostCard post={post} />)}</div>
-        {olderPosts.length > 0 && (
-          <details class="more-stories">
-            <summary class="btn ghost">More guides ({olderPosts.length})</summary>
-            <div class="grid tools">{olderPosts.map((post) => <PostCard post={post} />)}</div>
-          </details>
-        )}
+        <div class="grid">{posts.map((post) => <PostCard post={post} />)}</div>
       </div>
     </section>
   )}
 
+  {/* Photo added 2026-11-27 (Banks: add pictures, text unchanged). Free-licence stock model(s): never present them as BCN members, candidates or Banks. */}
   <section class="section soft">
-    <div class="wrap narrow">
-      <Faq title="Questions job seekers ask" faq={jobSeekerFaq} />
+    <div class="wrap photo-split faq-split">
+      <img src="/images/photos/team-discussion.jpg" srcset="/images/photos/team-discussion-750.jpg 750w, /images/photos/team-discussion.jpg 1200w" sizes="(max-width: 760px) 100vw, 45vw" alt="Three professionals talking through a printed plan at a table" class="photo" width="1200" height="900" loading="lazy" />
+      <div><Faq title="Questions job seekers ask" faq={jobSeekerFaq} /></div>
     </div>
   </section>
 </Base>
@@ -125,7 +117,7 @@ const olderPosts = posts.slice(GUIDES_SHOWN);
   .head { margin-bottom: 40px; }
   #guides { scroll-margin-top: 76px; }
   .head .photo { aspect-ratio: 4 / 3; }
-  .tools { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+  .faq-split { align-items: start; }
   .share { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
   .stories { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
   .stories figure { margin: 0; }

@@ -1,6 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import { site, mailto, survey, talentFieldList } from '../site.config';
+import { site, mailto, survey, talentFields } from '../site.config';
 // Aimed at employers first (Banks, 2026-10-24). The 90-day guarantee wording lives only in the BCN Talent
 // section of /employers/ (npm test enforces it), so this page links there instead of repeating it.
 ---
@@ -23,31 +23,45 @@ import { site, mailto, survey, talentFieldList } from '../site.config';
     </div>
   </section>
 
-  {/* Photos break up the text (Dayo's feedback, 2026-11-27). Free-licence stock models: never present them as
-      BCN members, candidates or Banks. Each reason is one short line under a short heading. */}
   <section class="section soft">
-    <div class="wrap photo-split">
+    <div class="wrap">
+      <h2>Why employers hire through BCN</h2>
+      <div class="photo-split why">
       <img src="/images/photos/team-review.jpg" srcset="/images/photos/team-review-750.jpg 750w, /images/photos/team-review.jpg 1200w" sizes="(max-width: 760px) 100vw, 45vw" alt="Three professionals reviewing a document on a clipboard" class="photo" width="1200" height="900" loading="lazy" />
-      <div>
-        <h2>Why employers hire through BCN</h2>
-        <ul class="reasons">
-          <li><h3>Pre-screened candidates</h3><p>An in-house HR professional screens every candidate before you see them.</p></li>
-          <li><h3>Experienced professionals</h3><p>{survey.threePlusYears} of the newer members we surveyed have 3 or more years of experience.</p></li>
-          <li><h3>Nothing upfront</h3><p>You only pay if you hire, and pricing depends on the role. Candidates never pay.</p></li>
-          <li><h3>Certified Black business</h3><p>Black Entrepreneurs and Businesses of Canada Society, certificate #{site.bebc}.</p></li>
-        </ul>
+      <div class="grid">
+        <div class="card">
+          <div class="bar"></div>
+          <h3>Pre-screened candidates</h3>
+          <p>An in-house HR professional screens every candidate before you see them.</p>
+        </div>
+        <div class="card">
+          <div class="bar"></div>
+          <h3>Experienced professionals</h3>
+          <p>{survey.threePlusYears} of the newer members we surveyed have 3 or more years of experience.</p>
+        </div>
+        <div class="card">
+          <div class="bar"></div>
+          <h3>Nothing upfront</h3>
+          <p>You only pay if you hire, and pricing depends on the role. Candidates never pay.</p>
+        </div>
+        <div class="card">
+          <div class="bar"></div>
+          <h3>Certified Black business</h3>
+          <p>Black Entrepreneurs and Businesses of Canada Society, certificate #{site.bebc}.</p>
+        </div>
+      </div>
       </div>
     </div>
   </section>
 
+  {/* Photo added 2026-11-27 (Banks: add pictures, text unchanged). Free-licence stock model(s): never present them as BCN members, candidates or Banks. */}
   <section class="section">
     <div class="wrap photo-split reverse">
       <img src="/images/photos/desk-work.jpg" srcset="/images/photos/desk-work-750.jpg 750w, /images/photos/desk-work.jpg 1200w" sizes="(max-width: 760px) 100vw, 45vw" alt="A professional in a suit reviewing papers at a desk" class="photo" width="1200" height="900" loading="lazy" />
       <div>
-        <h2>Roles we fill</h2>
-        <ul class="tags">{talentFieldList.map((f) => <li>{f}</li>)}</ul>
-        <p class="ask">Tell us the role you're struggling to fill.</p>
-        <div class="actions"><a class="btn" href="/employers/">How BCN Talent works</a></div>
+      <h2>Roles we fill</h2>
+      <p class="lead fields">{talentFields} Tell us the role you're struggling to fill.</p>
+      <div class="actions"><a class="btn" href="/employers/">How BCN Talent works</a></div>
       </div>
     </div>
   </section>
@@ -69,7 +83,10 @@ import { site, mailto, survey, talentFieldList } from '../site.config';
   .hero-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 48px; align-items: center; }
   .hero-photo { aspect-ratio: 4 / 3; }
   .portrait { max-height: 440px; aspect-ratio: 4 / 5; width: auto; max-width: 100%; justify-self: center; }
-  .ask { margin: 20px 0 0; font-size: 1.125rem; }
+  .fields { max-width: 760px; }
+  .why { align-items: start; }
+  .why .grid { grid-template-columns: repeat(2, 1fr); }
+  @media (max-width: 560px) { .why .grid { grid-template-columns: 1fr; } }
   .seeker { margin: 20px 0 0; }
   .seeker a { display: inline-block; padding: 10px 0; font-weight: 600; color: var(--green-dark); }
   @media (max-width: 760px) {
