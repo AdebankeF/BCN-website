@@ -8,7 +8,7 @@ const { post } = Astro.props;
   {post.data.image && <img src={post.data.image} alt={post.data.imageAlt ?? ''} class="cover" loading="lazy" />}
   <time datetime={post.data.date.toISOString()}>{formatDate(post.data.date)}</time>
   <h3><a href={`/resources/${post.id}/`}>{post.data.title}</a></h3>
-  <p>{post.data.description}</p>
+  <p class="desc">{post.data.description}</p>
 </article>
 
 <style>
@@ -16,4 +16,6 @@ const { post } = Astro.props;
   time { color: var(--muted); font-size: 0.9rem; margin-bottom: 6px; }
   h3 a { color: var(--ink); text-decoration: none; }
   h3 a:hover { color: var(--green-dark); }
+  /* Three lines at most, so a row of guides reads as titles, not a wall of text (2026-11-27). */
+  .desc { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3; overflow: hidden; }
 </style>

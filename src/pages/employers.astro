@@ -1,6 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import { site, mailto, talentFields, survey, surveyBackgrounds } from '../site.config';
+import { site, mailto, talentFieldList, survey, surveyBackgrounds } from '../site.config';
 import Faq from '../components/Faq.astro';
 import { employerFaq } from '../seo';
 // BCN Talent and community referrals are two different promises. Keep them in
@@ -27,41 +27,25 @@ import { employerFaq } from '../seo';
     </div>
   </section>
 
+  {/* Photos break up the text (Dayo's feedback, 2026-11-27). Free-licence stock models: never present them as
+      BCN members, candidates or Banks. */}
   <section class="section soft">
     <div class="wrap">
-      <h2>Why employers hire through BCN Talent</h2>
-      <ol class="reasons">
-        <li class="card">
-          <span class="num">01</span>
-          <div>
-            <h3>Pre-screened candidates</h3>
-            <p>An in-house HR professional screens every candidate before you see them.</p>
-          </div>
-        </li>
-        <li class="card">
-          <span class="num">02</span>
-          <div>
-            <h3>Nothing upfront</h3>
-            <p>You only pay if you hire, and pricing depends on the role. Candidates never pay.</p>
-          </div>
-        </li>
-        <li class="card">
-          <span class="num">03</span>
-          <div>
-            <h3>90-day guarantee</h3>
-            <p>Placed candidates come with a 90-day replacement guarantee.</p>
-          </div>
-        </li>
-        <li class="card">
-          <span class="num">04</span>
-          <div>
-            <h3>Certified Black business</h3>
-            <p>Certified by Black Entrepreneurs and Businesses of Canada Society, #{site.bebc}.</p>
-          </div>
-        </li>
-      </ol>
+      <div class="photo-split">
+        <img src="/images/photos/colleagues-papers.jpg" srcset="/images/photos/colleagues-papers-750.jpg 750w, /images/photos/colleagues-papers.jpg 1200w" sizes="(max-width: 760px) 100vw, 45vw" alt="Two colleagues going over documents at a desk" class="photo" width="1200" height="900" loading="lazy" />
+        <div>
+          <h2>Why employers hire through BCN Talent</h2>
+          <ul class="reasons">
+            <li><h3>Pre-screened candidates</h3><p>An in-house HR professional screens every candidate before you see them.</p></li>
+            <li><h3>Nothing upfront</h3><p>You only pay if you hire, and pricing depends on the role. Candidates never pay.</p></li>
+            <li><h3>90-day guarantee</h3><p>Placed candidates come with a 90-day replacement guarantee.</p></li>
+            <li><h3>Certified Black business</h3><p>Certified by Black Entrepreneurs and Businesses of Canada Society, #{site.bebc}.</p></li>
+          </ul>
+        </div>
+      </div>
       <h3 class="roles-title">Roles we fill</h3>
-      <p class="fields">{talentFields} Tell us the role you're struggling to fill.</p>
+      <ul class="tags">{talentFieldList.map((f) => <li>{f}</li>)}</ul>
+      <p class="ask">Tell us the role you're struggling to fill.</p>
       <div class="actions">
         <a class="btn" href={mailto('BCN Talent: hiring')}>Contact us for pricing</a>
         <a class="btn ghost" href="/downloads/BCN-capability-statement.pdf">Capability statement (PDF)</a>
@@ -112,10 +96,13 @@ import { employerFaq } from '../seo';
   </section>
 
   <section class="section soft">
-    <div class="wrap narrow">
-      <h2>Community referrals</h2>
-      <p>Share an open role with the BCN community and members can refer people they know. Community referrals, no vouching, no guarantees.</p>
-      <div class="actions"><a class="btn ghost" href={mailto('Share a role with the BCN community')}>Share a role</a></div>
+    <div class="wrap photo-split">
+      <img src="/images/photos/team-hands.jpg" srcset="/images/photos/team-hands-750.jpg 750w, /images/photos/team-hands.jpg 1200w" sizes="(max-width: 760px) 100vw, 45vw" alt="A group of colleagues putting their hands together over a meeting table" class="photo" width="1200" height="900" loading="lazy" />
+      <div>
+        <h2>Community referrals</h2>
+        <p>Share an open role with the BCN community and members can refer people they know. Community referrals, no vouching, no guarantees.</p>
+        <div class="actions"><a class="btn ghost" href={mailto('Share a role with the BCN community')}>Share a role</a></div>
+      </div>
     </div>
   </section>
 </Base>
@@ -131,23 +118,14 @@ import { employerFaq } from '../seo';
     display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; color: #d4e2ec; font-size: 0.95rem; }
   .strip .big { display: block; font-family: var(--heading); font-weight: 700; font-size: clamp(1.5rem, 3vw, 2.25rem);
     line-height: 1.1; color: var(--gold); margin-bottom: 6px; }
-  .reasons { list-style: none; margin: 24px 0 0; padding: 0; display: grid; gap: 20px; grid-template-columns: repeat(2, 1fr); }
-  .reasons .card { flex-direction: row; gap: 20px; }
-  .reasons h3 { margin-bottom: 0.3em; }
-  .reasons p { margin: 0; }
-  .num { min-width: 2.2ch; flex-shrink: 0; font-family: var(--heading); font-weight: 700; font-size: 2rem; line-height: 1; color: var(--green-dark); }
   @media (max-width: 760px) {
     .hero { padding: 56px 0 48px; }
     .strip { grid-template-columns: repeat(2, 1fr); margin-top: 40px; }
-    .reasons { grid-template-columns: 1fr; }
   }
-  .roles-title { margin-top: 40px; }
-  .fields { max-width: 760px; font-size: 1.125rem; }
+  .roles-title { margin-top: 48px; }
+  .ask { margin: 16px 0 0; font-size: 1.125rem; }
   .stats { margin-top: 24px; }
   .stat { font-family: var(--heading); font-size: 2.5rem; font-weight: 700; line-height: 1; color: var(--green-dark); margin: 0 0 8px; }
   .stats .card p:last-child { color: var(--ink); margin: 0; }
-  .tags { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
-  .tags li { border: 1px solid var(--line); border-radius: 12px; padding: 8px 16px; background: #fff; }
-  .tags strong { color: var(--green-dark); }
   .note { margin-top: 20px; font-size: 0.9rem; color: var(--muted); max-width: 760px; }
 </style>
