@@ -44,11 +44,6 @@ export const site = {
 // What BCN Talent fills, said broadly on purpose (Banks, 2026-10-24: a fixed role list boxes BCN in).
 // The Alberta test-run roles in the BCN CLAUDE.md are the outreach focus, not a public limit.
 // Roles that need a licence (engineering, healthcare, skilled trades) stay out.
-// The list shows as tags on Home and For employers; talentFields is the same list as one sentence (FAQ, llms.txt).
-export const talentFieldList = [
-  'Finance and accounting', 'Compliance', 'Administration', 'Project coordination',
-  'Technology', 'Customer success', 'Marketing',
-];
 export const talentFields =
   'Professional roles across finance and accounting, compliance, administration, project coordination, ' +
   'technology, customer success and marketing.';
