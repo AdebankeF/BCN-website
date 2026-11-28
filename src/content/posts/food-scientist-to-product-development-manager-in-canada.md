@@ -3,6 +3,8 @@ title: 'From food scientist in Nigeria to product development manager in Canada'
 seoTitle: 'Food scientist to product development manager in Canada'
 description: 'A Nigerian food scientist on landing her first food job in Canada in 8 months, rewriting her résumé around results and turning contracts into a permanent role.'
 date: 2026-11-22
+image: /images/uploads/guide-food-scientist-to-product-development-manager-in-canada.jpg
+imageAlt: 'Two colleagues going over notes at a laptop'
 author: Black Catalyst Network
 draft: false
 summary:

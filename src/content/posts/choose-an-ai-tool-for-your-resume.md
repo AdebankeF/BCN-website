@@ -2,6 +2,8 @@
 title: How to choose which AI agent to use for your resume
 description: Four questions to pick a free or low-cost AI tool to review your resume, a 15-minute test before you commit, and what to watch out for.
 date: 2026-10-26
+image: /images/uploads/guide-choose-an-ai-tool-for-your-resume.jpg
+imageAlt: 'A professional at a desk with a laptop and printed charts'
 author: Black Catalyst Network
 draft: false
 summary:
