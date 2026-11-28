@@ -3,6 +3,8 @@ title: How to move into AI governance in Canada from the job you already have
 seoTitle: 'How to move into AI governance in Canada'
 description: What AI governance work is, which backgrounds already fit, the rules that apply in Canada today, what to learn first and the job titles to search.
 date: 2026-10-27
+image: /images/uploads/guide-move-into-ai-governance-in-canada.jpg
+imageAlt: 'Colleagues looking at a laptop together in an office'
 author: Black Catalyst Network
 draft: false
 summary:

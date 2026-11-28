@@ -5,7 +5,7 @@ interface Props { post: CollectionEntry<'posts'> }
 const { post } = Astro.props;
 ---
 <article class="card">
-  {post.data.image && <img src={post.data.image} alt={post.data.imageAlt ?? ''} class="cover" loading="lazy" />}
+  {post.data.image && <img src={post.data.image} alt={post.data.imageAlt ?? ''} class="cover" width="1200" height="675" loading="lazy" />}
   <time datetime={post.data.date.toISOString()}>{formatDate(post.data.date)}</time>
   <h3><a href={`/resources/${post.id}/`}>{post.data.title}</a></h3>
   <p>{post.data.description}</p>
