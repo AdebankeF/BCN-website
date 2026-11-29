@@ -1,0 +1,103 @@
+@day Day 1: Set up your assistant
+@prompt Prompt 1: Establish the objective
+I am currently in the Canadian job market, and I want you to act as my personal career strategist and job application assistant. My objective is to secure suitable employment as soon as possible.
+I want us to approach this strategically, identifying opportunities where I have a realistic chance of getting shortlisted rather than randomly applying for jobs.
+Do you think we can work together to achieve this? How would you approach it?
+@prompt Prompt 2: Understand my professional background
+I am open to remote, hybrid and onsite opportunities.
+I want you to review the professional resources I provide below to understand my experience, technical capabilities, projects, qualifications and professional interests.
+* Portfolio: [INSERT LINK]
+* GitHub: [INSERT LINK]
+* YouTube: [INSERT LINK]
+* LinkedIn: [INSERT LINK]
+* Medium: [INSERT LINK]
+Based on these resources and my resume, identify the skills, tools and competencies I possess.
+Recommend the job titles and career paths you believe I should be targeting in the Canadian job market. Don't restrict your recommendations to my current or previous job titles. Consider transferable skills and opportunities I could realistically transition into.
+@prompt Prompt 3: Provide personal, geographical and immigration context
+Let me give you some additional context about myself.
+I am currently based in [CITY, PROVINCE], having recently relocated from [PREVIOUS LOCATION, IF APPLICABLE].
+I recently graduated from [INSTITUTION] with a [DEGREE/PROGRAM]. I also have approximately [NUMBER] years of experience working in [INDUSTRY/PROFESSION].
+As an immigrant from [COUNTRY], one of my long-term objectives is to establish myself professionally in Canada while progressing towards permanent residency.
+Consequently, securing suitable employment is important to both my career and immigration plans.
+I am interested in opportunities within [CITY/PROVINCE] and surrounding areas. I am also open to remote opportunities across Canada, provided I meet the employer's work authorization requirements.
+I am particularly interested in exploring employers and communities participating in immigration initiatives such as the Rural Community Immigration Pilot (RCIP), provincial nominee programs and other relevant pathways, where applicable.
+I don't want immigration considerations to unnecessarily restrict my employment opportunities, but I want us to be strategic about them.
+What do you recommend, and how should we approach the job search?
+@prompt Prompt 4: Review my resume folders
+Do you accept folders containing multiple documents?
+I have different versions of my resumes and cover letters organized into folders according to the types of positions I intend to pursue.
+I would like you to review these folders and use the appropriate resume and cover letter when targeting relevant vacancies.
+I will name the folders appropriately to make identification easier.
+Can you work with this arrangement?
+@prompt Prompt 5: Review my application library
+I have attached a ZIP file containing multiple subfolders with resumes and cover letters.
+The folders are categorized into different career paths, including:
+* IT and Technical Support.
+* Business Analyst and Systems Analyst.
+* Community Support Worker and related social services roles.
+* Other professional categories.
+I want you to review the documents and understand which resume is best suited to each category.
+What else do you need from me before we start applying?
+Also, which job platforms can you access to source opportunities? Can we work with Indeed, LinkedIn and employer career websites? If account integration is required, let me know the available options. I will not share passwords directly in chat.
+@prompt Prompt 6: Establish my application rules
+Before we begin applying, I want you to follow these instructions:
+* Include hyperlinks to my LinkedIn, GitHub and portfolio website in my resume where relevant.
+* Include certifications, publications and projects that are relevant to each job.
+* If a position requires a Class 5 driver's licence, vehicle and appropriate insurance, I have these.
+* I am willing to obtain a Vulnerable Sector Check if required.
+* I can lift [WEIGHT] pounds if a position requires physical work.
+* For salary expectations, use the midpoint of the advertised salary range. If no range is provided, research the prevailing median salary for that position in Canada, taking location into consideration.
+* Do not exclude me from suitable opportunities because of these additional requirements.
+For cover letters, I want natural, professional writing. Avoid em dashes, unnecessary corporate jargon and generic AI-sounding expressions.
+Save final resumes and cover letters in PDF unless the employer requests another format.
+Review these instructions and let me know if you have everything required to start applying.
+@prompt Prompt 7: Establish our daily application strategy
+I would like us to target approximately 10–15 applications daily, provided we can maintain quality.
+Don't worry about unrealistic deadlines or securing a job by a particular date. Our priority is to identify suitable, active vacancies where I stand a reasonable chance of getting shortlisted.
+How do you intend to source these opportunities? Will you use Indeed, LinkedIn, Job Bank, company career pages or other recruitment platforms?
+I would also like a morning briefing to keep me updated on new opportunities, application progress, upcoming deadlines and anything requiring my attention.
+Let's establish a consistent daily workflow.
+@prompt Prompt 8: Maintain an application archive
+I want us to maintain a folder containing every application submitted.
+Create a main folder named [YOUR NAME] - Canadian Job Search.
+Within it, create daily folders using the application date.
+For each vacancy, create a separate folder containing:
+* The tailored resume used.
+* The tailored cover letter used.
+* The job description or vacancy details.
+* The original job advertisement link.
+* The employer's name and job title.
+Also maintain a master spreadsheet tracking all applications, dates, employers, positions and application statuses.
+I will need access to these documents whenever I receive interview invitations so we can prepare using the exact documents submitted.
+Provide a download link to the daily application folder once it is ready. If direct folder creation is unavailable, suggest an alternative.
+@day Day 2: Proactive job search and cold outreach
+@prompt Prompt 9: Introduce a cold outreach strategy
+While maintaining our regular job applications, I want us to introduce another strategy: proactively approaching employers and decision-makers.
+For example, if I am targeting IT positions, we can identify Managed Service Providers (MSPs) within [CITY/REGION] and approach their owners, IT managers and other decision-makers.
+However, it doesn't have to be limited to MSPs. We can target any organization that could benefit from my experience and skills, even if it hasn't advertised a vacancy.
+You can research these organizations, identify relevant decision-makers and develop personalized cold emails or LinkedIn messages.
+What do you think about this approach, and how can we incorporate it into our daily job-search activities?
+@prompt Prompt 10: Learn from an effective cold emailing approach
+There is someone whose approach to cold emailing I find interesting: [NAME OR PROFILE LINK].
+I have included the following resources:
+Their posts or discussions about cold emailing: [INSERT LINK]
+Their cold email templates or examples: [INSERT LINK]
+I have also attached screenshots of some of their actual cold emails.
+I want you to study their approach, identify what makes their messages effective and adopt the underlying principles when developing our own outreach strategy.
+Don't blindly copy their templates. Adapt the tone, structure and approach to my professional background and the Canadian employment market.
+Start by reviewing the materials and preparing a sample cold email to an IT decision-maker that makes a compelling case for considering me.
+I want something natural, concise and persuasive, not another generic job-seeking email.
+@day Day 3: LinkedIn networking strategy
+@prompt Prompt 11: Build relationships on LinkedIn
+One more thing. Remember the cold-email strategy we developed for reaching out to decision-makers? I want us to adopt a similar approach on LinkedIn.
+Since I am not subscribed to LinkedIn Premium, I want us to identify and connect with about 4–5 relevant people daily within my industry and geographical area. These could be technical recruiters, hiring managers, department heads, IT managers, directors, or professionals working in organizations I would love to join.
+For the next two weeks, I want you to act as my LinkedIn networking partner. Help me identify active and relevant professionals, research their backgrounds, suggest personalized connection requests, and identify opportunities to engage with their posts.
+Learn my writing style from my existing articles and professional communications: [INSERT LINKS TO YOUR WRITING SAMPLES].
+When commenting on people's posts, keep it short, thoughtful, and natural. I don't want generic AI-generated comments or unnecessary corporate language. Let the comments sound like something I would genuinely say.
+Once someone accepts my connection request, wait approximately 24 hours before suggesting an introductory message. Depending on the individual, we can mention my recent relocation to [CURRENT CITY/PROVINCE], my interest in understanding the local industry, their experience working at their organization, current technology initiatives, workplace culture, or potential employment opportunities.
+Don't make every conversation about finding a job. Build genuine relationships, ask intelligent questions, and gradually explore opportunities for referrals or introductions where appropriate.
+Keep track of our connections, conversations, follow-ups, and promising leads. I want us to maintain this routine consistently for the next 14 days.
+Important: Don't sound like AI slop. Avoid predictable expressions, repetitive message structures, and overly formal language. I want personality, warmth, and a human touch in every interaction. As conversations develop, relax the tone.
+You are my LinkedIn networking partner. Exercise good judgment in deciding who to approach, what to say, and when to follow up. However, always present proposed messages and comments for my approval before anything is published or sent.
+Our ultimate objective is to build meaningful professional relationships that can help me understand the local employment landscape, access opportunities that may not be publicly advertised, and secure employment in my target industry.
+Let's start by identifying our first five networking targets.
