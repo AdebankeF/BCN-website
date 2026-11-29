@@ -9,7 +9,7 @@ import resumePrompt from '../../masterclass/resume-cover-letter-prompt.txt?raw';
 import assistantPrompts from '../../masterclass/muse-job-search-prompts.txt?raw';
 
 // The recording's YouTube video ID (the part after "v=") once Banks uploads it. Empty shows the playlist link instead.
-const recordingId = '';
+const recordingId = 'yTRvDslKbRY';
 const playlistUrl = site.webinarPlaylistId ? `https://www.youtube.com/playlist?list=${site.webinarPlaylistId}` : CHANNEL_URL;
 const sources = { 'resume-cover-letter-prompt.txt': resumePrompt, 'muse-job-search-prompts.txt': assistantPrompts };
 const parsed = guides.map((g) => ({ ...g, days: parseGuide(sources[g.file]) }));
