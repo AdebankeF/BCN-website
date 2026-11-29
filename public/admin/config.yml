@@ -37,8 +37,8 @@ collections:
       - { name: description, label: Summary, widget: text, hint: 'One or two sentences. Shown on the For job seekers page and in Google.' }
       - { name: date, label: Date, widget: datetime, time_format: false, date_format: 'YYYY-MM-DD', format: 'YYYY-MM-DD' }
       - { name: author, label: Author, widget: string, default: Black Catalyst Network }
-      - { name: image, label: Cover image, widget: image, required: false }
-      - { name: imageAlt, label: Cover image description, widget: string, required: false }
+      - { name: image, label: Cover image, widget: image, required: true }
+      - { name: imageAlt, label: Cover image description, widget: string, required: true }
       - { name: draft, label: Hide from the site, widget: boolean, default: false }
       - name: summary
         label: In short

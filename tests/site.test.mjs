@@ -374,3 +374,15 @@ test('the blog editor script is pinned to an exact file', () => {
   const admin = readFileSync(join(dist, 'admin', 'index.html'), 'utf8');
   assert.match(admin, /decap-cms@\d+\.\d+\.\d+\/dist\/decap-cms\.js" integrity="sha384-[^"]+" crossorigin="anonymous"/);
 });
+
+test('every published guide has a cover photo with a description (Banks, 2026-11-29)', () => {
+  const postsDir = new URL('../src/content/posts/', import.meta.url).pathname;
+  for (const name of readdirSync(postsDir).filter((n) => n.endsWith('.md'))) {
+    const front = readFileSync(join(postsDir, name), 'utf8').split(/^---$/m)[1] ?? '';
+    if (/^draft:\s*true/m.test(front)) continue;
+    const image = front.match(/^image:\s*['"]?([^'"\n]+)/m)?.[1]?.trim();
+    assert.ok(image, `${name}: add a cover image (Banks: every guide needs one)`);
+    assert.ok(existsSync(new URL(`../public${image}`, import.meta.url).pathname), `${name}: cover image ${image} is missing`);
+    assert.match(front, /^imageAlt:\s*\S/m, `${name}: describe the cover image (imageAlt)`);
+  }
+});
