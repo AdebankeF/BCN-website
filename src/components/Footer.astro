@@ -1,6 +1,6 @@
 ---
 // Same footer as the career app (AdebankeF/BCN: app/bcn_career/templates/base.html), with links to the app's terms and privacy.
-import { nav, site } from '../site.config';
+import { navLinks, site } from '../site.config';
 const socials = Object.entries(site.social).filter(([, url]) => url);
 const names: Record<string, string> = { linkedin: 'LinkedIn', facebook: 'Facebook', x: 'X', instagram: 'Instagram', youtube: 'YouTube' };
 ---
@@ -15,7 +15,7 @@ const names: Record<string, string> = { linkedin: 'LinkedIn', facebook: 'Faceboo
     </div>
     <nav aria-label="BCN">
       <span class="head">BCN</span>
-      {nav.map((l) => <a href={l.href}>{l.label}</a>)}
+      {navLinks.map((l) => <a href={l.href}>{l.label}</a>)}
     </nav>
     <nav aria-label="Career app">
       <span class="head">Career app</span>
