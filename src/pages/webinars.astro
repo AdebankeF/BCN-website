@@ -21,6 +21,19 @@ const signUp = mailto('Webinars'); // newsletter form removed 2026-11-28 (Banks 
     </div>
   </section>
 
+  <section class="section">
+    <div class="wrap">
+      <h2>Free prompts from our webinars</h2>
+      <div class="grid">
+        <a class="card guide-link" href="/webinars/let-ai-apply-for-you/">
+          <h3>Let AI apply for you</h3>
+          <p>Emeka Paul's prompts for tailoring your resume and cover letter with AI, and for setting up an AI job search assistant.</p>
+          <span class="more">Get the prompts →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
   {recordings.length > 0 && (
     <section class="section soft">
       <div class="wrap">
@@ -60,6 +73,8 @@ const signUp = mailto('Webinars'); // newsletter form removed 2026-11-28 (Banks 
   .flyers img { width: 100%; height: auto; aspect-ratio: 4 / 5; border-radius: 12px; border: 1px solid var(--line); display: block; }
   .flyers figcaption { margin-top: 12px; font-weight: 600; color: var(--ink); }
   .flyers figcaption span { display: block; font-weight: 400; color: var(--muted); font-size: 0.95rem; margin-top: 2px; }
+  .guide-link { text-decoration: none; color: var(--ink); }
+  .guide-link:hover h3 { color: var(--green-dark); }
   .video { text-decoration: none; color: var(--ink); }
   .video:hover h3 { color: var(--green-dark); }
   .video img { border-radius: 10px; margin: -8px -8px 16px; width: calc(100% + 16px); aspect-ratio: 16 / 9; object-fit: cover; background: var(--soft); }
