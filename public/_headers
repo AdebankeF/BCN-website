@@ -18,3 +18,12 @@
   ! Content-Security-Policy
   Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://unpkg.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self' https://api.github.com https://unpkg.com; frame-src 'self' blob:; object-src 'none'; base-uri 'self'; frame-ancestors 'none'
   X-Robots-Tag: noindex
+
+# Spreadsheet templates are downloads, not pages: keep them out of search results (SEO check, Banks, 2026-11-29).
+# PDFs stay findable (the capability statement and the prompt guides).
+/downloads/BCN-job-tracker-template.xlsx
+  X-Robots-Tag: noindex
+/downloads/BCN-AI-risk-register-template.xlsx
+  X-Robots-Tag: noindex
+/downloads/BCN-review-analysis-template.xlsx
+  X-Robots-Tag: noindex

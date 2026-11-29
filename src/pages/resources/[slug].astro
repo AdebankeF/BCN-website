@@ -26,7 +26,10 @@ const schema = {
   datePublished: post.data.date.toISOString(),
   dateModified: post.data.date.toISOString(),
   ...(post.data.image && { image: new URL(post.data.image, site.url).href }),
-  author: { '@type': 'Organization', name: post.data.author, url: site.url },
+  // A guide written by a person (e.g. Banks) names a Person, so search engines can see who wrote it (2026-11-29)
+  author: post.data.author === site.name
+    ? { '@type': 'Organization', name: site.name, url: site.url }
+    : { '@type': 'Person', name: post.data.author, jobTitle: 'Founder', worksFor: { '@id': new URL('/#organization', site.url).href } },
   publisher: { '@type': 'Organization', name: site.name, logo: new URL('/images/logo.png', site.url).href },
 };
 const breadcrumbs = {
@@ -40,7 +43,7 @@ const breadcrumbs = {
 };
 const faq = post.data.faq.map(({ q, a }) => [q, a] as [string, string]);
 ---
-<Base title={post.data.seoTitle ?? post.data.title} description={post.data.description} image={post.data.image}>
+<Base title={post.data.seoTitle ?? post.data.title} description={post.data.description} image={post.data.image} imageHeight={post.data.image ? 675 : 630}>
   <script type="application/ld+json" slot="head" set:html={ldJson(schema)} />
   <script type="application/ld+json" slot="head" set:html={ldJson(breadcrumbs)} />
   <article class="section">
