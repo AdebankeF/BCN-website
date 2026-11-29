@@ -68,13 +68,21 @@ export const surveyBackgrounds: [string, string][] = [
   ['Compliance, risk and legal', '7%'],
 ];
 
-export const nav = [
+type NavLink = { href: string; label: string };
+export const nav: (NavLink | { label: string; children: NavLink[] })[] = [
   { href: '/employers/', label: 'For employers' },
   { href: '/resources/', label: 'For job seekers' },
-  { href: '/resources/#guides', label: 'Guides' },
+  // Resources (Banks, 2026-11-28): a drop-down holding Webinars and Guides; the footer lists them as plain links.
+  { label: 'Resources', children: [
+    { href: '/webinars/', label: 'Webinars' },
+    { href: '/resources/#guides', label: 'Guides' },
+  ] },
   { href: '/our-story/', label: 'Our story' },
   { href: '/contact/', label: 'Contact' },
 ];
+
+// Every menu link as a flat list, for the footer.
+export const navLinks: NavLink[] = nav.flatMap((l) => ('children' in l ? l.children : [l]));
 
 export const mailto = (subject: string) =>
   `mailto:${site.email}?subject=${encodeURIComponent(subject)}`;
