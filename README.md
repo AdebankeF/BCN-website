@@ -2,7 +2,7 @@
 
 A fast static site for blackcatalystnetwork.ca, built with Astro. WordPress stays live until Banks decides to switch.
 
-Pages: Home · For employers · For job seekers (free tools, latest YouTube videos and the blog) · Our story · Contact. The header's "Career app" button goes to careers.blackcatalystnetwork.ca.
+Pages: Home · For employers · For job seekers (free tools, latest YouTube videos and the blog) · Resources menu (Webinars, Guides) · Our story · Contact. The header's "Career app" button goes to careers.blackcatalystnetwork.ca.
 
 ## Writing a blog post (no code)
 1. Go to `blackcatalystnetwork.ca/admin` and log in with GitHub.

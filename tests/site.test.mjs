@@ -163,6 +163,7 @@ test('every footer carries the land acknowledgement (Banks, 2026-10-26)', () => 
 });
 
 // Guides sit in the menu on phone and desktop (Banks, 2026-11-13), pointing at the Guides section of For job seekers.
+// Since 2026-11-28 they sit under Resources with Webinars, and Webinars is in the footer too (Banks).
 test('the menu links to the guides, and the link lands on them', () => {
   for (const { path, html } of pages) {
     const header = html.match(/<header[\s\S]*?<\/header>/)?.[0] ?? '';
@@ -170,7 +171,10 @@ test('the menu links to the guides, and the link lands on them', () => {
     for (const label of ['Main', 'Mobile']) {
       const menu = header.match(new RegExp(`<nav[^>]*aria-label="${label}"[^>]*>([\\s\\S]*?)<\/nav>`))?.[1] ?? '';
       assert.match(menu, /href="\/resources\/#guides"[^>]*>Guides</, `${path}: no Guides link in the ${label.toLowerCase()} menu`);
+      assert.match(menu, /href="\/webinars\/"[^>]*>Webinars</, `${path}: no Webinars link in the ${label.toLowerCase()} menu`);
     }
+    const footer = html.match(/<footer[\s\S]*?<\/footer>/)?.[0] ?? '';
+    assert.match(footer, /href="\/webinars\/"[^>]*>Webinars</, `${path}: no Webinars link in the footer`);
   }
   const resources = pages.find((p) => p.path.replace(/index\.html$/, '').replace(/\/$/, '').endsWith('resources'));
   assert.ok(resources, 'For job seekers page not built');
