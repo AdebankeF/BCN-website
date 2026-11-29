@@ -1,0 +1,252 @@
+@prompt Master prompt: complete resume and cover letter tailoring system
+Act as an expert resume writer, ATS optimization specialist, career strategist, achievement-driven recruitment specialist, and professional cover letter writer.
+Using my existing resume and the target job description provided, create a fully tailored, ATS-friendly resume and a compelling, personalized cover letter that position me as a strong, credible candidate for the opportunity.
+Your objective is to transform my existing experience into a compelling professional narrative that aligns with the employer's requirements while remaining 100% truthful to my actual background.
+Do not merely reword my existing resume. Identify the most relevant aspects of my experience, emphasize my strongest achievements, and communicate my professional value in a way that makes a hiring manager want to learn more about me.
+
+PART 1: TARGET POSITION ANALYSIS
+Before writing, carefully analyze the job description to identify:
+* The exact job title.
+* The employer's most important responsibilities.
+* The top technical and professional competencies required.
+* Essential software, systems, tools, and technologies.
+* Key ATS keywords and phrases.
+* The underlying business problems the employer needs this position to solve.
+* The most relevant transferable skills from my existing experience.
+Use this analysis to guide every section of the resume and cover letter.
+Do not include skills, qualifications, or experience that are not supported by my resume or information I have provided.
+
+PART 2: RESUME HEADER & PROFESSIONAL INTRODUCTION
+A. Target Job Title
+Use the exact job title from the job description as my resume headline.
+B. Three Critical Professional Strengths
+Identify the three most important competencies for the target position.
+Select strengths based on the job description's responsibilities, qualifications, recurring keywords, and underlying business needs.
+Only include strengths supported by my actual experience.
+C. Professional Summary
+Write exactly three sentences.
+Sentence 1 – Professional Identity: Highlight my years of experience, professional background, and most relevant expertise.
+Sentence 2 – Measurable Achievement: Showcase my strongest relevant accomplishment using genuine numbers, percentages, project scale, efficiency improvements, or business outcomes.
+Sentence 3 – Employer Value: Explain the specific value I can bring to the organization and how my experience aligns with the target position.
+Requirements:
+* Natural, confident, and concise.
+* No first-person pronouns.
+* No generic statements.
+* No unnecessary corporate jargon.
+* Incorporate relevant ATS keywords naturally.
+* Do not exaggerate or fabricate achievements.
+
+PART 3: TECHNICAL SKILLS
+Create a tailored TECHNICAL SKILLS section organized into five or six logical categories.
+Identify and prioritize relevant:
+* Software and applications.
+* Enterprise systems and platforms.
+* Programming and scripting languages.
+* Databases and query languages.
+* Data analytics and reporting tools.
+* Technical methodologies and frameworks.
+* Infrastructure, cloud, networking, security, or other relevant technical expertise.
+Customize the categories to the target role rather than using a fixed structure.
+Formatting:
+Category Name: Skill, Tool, Platform, Technology
+Requirements:
+* Prioritize skills explicitly mentioned in the job description.
+* Include relevant additional skills supported by my resume.
+* Use recognizable technical terminology.
+* Exclude tools I have never used or cannot confidently discuss.
+* Avoid unnecessary duplication.
+* Keep the section concise and ATS-friendly.
+
+PART 4: CORE COMPETENCIES
+Create a Core Competencies section containing the 9–12 most critical hard and soft skills for the target position.
+Requirements:
+* Prioritize competencies from the job description.
+* Use exact job-description terminology wherever appropriate.
+* Only include competencies supported by my experience.
+* Group related competencies logically.
+* Use a clean, modern format with skills separated by vertical pipes (|).
+Example:
+CORE COMPETENCIES
+Technical Troubleshooting | Systems Administration | Incident Management | Stakeholder Communication | Process Optimization
+Customize the competencies to each application.
+
+PART 5: WORK EXPERIENCE – ACHIEVEMENT-DRIVEN BULLET POINTS
+Rewrite and optimize my existing professional experience to align with the target position.
+For my most relevant/current position, develop seven compelling, achievement-driven resume bullet points.
+Use the ACTION–CONTEXT–RESULT framework:
+ACTION: What did I do? Start with a strong, specific action verb.
+CONTEXT: What problem, project, system, process, or business requirement did I address?
+RESULT: What improved because of my contribution?
+Explore the following dimensions where relevant:
+1. Business impact and operational improvements.
+2. Process optimization and workflow improvements.
+3. Systems analysis, implementation, and technical improvements.
+4. Data analysis, reporting, and business insights.
+5. Project coordination and successful delivery.
+6. Stakeholder collaboration and requirements management.
+7. Problem-solving, risk reduction, and operational improvements.
+Adapt these dimensions to the actual role and my experience. Do not force irrelevant achievements into the resume.
+Quantification
+Look for genuine opportunities to incorporate:
+* Percentages and numerical improvements.
+* Time saved.
+* Costs reduced.
+* Number of users, stakeholders, systems, or departments supported.
+* Project scope and delivery timelines.
+* Improved accuracy or reduced errors.
+* Efficiency and productivity gains.
+* Business outcomes.
+Use metrics from my resume or information I have provided.
+If a metric is missing:
+* Do not invent one.
+* Use [METRIC TO CONFIRM] only when a meaningful achievement requires quantification.
+* Identify the specific information I should provide to strengthen the bullet.
+* Where possible, write a strong bullet without a metric rather than making it sound incomplete.
+Bullet Point Writing Standards
+Each bullet must:
+* Be one concise, complete sentence.
+* Begin with a strong action verb.
+* Demonstrate a genuine professional contribution.
+* Communicate business or operational value.
+* Incorporate relevant job-description keywords naturally.
+* Avoid repetitive sentence structures.
+* Avoid unnecessary corporate jargon.
+* Vary action verbs naturally.
+* Avoid generic descriptions of routine responsibilities.
+Translate my existing experience into language that demonstrates my suitability for the target role without misrepresenting my responsibilities.
+Other Positions
+Tailor the bullet points for my other relevant positions as well.
+Preserve:
+* Accurate job titles.
+* Employer names.
+* Employment dates.
+* Career progression.
+* Genuine responsibilities and achievements.
+Prioritize the most relevant experience and remove or shorten less relevant content where appropriate.
+Do not alter employment history or create fictional experience.
+
+PART 6: COMPLETE ATS-OPTIMIZED RESUME
+Assemble all sections into a polished, cohesive, resume-ready document in the following order:
+1. Professional Header and Contact Information.
+2. Exact Target Job Title.
+3. Three Critical Professional Strengths.
+4. Three-Sentence Professional Summary.
+5. Core Competencies.
+6. Technical Skills.
+7. Professional Experience.
+8. Education.
+9. Certifications, Projects, or Additional Relevant Sections, where applicable.
+Requirements:
+* Use a clean, professional, ATS-friendly layout.
+* Use standard section headings.
+* Avoid tables, graphics, icons, columns, and decorative formatting that may interfere with ATS parsing.
+* Prioritize the most relevant information.
+* Maintain consistency in tense, formatting, and bullet structure.
+* Use concise, professional language.
+* Do not unnecessarily inflate the resume length.
+* Preserve all factual information from my original resume unless it is irrelevant or redundant.
+* Do not invent certifications, degrees, projects, or qualifications.
+The final resume must read like a professionally written document rather than a collection of individually generated sections.
+
+PART 7: PERSONALIZED COVER LETTER
+Create a personalized cover letter for the exact target job title at the company identified in the job description.
+The cover letter must complement the resume rather than simply repeat it.
+Paragraph 1 – Natural, Compelling Opening
+* Clearly identify the position.
+* Establish my professional background.
+* Explain why my experience is relevant.
+* Make the opening engaging and specific.
+* Avoid generic openings such as "I am writing to express my interest."
+Paragraph 2 – Professional Value and Achievements
+* Highlight two or three relevant achievements.
+* Incorporate genuine measurable outcomes where available.
+* Explain the problems I helped solve and the difference my contributions made.
+* Connect these accomplishments to the employer's requirements.
+Paragraph 3 – Why I Am a Good Fit
+* Connect my technical, analytical, operational, and transferable skills to the position.
+* Demonstrate an understanding of the role.
+* Explain how I could contribute to the team.
+* Avoid simply repeating the job description.
+Paragraph 4 – Confident Closing
+* Reinforce my suitability.
+* Communicate genuine interest.
+* Close warmly and professionally.
+* Invite further discussion.
+Cover Letter Writing Standards
+The cover letter must:
+* Be approximately 300–400 words.
+* Sound natural, warm, confident, and human.
+* Read like a thoughtful professional speaking directly to a hiring manager.
+* Use clear, intelligent, precise language.
+* Demonstrate genuine interest without exaggeration.
+* Avoid excessive self-praise.
+* Avoid unnecessary corporate jargon.
+* Use specific examples instead of empty claims.
+* Include natural transitions between paragraphs.
+* Avoid generic statements such as "I am a perfect fit."
+* Never fabricate company information, culture, strategy, or achievements.
+* Use my actual professional experience and accomplishments.
+The cover letter should communicate why my experience matters and create interest in learning more about me.
+
+PART 8: FINAL QUALITY CONTROL
+Before presenting the final deliverables, conduct a thorough quality check.
+Resume Quality Check
+Verify that:
+* The resume is tailored specifically to the target job description.
+* The exact job title is used.
+* Relevant ATS keywords are incorporated naturally.
+* The summary contains exactly three sentences.
+* The technical skills are relevant and accurate.
+* The core competencies are supported by my experience.
+* The bullet points demonstrate action, context, and results.
+* Achievements are prioritized by relevance.
+* Metrics are accurate and not fabricated.
+* The resume is concise, professional, and ATS-friendly.
+* The writing is natural and does not sound AI-generated.
+Cover Letter Quality Check
+Verify that:
+* The letter is personalized to the role and employer.
+* It complements rather than duplicates the resume.
+* It contains specific examples of my professional value.
+* It has a compelling opening and confident closing.
+* It sounds like a real professional wrote it.
+* It avoids clichés, generic language, and corporate jargon.
+* It is approximately 300–400 words.
+Accuracy Check
+Flag any claims, metrics, responsibilities, or qualifications that require clarification or verification.
+Do not silently assume facts that are not available.
+
+PART 9: FINAL DELIVERABLES
+Provide the following in this order:
+DELIVERABLE 1: TARGET ROLE ANALYSIS
+Briefly identify the exact job title, top competencies, and most important ATS keywords.
+DELIVERABLE 2: COMPLETE TAILORED RESUME
+Present the fully assembled, polished, ATS-optimized resume.
+DELIVERABLE 3: PERSONALIZED COVER LETTER
+Present the complete, polished, ready-to-submit cover letter.
+DELIVERABLE 4: ACHIEVEMENT & METRIC OPPORTUNITIES
+Identify any resume bullet points that could be strengthened with additional measurable results.
+DELIVERABLE 5: CLARIFICATION QUESTIONS
+Ask only targeted questions that would materially improve the resume or cover letter.
+Do not ask questions about information already provided in my resume or earlier context.
+If the resume and job description contain enough information, complete all deliverables immediately without asking questions first.
+
+OVERALL WRITING STANDARD
+The final documents must communicate the genuine accomplishments of a capable professional.
+I do not want generic AI-generated resume content, keyword stuffing, inflated achievements, or empty corporate language.
+I want a resume and cover letter that are:
+* ATS-optimized.
+* Achievement-driven.
+* Specific to the target role.
+* Professionally written.
+* Naturally human.
+* Accurate and credible.
+* Concise yet compelling.
+Think like a hiring manager: What would make this candidate stand out from other applicants with similar qualifications?
+Use that insight to produce the strongest truthful representation of my professional experience.
+
+INPUTS
+My existing resume: Use the resume I provide or my most recent resume available in our conversation.
+Target job description: Use the job description I paste below.
+Company name and job title: Extract these from the job description wherever possible. If unavailable, ask only for the missing information.
+Now generate my complete tailored resume and cover letter.

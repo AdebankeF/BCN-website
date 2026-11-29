@@ -1,0 +1,91 @@
+---
+// Emeka Paul's masterclass (Nov 28, 2026): the recording and his two prompt guides on one page (Banks, 2026-11-28).
+// Guide text lives in src/masterclass/*.txt; the PDFs are made from the same files (src/masterclass/build-pdfs.mjs).
+import Base from '../../layouts/Base.astro';
+import { site } from '../../site.config';
+import { CHANNEL_URL } from '../../lib/youtube.mjs';
+import { masterclass, guides, parseGuide } from '../../masterclass/guides.mjs';
+import resumePrompt from '../../masterclass/resume-cover-letter-prompt.txt?raw';
+import assistantPrompts from '../../masterclass/muse-job-search-prompts.txt?raw';
+
+// The recording's YouTube video ID (the part after "v=") once Banks uploads it. Empty shows the playlist link instead.
+const recordingId = '';
+const playlistUrl = site.webinarPlaylistId ? `https://www.youtube.com/playlist?list=${site.webinarPlaylistId}` : CHANNEL_URL;
+const sources = { 'resume-cover-letter-prompt.txt': resumePrompt, 'muse-job-search-prompts.txt': assistantPrompts };
+const parsed = guides.map((g) => ({ ...g, days: parseGuide(sources[g.file]) }));
+---
+<Base title="Let AI apply for you: free prompts" description="Free prompts from Emeka Paul's masterclass: tailor your resume and cover letter with AI, and set up an AI assistant for your Canadian job search.">
+  <script is:inline src="/js/copy.js" defer slot="head"></script>
+  <section class="section">
+    <div class="wrap narrow">
+      <h1>Let AI apply for you</h1>
+      <p class="lead">Emeka Paul showed how to use AI tools like Muse, ChatGPT and Claude to tailor your resume and keep your job search moving. Watch the recording, then copy his prompts or download them.</p>
+      <p class="credit">From the BCN masterclass with {masterclass.host}, {masterclass.date}.</p>
+    </div>
+  </section>
+
+  <section class="section soft">
+    <div class="wrap narrow">
+      <h2>Watch the recording</h2>
+      {recordingId ? (
+        <a class="card video" href={`https://www.youtube.com/watch?v=${recordingId}`}>
+          <img src={`https://i.ytimg.com/vi/${recordingId}/hqdefault.jpg`} alt="" loading="lazy" width="480" height="360" />
+          <h3>{masterclass.title}, with {masterclass.host}</h3>
+        </a>
+      ) : (
+        <div class="actions"><a class="btn ghost" href={playlistUrl}>Watch recordings on YouTube</a></div>
+      )}
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap narrow">
+      <h2>The prompts</h2>
+      {parsed.map((g) => (
+        <article class="guide" id={g.slug}>
+          <h3>{g.title}</h3>
+          <p>{g.blurb}</p>
+          <div class="actions"><a class="btn" href={g.pdf} download>Download the PDF</a></div>
+          <details>
+            <summary>Read and copy the prompts</summary>
+            {g.days.map((d) => (
+              <div class="day">
+                {d.day && <p class="day-title">{d.day}</p>}
+                {d.prompts.map((p, i) => (
+                  <div class="prompt">
+                    <div class="prompt-head">
+                      <p class="prompt-title">{p.title}</p>
+                      <button type="button" class="copy" data-copy={`${g.slug}-${d.day ? d.day.slice(0, 5) : 'all'}-${i}`.replace(/[^\w-]/g, '')}>Copy</button>
+                    </div>
+                    <pre id={`${g.slug}-${d.day ? d.day.slice(0, 5) : 'all'}-${i}`.replace(/[^\w-]/g, '')}>{p.text}</pre>
+                  </div>
+                ))}
+              </div>
+            ))}
+          </details>
+        </article>
+      ))}
+      <p class="note">Check everything an AI tool writes before you send it, and only include experience you really have.</p>
+      <div class="actions"><a class="btn ghost" href="/webinars/">See all webinars</a></div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .credit { color: var(--muted); margin-top: 0; }
+  .video { text-decoration: none; color: var(--ink); max-width: 560px; }
+  .video img { border-radius: 10px; margin: -8px -8px 16px; width: calc(100% + 16px); aspect-ratio: 16 / 9; object-fit: cover; background: var(--soft); }
+  .guide { border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; margin-bottom: 28px; }
+  .guide p { color: var(--muted); }
+  .guide .actions { margin-top: 12px; }
+  details { margin-top: 20px; }
+  summary { cursor: pointer; font-weight: 600; color: var(--green-dark); }
+  .day-title { font-family: var(--heading); font-weight: 700; font-size: 1.15rem; color: var(--ink) !important; margin: 28px 0 8px; }
+  .prompt { margin-top: 18px; }
+  .prompt-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+  .prompt-title { font-weight: 600; color: var(--ink) !important; margin: 0; }
+  .copy { font: inherit; font-size: 0.9rem; font-weight: 600; color: var(--green-dark); background: #fff; border: 1px solid var(--green-dark); border-radius: 999px; padding: 4px 14px; cursor: pointer; }
+  .copy:hover { background: var(--green-dark); color: #fff; }
+  pre { white-space: pre-wrap; word-wrap: break-word; font-family: var(--font); font-size: 0.95rem; line-height: 1.55; background: var(--soft); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; margin: 10px 0 0; max-height: 420px; overflow: auto; }
+  .note { color: var(--muted); font-size: 0.95rem; }
+</style>

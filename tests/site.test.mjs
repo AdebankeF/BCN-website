@@ -181,7 +181,9 @@ test('the menu links to the guides, and the link lands on them', () => {
 const NAMES = /^(BCN|Talent|Canada|Canadian|Readiness|Gap|Black|Catalyst|Network|YouTube|ATS|I|Nigeria|Nigerian|Alberta|AAA|CACB|ExAC|BEFA|CERB|NCL|BEBC|French|English|Ontario|Ottawa|Toronto|Quebec|Manitoba|Winnipeg|AI|Claude|Grok|ChatGPT)$/;
 test('headings and menu use sentence case, like the career app', () => {
   for (const { path, html } of pages) {
-    const texts = [...html.matchAll(/<(h[1-3])[^>]*>([\s\S]*?)<\/\1>/g)].map((m) => m[2])
+    // YouTube video titles come from the channel feed as written on YouTube, so video cards are skipped
+    const own = html.replace(/<a class="card video"[\s\S]*?<\/a>/g, '');
+    const texts = [...own.matchAll(/<(h[1-3])[^>]*>([\s\S]*?)<\/\1>/g)].map((m) => m[2])
       .concat([...html.matchAll(/<nav[^>]*>([\s\S]*?)<\/nav>/g)].flatMap((m) => [...m[1].matchAll(/<a [^>]*>([^<]+)<\/a>/g)].map((a) => a[1])));
     for (const raw of texts) {
       const words = text(raw).trim().replace(/^\d+\.\s*/, '').split(/\s+/).slice(1); // "1. Master the…": the number isn't the first word
@@ -306,10 +308,11 @@ test('every guide has a description search results show in full and a Quick answ
   }
 });
 
-// Guides are exempt: their percentages are writing examples ("a 95% satisfaction rating"), not BCN figures
+// Guides are exempt: their percentages are writing examples ("a 95% satisfaction rating"), not BCN figures.
+// So are quoted prompts in <pre> blocks (webinar prompt pages, 2026-11-28): a speaker's prompt text, not a BCN claim.
 test('every percentage on the site is a survey figure and says so', () => {
   for (const { path, html } of pages.filter((p) => !/^resources\/[^/]+\//.test(p.path))) {
-    const body = text(html);
+    const body = text(html.replace(/<pre[\s\S]*?<\/pre>/g, ''));
     for (const m of body.matchAll(/[^.]*\d+\s?%[^.]*\./g)) {
       assert.match(m[0], /surveyed/, `${path}: "${m[0].trim()}" needs "of the newer members we surveyed"`);
     }
