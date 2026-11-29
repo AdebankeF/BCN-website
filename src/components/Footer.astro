@@ -32,6 +32,7 @@ const names: Record<string, string> = { linkedin: 'LinkedIn', facebook: 'Faceboo
       <span>{site.city}</span>
       {site.storyFormUrl && <a href={site.storyFormUrl}>Share your story</a>}
       {site.googleReviewUrl && <a href={site.googleReviewUrl}>Review us on Google</a>}
+      {site.supportUrl && <a href={site.supportUrl}>Support BCN</a>}
       {socials.map(([k, url]) => <a href={url}>{names[k]}</a>)}
     </div>
   </div>
