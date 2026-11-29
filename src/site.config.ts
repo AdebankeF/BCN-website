@@ -30,6 +30,8 @@ export const site = {
   storyFormUrl: 'https://forms.gle/svaFpCjj4Ar6eRz27',
   // Google Business Profile, for reviews (Banks, 2026-10-25). Same link as GOOGLE_REVIEW_URL in the career app.
   googleReviewUrl: 'https://maps.app.goo.gl/wp2SWk2LcFS8ABYY7',
+  // Stripe pay-what-you-want link for community support (Banks, 2026-11-29). Footer only; never "donate" (BCN is a business, no tax receipts). Same link as SUPPORT_URL in the career app.
+  supportUrl: 'https://buy.stripe.com/cNifZhaFIbgA6Oea7VfIs0d',
   webinarPlaylistId: 'PLayFxT4eYvuU', // YouTube "Webinars" playlist (Banks, 2026-10-26); if YouTube can't read it, the page links to the channel
   social: {
     linkedin: 'https://www.linkedin.com/company/black-catalyst-network/', // Banks, 2026-10-24

@@ -112,6 +112,7 @@ test('every footer shows the BEBC emblem and #B8001 (Banks, 2026-10-24)', () => 
     assert.match(footer, /#B8001/, `${path}: no #B8001 in the footer`);
     assert.match(footer, /href="https:\/\/maps\.app\.goo\.gl\/wp2SWk2LcFS8ABYY7"/, `${path}: no Google review link in the footer`);
     assert.match(footer, /href="https:\/\/forms\.gle\/svaFpCjj4Ar6eRz27"/, `${path}: no testimonial form link in the footer`);
+    assert.match(footer, /href="https:\/\/buy\.stripe\.com\/cNifZhaFIbgA6Oea7VfIs0d"[^>]*>Support BCN</, `${path}: no Support BCN link in the footer (Banks, 2026-11-29)`);
     assert.match(footer, /href="tel:\+1-403-889-4257"[^>]*>403-889-4257</, `${path}: no tap-to-call phone in the footer (Banks, 2026-11-11)`);
   }
 });
