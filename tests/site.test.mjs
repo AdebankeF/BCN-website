@@ -275,6 +275,29 @@ test('guide titles fit in Google and guides carry breadcrumbs (2026-11-23)', () 
   }
 });
 
+// SEO audit check (Banks, 2026-11-29): a searchable hub title, the right author type, true share image sizes,
+// and spreadsheet downloads kept out of search results
+test('For job seekers has a searchable title, guides name their author and image size', () => {
+  const hub = readFileSync(join(dist, 'resources/index.html'), 'utf8');
+  assert.match(hub, /<title>Free career tools and guides for newcomers in Canada<\/title>/);
+  assert.match(hub, /<h1[^>]*>For job seekers<\/h1>/, 'the page heading stays "For job seekers", like the menu');
+  const guides = readdirSync(join(dist, 'resources'), { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => `resources/${d.name}/index.html`);
+  for (const page of guides) {
+    const html = readFileSync(join(dist, page), 'utf8');
+    const { author } = ldBlocks(html).find((b) => b['@type'] === 'BlogPosting');
+    if (author.name === 'Black Catalyst Network') assert.equal(author['@type'], 'Organization', page);
+    else {
+      assert.equal(author['@type'], 'Person', `${page}: ${author.name} is a person, not an organisation`);
+      assert.equal(author.worksFor['@id'], 'https://blackcatalystnetwork.ca/#organization');
+    }
+    assert.match(html, /og:image:height" content="675"/, `${page}: guide cover photos are 1200x675`);
+  }
+  const headers = readFileSync(join(dist, '_headers'), 'utf8');
+  for (const file of readdirSync(join(dist, 'downloads')).filter((f) => f.endsWith('.xlsx'))) {
+    assert.match(headers, new RegExp(`/downloads/${file.replace(/\./g, '\\.')}\\n  X-Robots-Tag: noindex`), `${file} should be noindex in public/_headers`);
+  }
+});
+
 test('robots.txt, llms.txt and the share image are published', () => {
   assert.match(readFileSync(join(dist, 'robots.txt'), 'utf8'), /Sitemap: https:\/\/blackcatalystnetwork\.ca\/sitemap-index\.xml/);
   const llms = readFileSync(join(dist, 'llms.txt'), 'utf8');
