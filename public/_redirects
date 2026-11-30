@@ -15,3 +15,6 @@
 /feed /resources/rss.xml 301
 /rss.xml /resources/rss.xml 301
 /favicon.ico /favicon.png 301
+# Old WordPress portfolio pages (still in Google with the old mission, Banks 2026-11-29): send them home.
+/portfolio-category/* / 301
+/portfolio/* / 301
