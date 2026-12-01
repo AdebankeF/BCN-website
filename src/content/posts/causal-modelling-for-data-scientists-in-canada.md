@@ -20,7 +20,7 @@ faq:
   - q: 'Is data analytics still a good career with AI?'
     a: 'Pulling numbers and building dashboards is shrinking as self-serve tools spread. Experiment design, causal reasoning, defining metrics and turning analysis into a decision are becoming more valuable.'
 ---
-An engineering degree. A master's in Canada, focused on machine learning research. Then risk and fraud work in fintech, some time in consulting, and now senior data scientist at a software company.
+An electrical engineering degree. A master's in Canada, focused on machine learning and computer vision research. Then risk and fraud work in fintech, some time in consulting, and now senior data scientist at a software company.
 
 I've worked in data science for just over seven years. I build risk models, revenue models (lifetime value and next best action) and some experimentation and causal work. If you're a data scientist who doesn't really enjoy AI engineering, this is the area I'd point you to: causal modelling, especially in product and marketing data science.
 
