@@ -72,7 +72,9 @@ export const surveyBackgrounds: [string, string][] = [
 
 type NavLink = { href: string; label: string };
 export const nav: (NavLink | { label: string; children: NavLink[] })[] = [
-  { href: '/employers/', label: 'For employers' },
+  // For employers is off the site until the business plan is final (Banks, 2026-12-05). To bring it back:
+  // put this line back, rename src/pages/_employers.astro to employers.astro and drop /employers from public/_redirects.
+  // { href: '/employers/', label: 'For employers' },
   { href: '/resources/', label: 'For job seekers' },
   // Resources (Banks, 2026-11-28): a drop-down holding Webinars and Guides; the footer lists them as plain links.
   { label: 'Resources', children: [

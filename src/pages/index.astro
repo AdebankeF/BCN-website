@@ -2,7 +2,8 @@
 import Base from '../layouts/Base.astro';
 import { site, mailto, survey, talentFields } from '../site.config';
 // Aimed at employers first (Banks, 2026-10-24). The 90-day guarantee wording lives only in the BCN Talent
-// section of /employers/ (npm test enforces it), so this page links there instead of repeating it.
+// section of the For employers page (npm test enforces it). That page is off the site until the business plan
+// is final (Banks, 2026-12-05), so the buttons here go to Contact instead.
 ---
 <Base
   title="Hire pre-screened Black professionals in Canada"
@@ -14,7 +15,7 @@ import { site, mailto, survey, talentFields } from '../site.config';
         <h1>Hire pre-screened talent for hard-to-fill roles.</h1>
         <p class="lead">BCN Talent connects employers with candidates from a community of 3,000+ Black professionals across Canada.</p>
         <div class="actions">
-          <a class="btn" href="/employers/">Hire through BCN Talent</a>
+          <a class="btn" href="/contact/">Hire through BCN Talent</a>
           <a class="btn ghost" href={mailto('BCN Talent: hiring')}>Contact us</a>
         </div>
         <p class="seeker">Looking for work? <a href={site.careerApp}>Try the free career app</a></p>
@@ -61,7 +62,7 @@ import { site, mailto, survey, talentFields } from '../site.config';
       <div>
       <h2>Roles we fill</h2>
       <p class="lead fields">{talentFields} Tell us the role you're struggling to fill.</p>
-      <div class="actions"><a class="btn" href="/employers/">How BCN Talent works</a></div>
+      <div class="actions"><a class="btn" href="/contact/">Talk to us about a role</a></div>
       </div>
     </div>
   </section>
