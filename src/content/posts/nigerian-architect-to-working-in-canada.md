@@ -2,6 +2,7 @@
 title: From internationally trained architect to working in Canada
 description: Roles to target, the two licensing pathways and what changes when you practise in Canada, from an architect in their third year in Alberta.
 date: 2026-10-24
+topic: Regulated professions
 image: /images/uploads/guide-nigerian-architect-to-working-in-canada.jpg
 imageAlt: 'Hands marking up architectural drawings with rulers'
 author: Black Catalyst Network

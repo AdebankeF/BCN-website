@@ -3,9 +3,10 @@ title: '"Not for the faint-hearted": rebuilding an architecture career in Canada
 seoTitle: 'How a foreign-trained architect rebuilt his career in Canada'
 description: 'A Nigerian architect and former firm owner on Canadian codes, the CACB and BEFA licensing pathways, and landing an architectural designer role in four weeks.'
 date: 2026-10-07
+topic: Regulated professions
 image: /images/uploads/guide-architecture-here-is-not-for-the-faint-hearted.jpg
 imageAlt: 'Workers on a building site above a grid of steel reinforcing bars'
-author: Banks
+author: 'Adebanke "Banks" Falade'
 draft: false
 faq:
   - q: How can an internationally trained architect get licensed in Canada?

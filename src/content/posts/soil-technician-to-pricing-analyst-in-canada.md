@@ -3,6 +3,7 @@ title: 'From soil technician in Nigeria to pricing analyst in Canada'
 seoTitle: 'Soil technician to pricing analyst in Canada'
 description: 'A Nigerian geology graduate on moving from survival jobs and a government role into pricing analysis, and how one college project won the interview.'
 date: 2026-11-29
+topic: Career changes
 image: /images/uploads/guide-soil-technician-to-pricing-analyst-in-canada.jpg
 imageAlt: 'A team at a whiteboard with a chart on it, in a meeting room'
 author: Black Catalyst Network

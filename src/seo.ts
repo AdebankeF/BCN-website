@@ -5,18 +5,34 @@ import { site, survey, talentFields } from './site.config';
 export const ldJson = (data: unknown) =>
   JSON.stringify(data).replace(/</g, '\\u003c').replace(/>/g, '\\u003e');
 
+// Organization (SEO audit, Banks 2026-12-05): legal name, founder, city and country make BCN easy to tell
+// apart from unrelated organisations with a similar name. City only, never a street address.
 export const organizationSchema = () => ({
   '@context': 'https://schema.org',
   '@type': 'Organization',
   '@id': `${site.url}/#organization`,
   name: site.name,
+  legalName: 'Black Catalyst Network Inc.',
+  alternateName: ['BCN', 'BCN Talent'],
   url: `${site.url}/`,
   logo: `${site.url}/images/logo.png`,
   email: site.email,
+  telephone: `+1-${site.phone}`,
+  founder: {
+    '@type': 'Person',
+    name: 'Adebanke "Banks" Falade',
+    url: `${site.url}/our-story/`,
+  },
+  address: {
+    '@type': 'PostalAddress',
+    addressLocality: 'Calgary',
+    addressRegion: 'AB',
+    addressCountry: 'CA',
+  },
   description:
     'Black Catalyst Network connects employers with experienced Black professionals across Canada. ' +
     'BCN Talent recruits for hard-to-fill professional roles; candidates never pay.',
-  areaServed: 'CA',
+  areaServed: { '@type': 'Country', name: 'Canada' },
   // Only profiles Banks confirmed (site.config.ts)
   sameAs: Object.values(site.social).filter(Boolean),
 });
