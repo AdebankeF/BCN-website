@@ -26,6 +26,8 @@ Goal: ${site.goal}
 ## For job seekers
 - [Free resume check](https://careers.blackcatalystnetwork.ca/careers/resume-check/): plain-language feedback on common Canadian resume problems, no account needed
 - [What's my job called in Canada?](https://careers.blackcatalystnetwork.ca/careers/job-titles/): the Canadian names for job titles from other countries
+- [Skills employers ask for, by role](https://careers.blackcatalystnetwork.ca/careers/skills/): the skills, tools and certificates Canadian employers ask for in each role
+- [Work while you qualify](https://careers.blackcatalystnetwork.ca/careers/work-while-you-qualify/): roles licensed professionals can start in Canada without a licence while they get one
 - [BCN career app](https://careers.blackcatalystnetwork.ca): matches your experience to Canadian roles and shows your skill gaps
 - [Free ATS resume template](https://careers.blackcatalystnetwork.ca/careers/resume-template/): a free resume template that applicant tracking systems can read
 - [Job tracker (Excel)](https://blackcatalystnetwork.ca/downloads/BCN-job-tracker-template.xlsx): free spreadsheet to track applications, follow-ups and interviews
