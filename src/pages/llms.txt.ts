@@ -23,10 +23,6 @@ Goal: ${site.goal}
 - Certified Black business: BEBC #${site.bebc} (Black Entrepreneurs and Businesses of Canada Society).
 - Full text of every guide: ${site.url}/llms-full.txt
 
-## For employers
-- [For employers](https://blackcatalystnetwork.ca/employers/): how BCN Talent works, who we recruit and questions employers ask
-- [Capability statement (PDF)](https://blackcatalystnetwork.ca/downloads/BCN-capability-statement.pdf)
-
 ## For job seekers
 - [Free resume check](https://careers.blackcatalystnetwork.ca/careers/resume-check/): plain-language feedback on common Canadian resume problems, no account needed
 - [What's my job called in Canada?](https://careers.blackcatalystnetwork.ca/careers/job-titles/): the Canadian names for job titles from other countries

@@ -22,7 +22,7 @@ const text = (html) => html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/
   .replace(/&#39;|&#x27;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
 
 test('the main pages are built', () => {
-  for (const p of ['index.html', 'our-story/index.html', 'employers/index.html', 'resources/index.html', 'contact/index.html', 'webinars/index.html', '404.html']) {
+  for (const p of ['index.html', 'our-story/index.html', 'resources/index.html', 'contact/index.html', 'webinars/index.html', '404.html']) {
     assert.ok(existsSync(join(dist, p)), `${p} is missing`);
   }
 });
@@ -68,7 +68,21 @@ test('no page breaks a locked rule', () => {
   }
 });
 
-test('the BCN Talent guarantee and the referral wording never mix', () => {
+// For employers is off the site until the business plan is final (Banks, 2026-12-05): its code stays in
+// src/pages/_employers.astro, /employers/ redirects to Contact for now (302), and no page links to it.
+const employersLive = existsSync(join(dist, 'employers/index.html'));
+test('For employers stays hidden until Banks brings it back', () => {
+  assert.ok(!employersLive, 'employers page is built: it is off the site until the business plan is final');
+  assert.ok(existsSync(new URL('../src/pages/_employers.astro', import.meta.url)), 'keep the employers page code so it can come back');
+  const redirects = readFileSync(new URL('../public/_redirects', import.meta.url), 'utf8');
+  assert.match(redirects, /^\/employers\/ \/contact\/ 302$/m, '/employers/ must redirect (temporary 302) while the page is hidden');
+  for (const { path, html } of pages) assert.doesNotMatch(text(html), /90-day/, `${path}: the 90-day guarantee lives on the hidden employers page only`);
+  for (const { path, html } of pages) assert.doesNotMatch(html, /href="(https:\/\/blackcatalystnetwork\.ca)?\/employers\/?"/, `${path}: links to the hidden employers page`);
+  assert.doesNotMatch(readFileSync(join(dist, 'llms.txt'), 'utf8'), /\/employers\//, 'llms.txt links to the hidden employers page');
+  assert.doesNotMatch(readFileSync(join(dist, 'sitemap-0.xml'), 'utf8'), /\/employers\//, 'sitemap lists the hidden employers page');
+});
+
+test('the BCN Talent guarantee and the referral wording never mix', { skip: !employersLive && 'For employers is hidden' }, () => {
   for (const { path, html } of pages) {
     const body = text(html);
     if (/90-day/.test(body)) assert.equal(path, 'employers/index.html', `${path}: 90-day guarantee belongs on the employers page only`);
@@ -224,8 +238,10 @@ test('the job tracker template is published and linked from For job seekers', ()
 
 test('the capability statement is published and follows the locked rules', () => {
   assert.ok(existsSync(join(dist, 'downloads/BCN-capability-statement.pdf')), 'PDF missing from public/downloads');
-  const employers = readFileSync(join(dist, 'employers/index.html'), 'utf8');
-  assert.match(employers, /href="\/downloads\/BCN-capability-statement\.pdf"/);
+  if (employersLive) {
+    const employers = readFileSync(join(dist, 'employers/index.html'), 'utf8');
+    assert.match(employers, /href="\/downloads\/BCN-capability-statement\.pdf"/);
+  }
   const source = text(readFileSync(new URL('../capability-statement/index.html', import.meta.url), 'utf8'));
   // Banks chose to leave the capability statement's fee wording as it is for now (2026-11-08)
   for (const [pattern, why] of banned.filter(([p]) => !/flat fee/.test(p.source))) assert.doesNotMatch(source, pattern, `capability statement: ${why}`);
@@ -252,7 +268,7 @@ test('every FAQ schema (employers, job seekers, guides) matches the visible ques
   const bilingual = readFileSync(join(dist, 'resources/bilingual-jobs-in-canada-french/index.html'), 'utf8');
   assert.ok(ldBlocks(bilingual).some((b) => b['@type'] === 'BlogPosting'), 'guides carry BlogPosting schema');
   const guides = readdirSync(join(dist, 'resources'), { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => `resources/${d.name}/index.html`);
-  for (const page of ['employers/index.html', 'resources/index.html', ...guides.filter((g) => ldBlocks(readFileSync(join(dist, g), 'utf8')).some((b) => b['@type'] === 'FAQPage'))]) {
+  for (const page of [...(employersLive ? ['employers/index.html'] : []), 'resources/index.html', ...guides.filter((g) => ldBlocks(readFileSync(join(dist, g), 'utf8')).some((b) => b['@type'] === 'FAQPage'))]) {
     const html = readFileSync(join(dist, page), 'utf8');
     const faq = ldBlocks(html).find((b) => b['@type'] === 'FAQPage');
     assert.ok(faq, `no FAQPage schema on ${page}`);
