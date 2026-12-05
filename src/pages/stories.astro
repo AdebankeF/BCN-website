@@ -1,0 +1,55 @@
+---
+// Member stories (content plan, Banks 2026-12-05): moved off For job seekers, which now shows three of them.
+// Same rules as before: by role only, no names, never reworded (src/stories.ts).
+import Base from '../layouts/Base.astro';
+import { site } from '../site.config';
+import { stories, FEATURED } from '../stories';
+const featured = stories.slice(0, FEATURED);
+const more = stories.slice(FEATURED);
+---
+<Base title="Member stories: how BCN members landed work in Canada" description="In their own words: how Black professionals and skilled newcomers in the BCN community landed work in Canada, through resumes, interview prep, webinars and referrals.">
+  <section class="section">
+    <div class="wrap">
+      <a href="/resources/" class="back">← For job seekers</a>
+      <h1>Member stories</h1>
+      <div class="grid stories">
+        {featured.map((s) => (
+          <figure class="card">
+            <blockquote>{s.quote}</blockquote>
+            <figcaption>{s.role}</figcaption>
+          </figure>
+        ))}
+      </div>
+      {more.length > 0 && (
+        <details class="more-stories">
+          <summary class="btn ghost">More member stories ({more.length})</summary>
+          <div class="grid stories">
+            {more.map((s) => (
+              <figure class="card">
+                <blockquote>{s.quote}</blockquote>
+                <figcaption>{s.role}</figcaption>
+              </figure>
+            ))}
+          </div>
+        </details>
+      )}
+      <div class="share">
+        <a class="btn" href={site.storyFormUrl}>Share your story</a>
+        <a class="btn ghost" href={site.googleReviewUrl}>Review us on Google</a>
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .back { text-decoration: none; font-weight: 600; display: inline-block; margin-bottom: 16px; }
+  .share { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+  .stories { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+  .stories figure { margin: 0; }
+  .more-stories { margin-top: 24px; }
+  .more-stories summary { list-style: none; cursor: pointer; }
+  .more-stories summary::-webkit-details-marker { display: none; }
+  .more-stories[open] summary { margin-bottom: 20px; }
+  .stories blockquote { margin: 0 0 16px; color: var(--ink); line-height: 1.55; }
+  .stories figcaption { margin-top: auto; font-weight: 600; color: var(--green-dark); font-size: 0.95rem; }
+</style>

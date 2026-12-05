@@ -37,7 +37,8 @@ collections:
       - { name: description, label: Summary, widget: text, hint: 'One or two sentences. Shown on the For job seekers page and in Google.' }
       - { name: date, label: Date, widget: datetime, time_format: false, date_format: 'YYYY-MM-DD', format: 'YYYY-MM-DD' }
       - { name: updatedDate, label: Last updated, widget: datetime, time_format: false, date_format: 'YYYY-MM-DD', format: 'YYYY-MM-DD', required: false, hint: 'Optional. Set it only when you change the guide in a meaningful way (new facts, new section).' }
-      - { name: topic, label: Topic, widget: select, default: 'More guides', options: ['Resumes and job offers', 'Job search and interviews', 'AI and data careers', 'Career changes', 'Regulated professions', 'Hiring in Canada', 'More guides'], hint: 'The group this guide sits in on For job seekers.' }
+      - { name: topic, label: Topic, widget: select, default: 'Job search foundations', options: ['Job search foundations', 'Career pivots', 'Regulated professions', 'AI and future skills', 'Hiring in Canada'], hint: 'The cluster this guide sits in on For job seekers.' }
+      - { name: transition, label: Career move, widget: string, required: false, hint: 'Optional, for career stories. Shown on the guide card, e.g. Soil technician → pricing analyst' }
       - { name: author, label: Author, widget: string, default: Black Catalyst Network }
       - { name: image, label: Cover image, widget: image, required: true }
       - { name: imageAlt, label: Cover image description, widget: string, required: true }

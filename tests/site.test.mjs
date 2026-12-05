@@ -297,7 +297,9 @@ test('guide titles fit in Google and guides carry breadcrumbs (2026-11-23)', () 
 test('For job seekers has a searchable title, guides name their author and image size', () => {
   const hub = readFileSync(join(dist, 'resources/index.html'), 'utf8');
   assert.match(hub, /<title>Free career tools and guides for newcomers in Canada<\/title>/);
-  assert.match(hub, /<h1[^>]*>For job seekers<\/h1>/, 'the page heading stays "For job seekers", like the menu');
+  // Content plan (Banks, 2026-12-05): the heading matches the search title; "For job seekers" stays above it, like the menu
+  assert.match(hub, /<h1[^>]*>Free career tools and guides for newcomers in Canada<\/h1>/);
+  assert.match(hub, /<p class="eyebrow"[^>]*>For job seekers<\/p>/);
   const guides = readdirSync(join(dist, 'resources'), { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => `resources/${d.name}/index.html`);
   for (const page of guides) {
     const html = readFileSync(join(dist, page), 'utf8');
@@ -445,15 +447,43 @@ test('Organization names the legal name, founder, city and country, never a stre
   }
 });
 
-test('For job seekers groups the guides by topic, and every guide is listed once', () => {
+// Content plan (Banks, 2026-12-05): guides in topic clusters with filters, three "Start here" pillars, three member
+// stories with the rest on /stories/, and landing pages for the free tools.
+test('For job seekers lists every guide once in its cluster, plus three to start with', () => {
   const hub = readFileSync(join(dist, 'resources/index.html'), 'utf8');
   const guides = readdirSync(join(dist, 'resources'), { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => d.name);
   const guidesSection = hub.slice(hub.indexOf('id="guides"'));
-  assert.match(guidesSection, /<h3[^>]*>Resumes and job offers<\/h3>/);
+  const list = guidesSection.slice(guidesSection.indexOf('data-guide-list'));
   for (const g of guides) {
-    const links = guidesSection.split(`href="/resources/${g}/"`).length - 1;
-    assert.equal(links, 1, `${g} should be listed once under Guides`);
+    const links = list.split(`href="/resources/${g}/"`).length - 1;
+    assert.equal(links, 1, `${g} should be listed once in the guide list`);
   }
+  const start = guidesSection.slice(0, guidesSection.indexOf('data-guide-filters'));
+  assert.equal(start.split('<article').length - 1, 3, 'three Start here guides');
+  for (const t of ['Job search foundations', 'Career pivots', 'Regulated professions', 'AI and future skills']) {
+    assert.match(guidesSection, new RegExp(`data-topic="${t}"`), `no ${t} filter`);
+  }
+  assert.match(hub, /<script src="\/js\/guides\.js" defer><\/script>/);
+  assert.ok(existsSync(join(dist, 'js/guides.js')));
+});
+
+test('member stories have their own page, and For job seekers shows three', async () => {
+  const { stories } = await import('../src/stories.ts');
+  const page = readFileSync(join(dist, 'stories/index.html'), 'utf8');
+  assert.equal(page.split('<blockquote').length - 1, stories.length, 'every story is on /stories/');
+  const hub = readFileSync(join(dist, 'resources/index.html'), 'utf8');
+  assert.equal(hub.split('<blockquote').length - 1, 3);
+  assert.match(hub, /href="\/stories\/"/);
+});
+
+test('the free tools have landing pages, and the merged architecture guide redirects', () => {
+  for (const p of ['tools/canadian-job-titles-lookup/index.html', 'tools/canadian-resume-checker/index.html']) {
+    assert.ok(existsSync(join(dist, p)), `${p} is missing`);
+  }
+  const titles = readFileSync(join(dist, 'tools/canadian-job-titles-lookup/index.html'), 'utf8');
+  assert.ok((titles.match(/<tr[\s>]/g) ?? []).length >= 20, 'the job titles table should be in the page, for search');
+  const redirects = readFileSync(join(dist, '_redirects'), 'utf8');
+  assert.match(redirects, /^\/resources\/architecture-here-is-not-for-the-faint-hearted\/ \/resources\/nigerian-architect-to-working-in-canada\/ 301$/m);
 });
 
 test('guides send their last update as dateModified, and the 404 page is noindex', () => {

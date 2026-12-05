@@ -8,8 +8,16 @@
 // `row` is the old sheet's row; stories from the new form (2026-10-25 on) carry `source` instead until its sheet is known.
 export interface Story { row?: number; source?: string; quote: string; role: string }
 
-// The first FEATURED stories show on the page; the rest sit under "More member stories".
+// The first FEATURED stories show on the Member stories page; the rest sit under "More member stories".
 export const FEATURED = 6;
+
+// Three stories shown on For job seekers (content plan, Banks 2026-12-05), each with a short label that only
+// restates what the story itself says. The full list is on /stories/. Pick by sheet row.
+export const HIGHLIGHTS: { row: number; label: string }[] = [
+  { row: 35, label: '3 interviews, 2 offers' },
+  { row: 19, label: 'A pivot into AML/KYC' },
+  { row: 40, label: '427 applications to an offer' },
+];
 
 export const stories: Story[] = [
   { row: 35, role: 'AML role',

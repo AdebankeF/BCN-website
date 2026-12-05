@@ -15,8 +15,10 @@ const posts = defineCollection({
     date: z.coerce.date(),
     // Optional: when a guide was last meaningfully updated. Sent to search engines (sitemap and dateModified).
     updatedDate: z.coerce.date().optional(),
-    // Topic group on For job seekers (SEO audit, 2026-12-05). public/admin/config.yml lists the same options.
-    topic: z.enum(TOPICS).default('More guides'),
+    // Topic cluster on For job seekers (content plan, Banks 2026-12-05). public/admin/config.yml lists the same options.
+    topic: z.enum(TOPICS).default('Job search foundations'),
+    // Optional role change shown on the guide's card on For job seekers, e.g. 'Soil technician → pricing analyst' (content plan, 2026-12-05)
+    transition: z.string().optional(),
     author: z.string().default('Black Catalyst Network'),
     image: z.string().optional(),
     imageAlt: z.string().optional(),

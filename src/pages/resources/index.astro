@@ -1,35 +1,54 @@
 ---
+// For job seekers (content plan, Banks 2026-12-05): tools first, then the guides by topic cluster with filters and
+// search, then workshops, three member stories (all of them on /stories/) and the FAQ.
 import Base from '../../layouts/Base.astro';
 import PostCard from '../../components/PostCard.astro';
 import Videos from '../../components/Videos.astro';
 import Faq from '../../components/Faq.astro';
 import { jobSeekerFaq } from '../../seo';
 import { publishedPosts } from '../../posts';
-import { TOPICS } from '../../topics';
+import { JOB_SEEKER_TOPICS } from '../../topics';
 import { site } from '../../site.config';
-import { stories, FEATURED } from '../../stories';
-const featured = stories.slice(0, FEATURED);
-const more = stories.slice(FEATURED);
-const posts = await publishedPosts();
-// Guides grouped by topic (SEO audit, Banks 2026-12-05), newest first within each group; empty groups are skipped
-const groups = TOPICS.map((t) => [t, posts.filter((p) => p.data.topic === t)] as const).filter(([, list]) => list.length > 0);
+import { stories, HIGHLIGHTS } from '../../stories';
+const highlights = HIGHLIGHTS.map((h) => ({ ...h, story: stories.find((s) => s.row === h.row)! })).filter((h) => h.story);
+const posts = (await publishedPosts()).filter((p) => JOB_SEEKER_TOPICS.includes(p.data.topic as never));
+const counts = JOB_SEEKER_TOPICS.map((t) => [t, posts.filter((p) => p.data.topic === t).length] as const).filter(([, n]) => n > 0);
+// "Start here": one pillar guide per big cluster
+const START = ['how-to-convert-your-nigerian-resume-to-canadian-format', 'nigerian-architect-to-working-in-canada', 'move-into-ai-governance-in-canada'];
+const startHere = START.map((id) => posts.find((p) => p.id === id)).filter((p) => p !== undefined);
 ---
 <Base title="Free career tools and guides for newcomers in Canada" description="Free tools, videos and guides for Black professionals and skilled newcomers building a career in Canada.">
-  <section class="section">
+  <section class="section hub-head">
     <div class="wrap">
-      <div class="photo-split head">
-        <div>
-          <h1>For job seekers</h1>
-          <div class="actions"><a class="btn" href={site.careerApp}>Open the free career app</a></div>
-        </div>
-        <img src="/images/photos/job-search-laptop.jpg" srcset="/images/photos/job-search-laptop-750.jpg 750w, /images/photos/job-search-laptop.jpg 1200w" sizes="(max-width: 760px) 100vw, 45vw" alt="A job seeker working on a laptop at home" class="photo" width="1200" height="900" fetchpriority="high" />
+      <p class="eyebrow">For job seekers</p>
+      <h1>Free career tools and guides for newcomers in Canada</h1>
+      <p class="lead">Translate your international experience, fix Canadian resume red flags, and follow step-by-step guides from professionals who already made the move.</p>
+      <div class="actions">
+        <a class="btn" href={site.careerApp}>Open the free career app</a>
       </div>
-      <div class="grid">
+      <ul class="jump">
+        <li><a href="#tools">Free tools ↓</a></li>
+        <li><a href="#guides">Career guides ({posts.length}) ↓</a></li>
+        <li><a href="#workshops">Workshops ↓</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section soft" id="tools">
+    <div class="wrap">
+      <h2>Free career tools</h2>
+      <div class="card wide">
+        <div class="bar"></div>
+        <h3>Career app</h3>
+        <p>Match your international skills and past roles to Canadian job titles, and see which gaps to close next.</p>
+        <a class="btn" href={site.careerApp}>Match my experience</a>
+      </div>
+      <div class="grid tools">
         <div class="card">
           <div class="bar"></div>
-          <h3>Career app</h3>
-          <p>Match your experience to Canadian roles.</p>
-          <a class="more" href={site.careerApp}>Open the app →</a>
+          <h3>Resume check</h3>
+          <p>Find what Canadian employers expect you to leave out, like your date of birth or a photo. No account needed.</p>
+          <a class="more" href="/tools/canadian-resume-checker/">Check my resume →</a>
         </div>
         <div class="card">
           <div class="bar"></div>
@@ -39,15 +58,9 @@ const groups = TOPICS.map((t) => [t, posts.filter((p) => p.data.topic === t)] as
         </div>
         <div class="card">
           <div class="bar"></div>
-          <h3>Resume check</h3>
-          <p>Find what Canadian employers expect you to leave out, like your date of birth or a photo. No account needed.</p>
-          <a class="more" href={site.resumeCheck}>Check my resume →</a>
-        </div>
-        <div class="card">
-          <div class="bar"></div>
           <h3>Job titles in Canada</h3>
           <p>See what Canadian employers call the job you had before.</p>
-          <a class="more" href={site.jobTitles}>Look up a title →</a>
+          <a class="more" href="/tools/canadian-job-titles-lookup/">Look up a title →</a>
         </div>
         <div class="card">
           <div class="bar"></div>
@@ -55,85 +68,95 @@ const groups = TOPICS.map((t) => [t, posts.filter((p) => p.data.topic === t)] as
           <p>A spreadsheet to track every application, follow-up and interview in one place.</p>
           <a class="more" href="/downloads/BCN-job-tracker-template.xlsx">Download the tracker (Excel) →</a>
         </div>
-        <div class="card">
-          <div class="bar"></div>
-          <h3>Webinars</h3>
-          <p>Live sessions with professionals working in your field.</p>
-          <a class="more" href="/webinars/">See past webinars →</a>
-        </div>
       </div>
     </div>
   </section>
+
+  {posts.length > 0 && (
+    <section class="section" id="guides">
+      <div class="wrap">
+        <h2>Career guides</h2>
+        <h3 class="sub">Start here</h3>
+        <div class="grid start">{startHere.map((post) => <PostCard post={post} badge />)}</div>
+
+        <div class="filters" data-guide-filters hidden>
+          <div class="pills" role="group" aria-label="Filter guides by topic">
+            <button type="button" class="pill" aria-pressed="true" data-topic="">All guides ({posts.length})</button>
+            {counts.map(([t, n]) => <button type="button" class="pill" aria-pressed="false" data-topic={t}>{t} ({n})</button>)}
+          </div>
+          <label class="search"><span class="visually-hidden">Search the guides</span><input type="search" placeholder="Search the guides" data-guide-search /></label>
+        </div>
+        <div class="grid all" data-guide-list>{posts.map((post) => <PostCard post={post} badge />)}</div>
+        <p class="none" data-guide-none hidden>No guides match. Try another word or topic.</p>
+      </div>
+    </section>
+  )}
+
+  <div id="workshops"><Videos title="Workshops and webinars" /></div>
+  <div class="wrap webinars-link"><a class="more" href="/webinars/">See all past webinars →</a></div>
 
   <section class="section soft">
     <div class="wrap">
       <h2>Member stories</h2>
       <div class="grid stories">
-        {featured.map((s) => (
+        {highlights.map(({ label, story }) => (
           <figure class="card">
-            <blockquote>{s.quote}</blockquote>
-            <figcaption>{s.role}</figcaption>
+            <p class="label">{label}</p>
+            <blockquote>{story.quote}</blockquote>
+            <figcaption>{story.role}</figcaption>
           </figure>
         ))}
       </div>
-      {more.length > 0 && (
-        <details class="more-stories">
-          <summary class="btn ghost">More member stories ({more.length})</summary>
-          <div class="grid stories">
-            {more.map((s) => (
-              <figure class="card">
-                <blockquote>{s.quote}</blockquote>
-                <figcaption>{s.role}</figcaption>
-              </figure>
-            ))}
-          </div>
-        </details>
-      )}
-      <div class="share">
-        <a class="btn" href={site.storyFormUrl}>Share your story</a>
-        <a class="btn ghost" href={site.googleReviewUrl}>Review us on Google</a>
+      <div class="actions">
+        <a class="btn ghost" href="/stories/">Read all {stories.length} member stories</a>
+        <a class="btn ghost" href={site.storyFormUrl}>Share your story</a>
       </div>
     </div>
   </section>
 
-  <Videos />
-
-  {posts.length > 0 && (
-    <section class="section" id="guides">
-      <div class="wrap">
-        <h2>Guides</h2>
-        {groups.map(([topic, list]) => (
-          <div class="topic">
-            <h3>{topic}</h3>
-            <div class="grid">{list.map((post) => <PostCard post={post} />)}</div>
-          </div>
-        ))}
-      </div>
-    </section>
-  )}
-
-  {/* Photo added 2026-11-27 (Banks: add pictures, text unchanged). Free-licence stock model(s): never present them as BCN members, candidates or Banks. */}
-  <section class="section soft">
-    <div class="wrap photo-split faq-split">
-      <img src="/images/photos/team-discussion.jpg" srcset="/images/photos/team-discussion-750.jpg 750w, /images/photos/team-discussion.jpg 1200w" sizes="(max-width: 760px) 100vw, 45vw" alt="Three professionals talking through a printed plan at a table" class="photo" width="1200" height="900" loading="lazy" />
+  <section class="section">
+    <div class="wrap faq-split">
       <div><Faq title="Questions job seekers ask" faq={jobSeekerFaq} /></div>
+      <aside class="card next">
+        <div class="bar"></div>
+        <h2>Stay close to the community</h2>
+        <p>Join a free webinar with professionals working in your field, or start with the career app.</p>
+        <div class="actions">
+          <a class="btn" href="/webinars/">Get webinar invites</a>
+          <a class="btn ghost" href={site.careerApp}>Open the career app</a>
+        </div>
+      </aside>
     </div>
   </section>
+  <script is:inline src="/js/guides.js" defer slot="head"></script>
 </Base>
 
 <style>
-  .head { margin-bottom: 40px; }
-  #guides { scroll-margin-top: 76px; }
-  .topic + .topic { margin-top: 40px; }
-  .topic h3 { font-size: 1.3rem; margin-bottom: 16px; }
-  .faq-split { align-items: start; }
-  .share { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
-  .stories { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+  .hub-head .eyebrow { font-weight: 600; color: var(--green-dark); margin-bottom: 8px; }
+  .hub-head h1 { max-width: 820px; }
+  .hub-head .lead { max-width: 680px; }
+  .jump { list-style: none; padding: 0; margin: 20px 0 0; display: flex; flex-wrap: wrap; gap: 8px 24px; }
+  .jump a { font-weight: 600; text-decoration: none; }
+  #tools, #guides, #workshops { scroll-margin-top: 76px; }
+  .wide { margin-bottom: 20px; }
+  .wide p { max-width: 640px; }
+  .tools { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+  .sub { font-size: 1.3rem; margin-bottom: 16px; }
+  .start { margin-bottom: 40px; }
+  .filters { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; justify-content: space-between; margin-bottom: 24px; }
+  .pills { display: flex; flex-wrap: wrap; gap: 8px; }
+  .pill { font: inherit; font-weight: 600; font-size: 0.95rem; border: 2px solid var(--green-dark); color: var(--green-dark); background: #fff; border-radius: 999px; padding: 6px 14px; cursor: pointer; }
+  .pill[aria-pressed='true'] { background: var(--green-dark); color: #fff; }
+  .search input { font: inherit; border: 1px solid var(--line); border-radius: 999px; padding: 8px 16px; min-width: 240px; }
+  .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .none { color: var(--muted); }
+  .webinars-link { margin-top: -40px; padding-bottom: 48px; }
+  .stories { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
   .stories figure { margin: 0; }
-  .more-stories { margin-top: 24px; }
-  .more-stories summary { list-style: none; cursor: pointer; }
-  .more-stories summary::-webkit-details-marker { display: none; }
-  .more-stories[open] summary { margin-bottom: 20px; }
+  .stories .label { font-family: var(--heading); font-weight: 700; color: var(--green-dark); font-size: 1.2rem; margin: 0 0 10px; }
   .stories blockquote { margin: 0 0 16px; color: var(--ink); line-height: 1.55; }
-  .stories figcaption { margin-top: auto; font-weight: 600; color: var(--green-dark); font-size: 0.95rem; }
+  .stories figcaption { margin-top: auto; font-weight: 600; color: var(--muted); font-size: 0.95rem; }
+  .faq-split { display: grid; grid-template-columns: 1.6fr 1fr; gap: 32px; align-items: start; }
+  .next h2 { font-size: 1.4rem; }
+  @media (max-width: 760px) { .faq-split { grid-template-columns: 1fr; } }
 </style>

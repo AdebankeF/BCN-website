@@ -6,6 +6,7 @@ date: 2026-10-25
 topic: Regulated professions
 image: /images/uploads/guide-electrical-engineer-nigeria-to-canada.jpg
 imageAlt: 'Two workers in hard hats and safety vests on a job site'
+transition: 'Electrical engineer → P.Eng'
 author: Black Catalyst Network
 draft: false
 faq:
@@ -18,6 +19,8 @@ faq:
   - q: Do I need Canadian experience to get an engineering job in Canada?
     a: Not always. He found power generation open to newcomers with relevant experience, even without Canadian experience. Getting your P.Eng licence does require at least one year of Canadian work experience.
 ---
+Many internationally trained engineers assume they need their Professional Engineer (P.Eng) licence before they can get an engineering job in Canada, or that they'll be stuck in survival jobs while they study for it. This engineer's story shows the licence can come alongside the job.
+
 A guide for BCN members, based on an interview with a Nigerian-trained electrical engineer. He landed in Winnipeg in August 2022 and is now a licensed Professional Engineer (P.Eng) working in power generation.
 
 To see what your own job is called in Canada, try [What's my job called in Canada?](https://careers.blackcatalystnetwork.ca/careers/job-titles/). It's free and gives you the title employers here use.
@@ -41,6 +44,12 @@ Engineering is a regulated profession in Canada, and in Manitoba the regulator i
 - **Exams and reports:** the NPPE (the national professional practice exam on law and ethics) and a technical report were both required before licensure.
 - **Experience:** as he describes it, licensing needed five years of relevant work experience, at least one of them in Canada, confirmed by P.Eng colleagues or supervisors. Requirements change, so check the current rules with Engineers Geoscientists Manitoba.
 - **You apply on your own.** Each person applies for licensure individually; there is no group or company route.
+
+> **Working in engineering or another regulated field?**
+>
+> - Use [What’s my job called in Canada?](https://careers.blackcatalystnetwork.ca/careers/job-titles/) to compare engineer-in-training (EIT), electrical designer and project engineer titles.
+> - Moving from engineering delivery into tech leadership? Read [from project manager to technical program manager in Canada](/resources/project-manager-to-technical-program-manager-in-canada/).
+> - In architecture? Read [architect licensing and jobs in Canada](/resources/nigerian-architect-to-working-in-canada/).
 
 ## Getting the first job
 His year of Canadian experience helped with licensing, but his roughly 10 years at home as an instrumentation and controls engineer at a power plant mattered most. It also gave him strong material for his technical report. He doesn't credit any single training program for the job offer. It was the combination of his education and his work experience.

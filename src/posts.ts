@@ -23,7 +23,8 @@ const words = (text: string) =>
 // Up to `count` other guides for the end of a guide: the ones sharing the most words in their
 // title and description first, newest first on a tie. Every guide gets linked from others this way,
 // including posts Banks adds through /admin, with nothing to maintain by hand.
-export function relatedPosts<T extends { id: string; data: { title: string; description: string; date: Date } }>(
+// Guides in the same topic cluster come first (content plan, 2026-12-05: link sideways within a cluster).
+export function relatedPosts<T extends { id: string; data: { title: string; description: string; date: Date; topic?: string } }>(
   post: T,
   all: T[],
   count = 3,
@@ -31,8 +32,8 @@ export function relatedPosts<T extends { id: string; data: { title: string; desc
   const mine = words(`${post.data.title} ${post.data.description}`);
   return all
     .filter((p) => p.id !== post.id)
-    .map((p) => ({ p, shared: [...words(`${p.data.title} ${p.data.description}`)].filter((w) => mine.has(w)).length }))
-    .sort((a, b) => b.shared - a.shared || b.p.data.date.valueOf() - a.p.data.date.valueOf())
+    .map((p) => ({ p, same: p.data.topic === post.data.topic ? 1 : 0, shared: [...words(`${p.data.title} ${p.data.description}`)].filter((w) => mine.has(w)).length }))
+    .sort((a, b) => b.same - a.same || b.shared - a.shared || b.p.data.date.valueOf() - a.p.data.date.valueOf())
     .slice(0, count)
     .map(({ p }) => p);
 }

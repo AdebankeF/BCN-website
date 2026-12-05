@@ -1,9 +1,8 @@
 ---
-title: 'Bilingual jobs in Canada: the unspoken rules for French speakers'
-seoTitle: 'Bilingual jobs in Canada: unspoken rules for French speakers'
+title: 'Bilingual jobs in Canada: French interview and Ontario tips'
 description: 'How Canadian French differs from classroom French, how bilingual interviews test you, and how to apply for Ontario''s many bilingual roles from another province.'
 date: 2026-10-25
-topic: Job search and interviews
+topic: Job search foundations
 image: /images/uploads/guide-bilingual-jobs-in-canada-french.jpg
 imageAlt: 'A professional talking on the phone at work'
 author: Black Catalyst Network
@@ -23,6 +22,8 @@ faq:
   - q: Can I apply for jobs in Ontario while living in another province?
     a: Yes. Apply before you move, and if you really are moving, say so on your resume, for example "Relocating to Ottawa, ON, January 2027". Check each posting's location line, because many Ontario public service roles expect you to work from an Ontario office, even when the role is hybrid.
 ---
+If you speak French, whether you learned it in West or Central Africa, the Caribbean or Europe, it can set you apart in the Canadian job market. Bilingual roles exist across Canada, and Ontario has a large share of them. But Canadian French, and the way bilingual interviews test it, catch out many fluent speakers.
+
 When newcomers arrive in Canada with French on their resume, the standard advice is simple: take a language test, polish your resume and start applying.
 
 The reality is different. From the gap between classroom French and Canadian French to interviews that switch language without warning, here is what bilingual job seekers need to know.
@@ -49,6 +50,11 @@ Bilingual jobs exist across Canada, but Ontario has a large share of them.
 - **Ottawa.** It sits on the Quebec border and is home to the federal government, where official bilingualism shapes hiring.
 - **Ontario's own public service.** The Ontario Public Service and provincial agencies hire bilingual staff to serve French-speaking communities.
 - **Work location rules.** Many Ontario public service roles list an Ontario work location and expect you to live within reach of it, even when the role is hybrid. Read each posting's location and eligibility lines.
+
+> **Making the most of your French**
+>
+> - Use the free [BCN career app](https://careers.blackcatalystnetwork.ca) to match your bilingual experience to Canadian roles.
+> - Aiming for customer-facing or communications work? Read [how to get a job in marketing and communications in Canada](/resources/how-to-get-a-job-in-marketing-communications-in-canada/) and [how to convert your international resume to Canadian format](/resources/how-to-convert-your-nigerian-resume-to-canadian-format/).
 
 ## 4. Applying from another province
 If you live elsewhere, for example in Alberta, and want Ontario's bilingual jobs, don't move first.

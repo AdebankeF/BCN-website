@@ -1,8 +1,8 @@
 ---
-title: How to choose which AI agent to use for your resume
+title: 'How to pick an AI tool for your Canadian resume'
 description: Four questions to pick a free or low-cost AI tool to review your resume, a 15-minute test before you commit, and what to watch out for.
 date: 2026-10-26
-topic: Resumes and job offers
+topic: Job search foundations
 image: /images/uploads/guide-choose-an-ai-tool-for-your-resume.jpg
 imageAlt: 'A professional at a desk with a laptop and printed charts'
 author: Black Catalyst Network
@@ -21,6 +21,8 @@ faq:
     a: Use a redacted copy, with no phone number, address, SIN or employer-confidential details, and consider a separate email for sign-ups. Check every number and title the tool gives back, because it can invent them.
 ---
 *Tool names and free limits change often, so check them again before you use them.*
+
+Asking an AI tool to "make my resume better" often backfires. You get generic buzzwords, numbers you never gave it and phrasing that doesn't sound Canadian. And with so many AI tools asking for a subscription, picking the wrong one costs money and can flatten what makes your experience valuable.
 
 If you have already read "[How to convert your international resume to Canadian format](/resources/how-to-convert-your-nigerian-resume-to-canadian-format/)," you have done the hard translation work. This guide is the next step: picking an AI tool to review that resume, without paying for four tools or trusting a generic "best AI" list.
 
@@ -54,6 +56,11 @@ Members split this job too. One free user uses the resume for ATS wording, and t
 If voice matters most to you, give the tool a sample of your own writing and compare one bullet, not a whole resume. If ATS matters most, ask for a gap check first, not a full rewrite.
 
 You don't have to pick one. Some members draft their resume in Claude, where with the right prompts it sounds more like them, and use ChatGPT for researching the company and role. That works, as long as every fact in the final version is yours.
+
+> **Keep your AI-assisted resume right for Canada**
+>
+> - Pair your AI edits with [how to convert your international resume to Canadian format](/resources/how-to-convert-your-nigerian-resume-to-canadian-format/), then check the final file with the [free resume check](https://careers.blackcatalystnetwork.ca/careers/resume-check/).
+> - Not sure what your old title is called here? Look it up in [What’s my job called in Canada?](https://careers.blackcatalystnetwork.ca/careers/job-titles/) first, so your prompt targets the title Canadian recruiters search for.
 
 ## Test it in 15 minutes, before you commit
 Take one bullet and one job posting. Give two tools, if you have time, the exact same prompt: assess fit first, name gaps, use Canadian standards for your province, and do not invent experience.
