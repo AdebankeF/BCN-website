@@ -2,6 +2,7 @@
 title: 'Contract roles in Canada: a faster way in for newcomers'
 description: 'Why contract roles are one of the fastest ways for newcomers to get Canadian experience, how they differ from full-time jobs, and how agencies can help.'
 date: 2026-11-13
+topic: Job search and interviews
 image: /images/uploads/guide-contract-roles-in-canada-for-newcomers.jpg
 imageAlt: 'Three professionals reviewing a document on a clipboard'
 author: Black Catalyst Network

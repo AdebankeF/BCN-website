@@ -2,11 +2,16 @@ import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import { readdirSync, readFileSync } from 'node:fs';
 
-// Each guide's date from its front matter, so the sitemap tells search engines when it was published
+// Each guide's last update (or publish date) from its front matter, so the sitemap tells search engines when it was published
 const postDates = Object.fromEntries(
   readdirSync('./src/content/posts')
     .filter((f) => f.endsWith('.md'))
-    .map((f) => [f.slice(0, -3), readFileSync(`./src/content/posts/${f}`, 'utf8').match(/^date:\s*['"]?([\d-]+)/m)?.[1]]),
+    .map((f) => {
+      const text = readFileSync(`./src/content/posts/${f}`, 'utf8');
+      // The last update when a guide has one, else its publish date (SEO audit, 2026-12-05)
+      const date = (key) => text.match(new RegExp(`^${key}:\\s*['"]?([\\d-]+)`, 'm'))?.[1];
+      return [f.slice(0, -3), date('updatedDate') ?? date('date')];
+    }),
 );
 
 export default defineConfig({

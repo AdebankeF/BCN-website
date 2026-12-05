@@ -2,6 +2,7 @@
 title: "AI skills for marketers in Canada: 11 practical projects"
 description: 'Eleven practical AI projects for marketers, five of them with no ad budget, plus the Canadian rules and a free Excel template.'
 date: 2026-11-08
+topic: AI and data careers
 image: /images/uploads/guide-ai-skills-for-marketers-in-canada.jpg
 imageAlt: 'Colleagues working on laptops around a shared table'
 author: Black Catalyst Network

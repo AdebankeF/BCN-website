@@ -3,6 +3,7 @@ title: 'Bilingual jobs in Canada: the unspoken rules for French speakers'
 seoTitle: 'Bilingual jobs in Canada: unspoken rules for French speakers'
 description: 'How Canadian French differs from classroom French, how bilingual interviews test you, and how to apply for Ontario''s many bilingual roles from another province.'
 date: 2026-10-25
+topic: Job search and interviews
 image: /images/uploads/guide-bilingual-jobs-in-canada-french.jpg
 imageAlt: 'A professional talking on the phone at work'
 author: Black Catalyst Network

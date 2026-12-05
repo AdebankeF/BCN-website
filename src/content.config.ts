@@ -3,6 +3,7 @@
 import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
+import { TOPICS } from './topics';
 
 const posts = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/posts' }),
@@ -12,6 +13,10 @@ const posts = defineCollection({
     seoTitle: z.string().max(60).optional(),
     description: z.string(),
     date: z.coerce.date(),
+    // Optional: when a guide was last meaningfully updated. Sent to search engines (sitemap and dateModified).
+    updatedDate: z.coerce.date().optional(),
+    // Topic group on For job seekers (SEO audit, 2026-12-05). public/admin/config.yml lists the same options.
+    topic: z.enum(TOPICS).default('More guides'),
     author: z.string().default('Black Catalyst Network'),
     image: z.string().optional(),
     imageAlt: z.string().optional(),

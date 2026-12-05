@@ -24,7 +24,7 @@ const schema = {
   mainEntityOfPage: url,
   inLanguage: 'en-CA',
   datePublished: post.data.date.toISOString(),
-  dateModified: post.data.date.toISOString(),
+  dateModified: (post.data.updatedDate ?? post.data.date).toISOString(),
   ...(post.data.image && { image: new URL(post.data.image, site.url).href }),
   // A guide written by a person (e.g. Banks) names a Person, so search engines can see who wrote it (2026-11-29)
   author: post.data.author === site.name
@@ -50,7 +50,7 @@ const faq = post.data.faq.map(({ q, a }) => [q, a] as [string, string]);
     <div class="wrap">
       <a href="/resources/" class="back">← For job seekers</a>
       <h1>{post.data.title}</h1>
-      <p class="meta">{formatDate(post.data.date)} · {post.data.author}</p>
+      <p class="meta">{formatDate(post.data.date)}{post.data.updatedDate && <> · Updated {formatDate(post.data.updatedDate)}</>} · {post.data.author}</p>
       {post.data.image && <img src={post.data.image} alt={post.data.imageAlt ?? ''} class="cover" width="1200" height="675" />}
       {post.data.summary.length > 0 && (
         <section class="summary">
