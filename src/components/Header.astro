@@ -31,6 +31,8 @@ const inGroup = (l: (typeof nav)[number]) => 'children' in l && l.children.some(
 
 <style>
   .header { border-bottom: 1px solid var(--line); background: #fff; position: sticky; top: 0; z-index: 5; }
+  /* Brand stripe under the menu (Banks, 2026-12-05): green, gold, blue, brown. Same in the career app. */
+  .header::after { content: ''; position: absolute; left: 0; right: 0; bottom: -5px; height: 5px; background: linear-gradient(90deg, var(--green) 0 25%, var(--gold) 25% 50%, var(--blue) 50% 75%, var(--brown) 75% 100%); }
   .bar-row { display: flex; align-items: center; justify-content: space-between; height: 76px; }
   .logo img { display: block; height: 48px; width: auto; }
   .links { display: flex; align-items: center; gap: 24px; }
