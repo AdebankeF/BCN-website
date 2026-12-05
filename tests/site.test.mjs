@@ -414,3 +414,37 @@ test('every published guide has a cover photo with a description (Banks, 2026-11
     assert.match(front, /^imageAlt:\s*\S/m, `${name}: describe the cover image (imageAlt)`);
   }
 });
+
+// SEO audit (Banks, 2026-12-05): an Organization that can't be mixed up with similarly named groups,
+// city and country only (never a street address), guides grouped by topic, and a 404 page kept out of search
+test('Organization names the legal name, founder, city and country, never a street address', () => {
+  for (const { path, html } of pages) {
+    const org = ldBlocks(html).find((b) => b['@type'] === 'Organization');
+    assert.equal(org.legalName, 'Black Catalyst Network Inc.', path);
+    assert.deepEqual(org.alternateName, ['BCN', 'BCN Talent'], path);
+    assert.equal(org.founder['@type'], 'Person', path);
+    assert.deepEqual(org.areaServed, { '@type': 'Country', name: 'Canada' }, path);
+    assert.deepEqual(Object.keys(org.address).sort(), ['@type', 'addressCountry', 'addressLocality', 'addressRegion'], `${path}: city, province and country only`);
+    assert.equal(org.telephone, '+1-403-889-4257', path);
+  }
+});
+
+test('For job seekers groups the guides by topic, and every guide is listed once', () => {
+  const hub = readFileSync(join(dist, 'resources/index.html'), 'utf8');
+  const guides = readdirSync(join(dist, 'resources'), { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => d.name);
+  const guidesSection = hub.slice(hub.indexOf('id="guides"'));
+  assert.match(guidesSection, /<h3[^>]*>Resumes and job offers<\/h3>/);
+  for (const g of guides) {
+    const links = guidesSection.split(`href="/resources/${g}/"`).length - 1;
+    assert.equal(links, 1, `${g} should be listed once under Guides`);
+  }
+});
+
+test('guides send their last update as dateModified, and the 404 page is noindex', () => {
+  const html = readFileSync(join(dist, 'resources/bilingual-jobs-in-canada-french/index.html'), 'utf8');
+  const post = ldBlocks(html).find((b) => b['@type'] === 'BlogPosting');
+  assert.ok(post.dateModified >= post.datePublished);
+  const notFound = readFileSync(join(dist, '404.html'), 'utf8');
+  assert.match(notFound, /<meta name="robots" content="noindex"/);
+  assert.doesNotMatch(notFound, /rel="canonical"/);
+});

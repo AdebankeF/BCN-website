@@ -13,7 +13,9 @@ export const formatDate = (d: Date) =>
 const COMMON = new Set(
   ('a an and are as at be by can for from get going here how in into is it its job jobs move newcomers new ' +
    'not of on or out practical rules than that the their there this to what when where who why will with ' +
-   'work you your canada canadian internationally trained').split(' '),
+   'work you your canada canadian internationally trained ' +
+   // Generic career words (SEO audit, 2026-12-05): without them, guides matched on wording, not topic
+   'career careers guide role roles experience tips steps interview').split(' '),
 );
 const words = (text: string) =>
   new Set(text.toLowerCase().match(/[a-z][a-z.]+/g)?.map((w) => w.replace(/\.$/, '')).filter((w) => w.length > 2 && !COMMON.has(w)));

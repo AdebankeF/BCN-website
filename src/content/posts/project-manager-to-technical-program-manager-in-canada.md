@@ -3,6 +3,7 @@ title: 'From project manager to technical program manager in Canada'
 seoTitle: 'Project manager to technical program manager in Canada'
 description: 'A Nigerian engineer turned PM on moving into technical program management in Canada: what opened the door, a normal week, certs worth it and the hard parts.'
 date: 2026-11-24
+topic: Career changes
 image: /images/uploads/guide-project-manager-to-technical-program-manager-in-canada.jpg
 imageAlt: 'Three colleagues discussing work at a laptop in a meeting room'
 author: Black Catalyst Network

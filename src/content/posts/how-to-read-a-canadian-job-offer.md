@@ -3,6 +3,7 @@ title: 'How to read a Canadian job offer: pay, bonus, raises and pension'
 seoTitle: 'How to read a Canadian job offer: pay, bonus and pension'
 description: 'What base pay, bonuses, raises, pensions and RRSP matches mean in a Canadian job offer, and the questions newcomers should ask before signing.'
 date: 2026-11-19
+topic: Resumes and job offers
 image: /images/uploads/guide-how-to-read-a-canadian-job-offer.jpg
 imageAlt: 'Two colleagues going over documents at a desk'
 author: Black Catalyst Network
