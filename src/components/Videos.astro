@@ -1,11 +1,13 @@
 ---
 import { latestVideos, CHANNEL_URL } from '../lib/youtube.mjs';
 import { formatDate } from '../posts';
+interface Props { title?: string }
+const { title = 'Latest videos' } = Astro.props;
 const videos = await latestVideos(3);
 ---
 <section class="section">
   <div class="wrap">
-    <h2>Latest videos</h2>
+    <h2>{title}</h2>
     {videos.length > 0 && (
       <div class="grid">
         {videos.map((v) => (

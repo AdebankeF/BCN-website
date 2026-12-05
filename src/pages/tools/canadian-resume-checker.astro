@@ -1,0 +1,51 @@
+---
+// Landing page for the career app's free resume check (content plan, Banks 2026-12-05). The list below describes only
+// what the check actually looks for (BCN repo app/bcn_career/core/resume_check.py, checked 2026-12-05).
+import Base from '../../layouts/Base.astro';
+import Faq from '../../components/Faq.astro';
+import { site } from '../../site.config';
+const checks: [string, string[]][] = [
+  ['Personal details Canadian resumes leave out', ['Date of birth or age, marital status, gender, religion, nationality and state of origin', 'Next of kin and number of children', 'ID and immigration numbers, such as a SIN, passport, permit or visa number', 'A photo']],
+  ['A layout hiring software can read', ['Tables, text boxes and two-column layouts that applicant tracking systems (ATS) can mix up', 'Contact details hidden in the page header', 'Standard headings: work experience, skills and education']],
+  ['Length and wording', ['Resumes longer than two pages', '"Curriculum vitae" titles, an "Objective" section and "References available on request"', 'Lines that list duties without results, and words hiring managers skim past', '"I" and "my" at the start of lines']],
+  ['Canadian job titles and contact details', ['Job titles that read differently in Canada, with the title employers here use', 'Missing email, phone number, a link to your work or the dates of each job']],
+];
+const faq: [string, string][] = [
+  ['Is the resume check really free?', 'Yes. It is free, you don’t need an account, and it uses no AI, so your resume isn’t sent to an outside AI tool.'],
+  ['How long should a Canadian resume be?', 'One page early in your career, two pages at most for experienced professionals. Give your last two roles the most detail and older roles a line or two.'],
+  ['What personal details should I take off my resume?', 'Your photo, date of birth or age, marital status, gender, religion, nationality, number of children and any ID numbers. Canadian employers aren’t supposed to consider them, so leave them out.'],
+  ['Should I list references on my resume?', 'No, and you can leave out "References available on request" too. Employers assume it and ask for references later in the process.'],
+];
+---
+<Base title="Free Canadian resume checker: ATS and red flag scan" description="A free check that shows what Canadian employers expect you to leave out of your resume, and what hiring software can't read. No account needed.">
+  <section class="section">
+    <div class="wrap">
+      <a href="/resources/" class="back">← For job seekers</a>
+      <h1>Free Canadian resume checker: spot red flags before you apply</h1>
+      <p class="lead">Upload your resume and see what Canadian employers expect you to change. Free, no account needed, and no AI.</p>
+      <div class="actions"><a class="btn" href={site.resumeCheck}>Check my resume</a><a class="btn ghost" href={site.resumeTemplate}>Get the resume template</a></div>
+    </div>
+  </section>
+  <section class="section soft">
+    <div class="wrap">
+      <h2>What the check looks for</h2>
+      <div class="grid">
+        {checks.map(([title, items]) => (
+          <div class="card"><div class="bar"></div><h3>{title}</h3><ul>{items.map((i) => <li>{i}</li>)}</ul></div>
+        ))}
+      </div>
+      <p class="more-read">For the full how-to, read <a href="/resources/how-to-convert-your-nigerian-resume-to-canadian-format/">how to convert your international resume to Canadian format</a>.</p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap narrow"><Faq title="Questions about Canadian resumes" faq={faq} /></div>
+  </section>
+</Base>
+
+<style>
+  .back { text-decoration: none; font-weight: 600; display: inline-block; margin-bottom: 16px; }
+  .lead { max-width: 680px; }
+  .card ul { margin: 0; padding-left: 20px; color: var(--muted); }
+  .card li + li { margin-top: 6px; }
+  .more-read { margin-top: 24px; }
+</style>
