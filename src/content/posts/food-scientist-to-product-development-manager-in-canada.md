@@ -3,9 +3,10 @@ title: 'From food scientist in Nigeria to product development manager in Canada'
 seoTitle: 'Food scientist to product development manager in Canada'
 description: 'A Nigerian food scientist on landing her first food job in Canada in 8 months, rewriting her résumé around results and turning contracts into a permanent role.'
 date: 2026-11-22
-topic: Career changes
+topic: Career pivots
 image: /images/uploads/guide-food-scientist-to-product-development-manager-in-canada.jpg
 imageAlt: 'Two colleagues going over notes at a laptop'
+transition: 'Food scientist → product development manager'
 author: Black Catalyst Network
 draft: false
 summary:
@@ -21,6 +22,8 @@ faq:
   - q: 'Where can food scientists look for jobs in Canada beyond the big brands?'
     a: 'Look at flavour houses, ingredient suppliers and co-manufacturers too. Register on the job boards of the companies you want to work for, and use LinkedIn.'
 ---
+*Canadian food and consumer goods companies hire product developers on results: cost, shelf life, compliance and speed to market. A Nigerian food scientist explains how she got back into her field 8 months after arriving, rewrote her résumé around results and turned contract roles into a permanent management job.*
+
 Head of research and development (R&D) and production in Nigeria. Customer care in Toronto. Now Manager of Product Development at a large multinational food company.
 
 On paper, that middle step can look like starting over. It wasn't. My experience from home counted the whole way. This post covers how I got back into my field, what I changed on my résumé, and where to look for food jobs, in case you're a food scientist making the same move.
@@ -59,6 +62,12 @@ My first role was at Dessert Holdings. I kept applying for more senior roles, so
 PepsiCo extended my contract by 18 months, but I took the Nestlé role instead. Nestlé was also a 12-month contract, and 7 months in they made me permanent and broadened my role.
 
 My first role paid less than I expected, but it was still a very good starting point. I've had a significant bump with every move since.
+
+> **Using contracts or results to get into your industry?**
+>
+> - Thinking about a contract role for your first Canadian experience? Read [contract jobs in Canada](/resources/contract-roles-in-canada-for-newcomers/).
+> - Start from BCN’s free [ATS-friendly resume template](https://careers.blackcatalystnetwork.ca/careers/resume-template/) and check your draft with the [free resume check](https://careers.blackcatalystnetwork.ca/careers/resume-check/).
+> - Preparing for product interviews? Read [8 product manager interview tips for newcomers in Canada](/resources/what-product-hiring-managers-want-to-see/).
 
 ## What the job actually looks like
 

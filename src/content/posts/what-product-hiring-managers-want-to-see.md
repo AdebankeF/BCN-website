@@ -1,9 +1,8 @@
 ---
-title: 'What product hiring managers want to see: 8 interview tips for newcomers in Canada'
-seoTitle: 'What product hiring managers want: 8 interview tips'
+title: '8 product manager interview tips for newcomers in Canada'
 description: 'Why product manager candidates get turned down after the interview, and how to fix it: work links on your resume, mock interviews and thinking out loud.'
 date: 2026-11-22
-topic: Job search and interviews
+topic: Career pivots
 image: /images/uploads/guide-what-product-hiring-managers-want-to-see.jpg
 imageAlt: 'A team putting their hands together over a meeting table'
 author: Black Catalyst Network
@@ -27,6 +26,8 @@ faq:
 - Learn the few question types product interviews use, and have a structure for each.
 - Use the product before the interview, and bring one thing you would fix and why.
 - Only talk about work you owned, and know it well.
+
+Getting turned down after a final-round product manager interview rarely means you lack the skill. More often, the interviewer couldn't see how you make decisions.
 
 A hiring manager shared some blunt feedback online this week after interviewing a long list of candidates for one product role. None of it was about where people studied or which companies were on their resume. It was about things every candidate can fix before the next interview.
 
@@ -67,6 +68,11 @@ Hiring managers are picking someone they'll work with every day. Skills get you 
 - **Show you care about the problem and the product.** Lean in, smile, and say what interests you about the role.
 - **Talk about working with others.** Engineers, designers, sales and customers all show up in a product manager's week. Give examples of how you worked with them, including when you disagreed.
 - **Be yourself.** You don't need to change who you are to fit in. Just let them see it.
+
+> **Moving into product or technical leadership?**
+>
+> - Coming from a nearby field? Read [from project manager to technical program manager in Canada](/resources/project-manager-to-technical-program-manager-in-canada/) or [from food scientist in Nigeria to product development manager in Canada](/resources/food-scientist-to-product-development-manager-in-canada/).
+> - Start from BCN’s free [ATS-friendly resume template](https://careers.blackcatalystnetwork.ca/careers/resume-template/) and test it with the [free resume check](https://careers.blackcatalystnetwork.ca/careers/resume-check/).
 
 ## 5. Learn the shape of the questions
 

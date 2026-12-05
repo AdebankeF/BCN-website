@@ -1,9 +1,8 @@
 ---
-title: "From HR to AI: 10 skills that move HR professionals into AI work in Canada"
-seoTitle: 'From HR to AI: 10 skills for HR professionals in Canada'
+title: '10 AI skills for HR professionals in Canada'
 description: 'Ten practical steps for HR professionals moving into AI work, plus the Canadian rules on AI in hiring and a free Excel risk register.'
 date: 2026-11-08
-topic: AI and data careers
+topic: AI and future skills
 image: /images/uploads/guide-hr-to-ai-governance-in-canada.jpg
 imageAlt: 'A group working through papers together at a meeting table'
 author: Black Catalyst Network
@@ -24,6 +23,8 @@ faq:
     a: Two or three small projects with a written result, such as a policy and risk register for an AI hiring tool, a structured interview kit or a turnover dashboard. Finished work shows more than a list of transferable skills.
 ---
 *Rules in this area change quickly. This guide reflects what applies in Canada as of November 2026, so check the official sources before you rely on any of it.*
+
+You don't have to leave HR to build an AI-focused career. Since January 1, 2026, Ontario employers with 25 or more employees must say in public job postings if they use AI to screen, assess or select applicants. That puts HR at the centre of how AI is used in hiring.
 
 AI is already inside HR. It writes job ads, screens resumes, drafts interview questions, answers employee questions and predicts who might leave. Every one of those tools needs someone who understands people, fairness, privacy and the law to decide how it is used. That is HR's job, and it is a strong way into AI work.
 
@@ -68,7 +69,22 @@ Steps 1 and 2 are for everyone.
   7. the owner and the next review date
 
   For the register, use our free [AI risk register template (Excel)](/downloads/BCN-AI-risk-register-template.xlsx). It comes with five sample risks: biased screening, unauthorized data sharing, no human review, international resumes misread, and no disclosure.
+
+  A preview of the five sample risks in the template (the spreadsheet adds the score and status columns):
+
+  | ID | Risk | Likelihood (1-5) | Impact (1-5) | Owner | Recommended control |
+  |---|---|---|---|---|---|
+  | R1 | Biased screening: the tool ranks some groups of applicants lower for reasons unrelated to the job | 3 | 5 | HR lead | Test outcomes by group before launch and every quarter; remove inputs that stand in for protected grounds; a person reviews every rejection |
+  | R2 | Unauthorized data sharing: the vendor reuses applicant data, for example to train its own models | 3 | 4 | Privacy officer | Contract clause banning reuse of applicant data; data processing agreement; vendor privacy review before signing |
+  | R3 | No human review: applicants are rejected automatically with no person involved | 2 | 5 | Hiring manager | No automated rejections; a person makes every final decision; applicants can ask for their application to be reviewed by a person |
+  | R4 | International resumes misread: degrees, job titles or experience from other countries are scored as missing | 4 | 4 | Talent acquisition lead | Test the tool with international resumes before launch; map common international titles and credentials; spot-check low scores |
+  | R5 | No disclosure: job postings do not say AI is used to screen applicants | 2 | 3 | HR lead | Add a standard AI disclosure line to every posting template; check postings before they go live |
 - **Why:** human rights laws apply to a tool just as they do to a person. Employers need someone who can approve AI in hiring without creating that risk.
+
+> **Want to move out of HR into a full-time AI governance role?**
+>
+> - If you want to oversee AI policy, audit or regulation across a whole organisation, read [how to move into AI governance in Canada](/resources/move-into-ai-governance-in-canada/).
+> - Run your resume through BCN’s [free resume check](https://careers.blackcatalystnetwork.ca/careers/resume-check/) before you apply.
 
 ## 5. Structured interviews
 - **Learn:** how to build interviews around the skills a role needs, with the same questions for every candidate and a scoring guide agreed before anyone is interviewed.

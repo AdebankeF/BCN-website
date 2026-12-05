@@ -1,9 +1,8 @@
 ---
-title: 'How to read a Canadian job offer: pay, bonus, raises and pension'
-seoTitle: 'How to read a Canadian job offer: pay, bonus and pension'
+title: 'How to read a Canadian job offer: pay, bonus and RRSPs'
 description: 'What base pay, bonuses, raises, pensions and RRSP matches mean in a Canadian job offer, and the questions newcomers should ask before signing.'
 date: 2026-11-19
-topic: Resumes and job offers
+topic: Job search foundations
 image: /images/uploads/guide-how-to-read-a-canadian-job-offer.jpg
 imageAlt: 'Two colleagues going over documents at a desk'
 author: Black Catalyst Network
@@ -25,6 +24,8 @@ faq:
   - q: What should I ask before accepting a job offer in Canada?
     a: Ask how the bonus is decided and paid, when raises are reviewed, what the employer puts into the pension or RRSP, when you can join and when the money becomes yours, and when health and dental benefits start.
 ---
+Getting a Canadian job offer is a big milestone, but the salary is only part of the story. Bonuses, yearly raises, health and dental benefits, pensions and RRSP matches mean two offers with the same base pay can be worth very different amounts.
+
 A post we saw this week said a good Canadian employer gives you three things as standard: high pay, a bonus and a yearly merit increase, plus a real pension plan, "not just an RRSP." If you have those, it said, the other benefits are probably good too.
 
 It's a useful rule of thumb, but too strict as a rule. Plenty of good employers, especially smaller ones, don't offer all of it. And plenty of newcomers sign their first Canadian offer without knowing what half the words in it mean.
@@ -55,6 +56,11 @@ A merit increase is a raise based on your performance, usually decided at a year
 - **A raise isn't always a merit increase.** Some employers give a general cost-of-living increase to everyone. That's good too, but it's not a reward for your work.
 
 **Green flag:** a set yearly review, with a clear way to see how raises are decided.
+
+> **Comparing offers?**
+>
+> - Weighing a permanent offer against a contract with a higher rate? Compare the trade-offs in [contract jobs in Canada](/resources/contract-roles-in-canada-for-newcomers/).
+> - Log base pay, bonus targets and benefit start dates for every offer in BCN’s free [job tracker (Excel)](/downloads/BCN-job-tracker-template.xlsx).
 
 ## 4. Pension plans and RRSP matches
 This is where offers differ the most, and where the words are the most confusing. Everyone who works in Canada pays into the **Canada Pension Plan (CPP)**, so you'll get a government pension either way. A workplace plan is extra, on top of CPP.

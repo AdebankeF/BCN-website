@@ -1,11 +1,11 @@
 ---
-title: 'Causal modelling: the data science skill still in demand'
-seoTitle: 'Causal modelling for data scientists in Canada'
+title: 'Causal modelling in Canada: data science skills in demand'
 description: 'A senior data scientist on why causal modelling and experiments are still in demand in product and marketing roles, and how to learn them.'
 date: 2026-12-01
-topic: AI and data careers
+topic: AI and future skills
 image: /images/uploads/guide-causal-modelling-for-data-scientists-in-canada.jpg
 imageAlt: 'A team in a meeting going over printed charts and a laptop dashboard'
+transition: 'Electrical engineer → senior data scientist'
 author: Black Catalyst Network
 draft: false
 summary:
@@ -21,6 +21,8 @@ faq:
   - q: 'Is data analytics still a good career with AI?'
     a: 'Pulling numbers and building dashboards is shrinking as self-serve tools spread. Experiment design, causal reasoning, defining metrics and turning analysis into a decision are becoming more valuable.'
 ---
+*As AI tools make routine prediction easier, product and marketing teams keep asking a harder question: what actually caused the result? A senior data scientist in Canada explains why causal modelling and experiments, such as A/B testing and uplift modelling, are still in demand, and how to learn them.*
+
 An electrical engineering degree. A master's in Canada, focused on machine learning and computer vision research. Then risk and fraud work in fintech, some time in consulting, and now senior data scientist at a software company.
 
 I've worked in data science for just over seven years. I build risk models, revenue models (lifetime value and next best action) and some experimentation and causal work. If you're a data scientist who doesn't really enjoy AI engineering, this is the area I'd point you to: causal modelling, especially in product and marketing data science.
@@ -86,6 +88,12 @@ Take a public dataset from a real randomized experiment, like the Hillstrom emai
 For a bonus, simulate data where you *know* the true effect. Then show that the naive approach gets it wrong and yours gets it right.
 
 Write it up like a one-page memo to a vice-president, not a Kaggle notebook.
+
+> **Using your analytical skills in Canadian business roles?**
+>
+> - Moving from science into commercial analytics? Read [from soil technician in Nigeria to pricing analyst in Canada](/resources/soil-technician-to-pricing-analyst-in-canada/).
+> - Working with growth and marketing teams? Read [AI skills for marketers in Canada](/resources/ai-skills-for-marketers-in-canada/).
+> - Check [What’s my job called in Canada?](https://careers.blackcatalystnetwork.ca/careers/job-titles/) or match your skills in the free [BCN career app](https://careers.blackcatalystnetwork.ca).
 
 ## How interviews test it
 

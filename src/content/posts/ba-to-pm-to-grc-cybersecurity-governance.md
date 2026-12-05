@@ -1,11 +1,11 @@
 ---
-title: 'From BA to PM to GRC: why I moved into cybersecurity governance'
-seoTitle: 'From BA to PM to GRC: moving into cybersecurity governance'
+title: 'From BA and PM to cybersecurity governance (GRC) in Canada'
 description: 'A business analyst turned project manager on moving into GRC in Canada: the skills and certifications that carried over, what got him hired, his first 90 days.'
 date: 2026-11-22
-topic: Career changes
+topic: Career pivots
 image: /images/uploads/guide-ba-to-pm-to-grc-cybersecurity-governance.jpg
 imageAlt: 'Three professionals talking through a printed plan at a table'
+transition: 'Business analyst → cyber risk and compliance analyst'
 author: Black Catalyst Network
 draft: false
 faq:
@@ -20,6 +20,8 @@ faq:
   - q: What does a GRC analyst do day to day?
     a: Mostly meetings and reviews, with a lot of time spent with senior leadership. The work centres on risk, audit readiness and getting teams to deliver evidence and fix gaps against frameworks like ISO 27001, SOC 2 and NIST.
 ---
+*You don't need to be a penetration tester or security engineer to work in cybersecurity. Governance, risk and compliance (GRC) is the business side of security, and business analysts and project managers already have many of the skills it needs. A BCN community member explains how he moved from BA to PM to GRC in Canada.*
+
 Business Analyst (BA). Project Manager (PM). Scrum Master. Now Cyber Risk and Compliance Analyst, working in Governance, Risk and Compliance (GRC).
 
 On paper, that path can look scattered. In practice, every role moved me a step closer to risk and governance, even when I didn't call it that yet. This post covers why I made the move, which skills carried over, how I closed the gaps, what landed the offer and what my first months looked like, in case you're thinking about the same switch.
@@ -52,6 +54,12 @@ If you're a BA or PM wondering whether you can make this move, you probably have
 4. **Getting to a future state.** A BA helps a business move from its current state to a better one. Compliance works the same way. Most companies aren't yet fully aligned with frameworks like ISO 27001 (the international standard for information security management) or SOC 2 (System and Organization Controls 2, a security audit report), and getting there is a future-state project: gap analysis, a roadmap, remediation, and tracking it all to done.
 
 My Scrum Master years help here too. Audit readiness and control remediation are continuous improvement, just with a regulator or auditor at the end.
+
+> **Looking at nearby risk, compliance or delivery paths?**
+>
+> - Interested in AI policy and model risk? Read [how to move into AI governance in Canada](/resources/move-into-ai-governance-in-canada/).
+> - Prefer technical delivery to audits and frameworks? Read [from project manager to technical program manager in Canada](/resources/project-manager-to-technical-program-manager-in-canada/).
+> - Check [What’s my job called in Canada?](https://careers.blackcatalystnetwork.ca/careers/job-titles/) before you update your LinkedIn headline.
 
 ## How I closed the gaps
 

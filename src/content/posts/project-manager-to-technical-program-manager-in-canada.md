@@ -3,9 +3,10 @@ title: 'From project manager to technical program manager in Canada'
 seoTitle: 'Project manager to technical program manager in Canada'
 description: 'A Nigerian engineer turned PM on moving into technical program management in Canada: what opened the door, a normal week, certs worth it and the hard parts.'
 date: 2026-11-24
-topic: Career changes
+topic: Career pivots
 image: /images/uploads/guide-project-manager-to-technical-program-manager-in-canada.jpg
 imageAlt: 'Three colleagues discussing work at a laptop in a meeting room'
+transition: 'Project manager → technical program manager'
 author: Black Catalyst Network
 draft: false
 summary:
@@ -23,6 +24,8 @@ faq:
   - q: 'What do technical program manager job posts ask for that people don''t expect?'
     a: 'Business acumen. In many organizations you bring leaders options for solving executive-level problems, with the numbers and alternative strategies to back them up, not just updates on what your team is building.'
 ---
+*If you managed engineering, telecom or IT projects before moving to Canada, standard project manager postings aren't your only option. Technical program managers (TPMs) own the technical side of delivery across teams. A Nigerian engineer turned project manager explains the move, in their own words.*
+
 Network engineer in Nigeria. Release and DevOps engineer, then Delivery Manager. Project manager. Now a technical program manager, responsible for cybersecurity, infrastructure and network projects in healthcare.
 
 I never set out to become a program manager. My curiosity about computers kept pulling me into new problems, and a friend showed me how my skills could be valuable in IT project management. This post covers how I got here, what my week looks like, which certifications are worth it and what I'd tell a PM thinking about the same move.
@@ -66,6 +69,12 @@ On top of that:
 ## Why technical PM
 
 Technical PM is just my natural inclination, because I enjoy learning about computers and I come from IT. When I left my previous job, my manager asked me to make sure I keep doing what I enjoy most. That advice made me think hard about why I love technology, and I keep seeking out things that make me want to understand it better.
+
+> **Looking at technical or governance leadership roles?**
+>
+> - More interested in security, risk and compliance? Read [from BA and PM to cybersecurity governance (GRC) in Canada](/resources/ba-to-pm-to-grc-cybersecurity-governance/).
+> - Applying to product-led tech companies? Pair this with [8 product manager interview tips for newcomers in Canada](/resources/what-product-hiring-managers-want-to-see/).
+> - See how Canadian employers classify your skills in the free [BCN career app](https://careers.blackcatalystnetwork.ca).
 
 ## Skills and certifications
 

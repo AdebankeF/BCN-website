@@ -2,7 +2,7 @@
 title: How to convert your international resume to Canadian format
 description: What to remove, how to cut the length, how to translate your experience and how to format for applicant tracking systems.
 date: 2026-08-01
-topic: Resumes and job offers
+topic: Job search foundations
 image: /images/uploads/guide-how-to-convert-your-nigerian-resume-to-canadian-format.jpg
 imageAlt: 'A professional in a suit reviewing papers at a desk'
 author: 'Adebanke "Banks" Falade'
@@ -19,10 +19,16 @@ faq:
     a: One page early in your career and two pages at most for experienced professionals. Give your two most recent roles the most detail and older roles a line or two.
   - q: Do I need a WES or other credential assessment to apply for jobs in Canada?
     a: It depends on your field. Regulated professions such as engineering, nursing, accounting and teaching generally need one. Many roles in tech, marketing, customer success and operations do not, so check what your target roles ask for before you pay.
+  - q: 'Should I list references on a Canadian resume?'
+    a: 'No. Canadian resumes leave references off completely, including the line "references available upon request". Employers assume you will give them when asked, usually after an interview.'
+  - q: 'How do I format a resume for applicant tracking systems (ATS)?'
+    a: 'Use one column, standard headings such as Work experience, Skills and Education, and a common font. Avoid tables, text boxes, icons and contact details in the page header, and send a Word file or a text-based PDF.'
 ---
+A four-page CV with a photo, your date of birth, marital status and a list of referees is normal in Nigeria. In Canada, the same document tells a recruiter you don’t know the market yet. Canadian employers and applicant tracking systems (ATS) expect one or two pages, focused on results, with job titles they recognise and a simple layout the software can read.
+
 Resume formatting is the single most discussed topic in our community. Not because people write bad CVs — most of our members have strong, well-organised documents that worked perfectly well at home. The problem is that a Canadian recruiter reads a resume differently than a Nigerian one, and a document that signals “thorough and credentialed” in Lagos can signal “doesn’t know the market” in Calgary.
 
-This isn’t about starting over. Most of the work is subtraction and translation.
+This isn’t about starting over. Most of the work is subtraction and translation: what to remove, how to cut the length, how to translate your achievements into terms Canadian recruiters trust, and how to format for the software and the person who reads it next.
 
 When you've made the changes below, run your resume through BCN's [free resume check](https://careers.blackcatalystnetwork.ca/careers/resume-check/). It points out what Canadian resumes usually leave out, and you don't need an account.
 
@@ -56,6 +62,12 @@ A Nigerian CV of four to six pages is normal. A Canadian resume is one page for 
 This is the hardest part for people with genuine, extensive experience. The instinct is that cutting content means hiding accomplishment. It doesn’t. It means choosing what’s relevant to this role.
 
 Practical rule: your most recent two roles get the most detail. Older roles get one or two lines. Anything more than 10–15 years back can be a single line under “Earlier experience” or dropped entirely.
+
+> **Ready to rebuild your resume?**
+>
+> - Start from BCN’s free [ATS-friendly resume template](https://careers.blackcatalystnetwork.ca/careers/resume-template/), so you don’t lose hours fixing margins and tables.
+> - Run your current CV through the [free resume check](https://careers.blackcatalystnetwork.ca/careers/resume-check/) to spot what Canadian resumes leave out. No account needed.
+> - Using ChatGPT or Claude for the rewrite? Read [how to pick an AI tool for your Canadian resume](/resources/choose-an-ai-tool-for-your-resume/) before you paste in your work history.
 
 ## Translate your experience
 This is where most of the real work happens, and it’s the part generic advice misses.

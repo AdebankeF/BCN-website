@@ -1,0 +1,53 @@
+---
+// Landing page for the career app's job title lookup (content plan, Banks 2026-12-05): a crawlable table of common titles.
+import Base from '../../layouts/Base.astro';
+import Faq from '../../components/Faq.astro';
+import { site } from '../../site.config';
+import { titleRows } from '../../jobTitles';
+const faq: [string, string][] = [
+  ['What is a NOC code?', 'The National Occupational Classification (NOC) is how the Government of Canada groups jobs. Each group has a five-digit code. Employers rarely ask for it, but it helps you find the Canadian name for your work and read Job Bank wage data.'],
+  ['Can I use the title I had back home on my Canadian resume?', 'You can, but add the Canadian title in brackets after it if it reads differently here, for example "Commercial officer (account executive)". Never use a protected title, such as engineer or architect, before you are licensed in the province.'],
+  ['Where do I find more titles?', 'The free job title lookup in the BCN career app covers many more roles and shows what each one is called in Canada.'],
+];
+---
+<Base title="Job titles in Canada lookup: convert international titles" description="What Canadian employers call common job titles from Nigeria and other countries, with the closest NOC 2021 code and a resume note for each.">
+  <section class="section">
+    <div class="wrap">
+      <a href="/resources/" class="back">← For job seekers</a>
+      <h1>Job titles in Canada: what Canadian employers call your role</h1>
+      <p class="lead">The same job can have a different name in Canada. Search for the title employers here use, so your resume and job alerts find the right roles.</p>
+      <div class="actions"><a class="btn" href={site.jobTitles}>Look up my job title</a></div>
+    </div>
+  </section>
+  <section class="section soft">
+    <div class="wrap">
+      <h2>Common titles and their Canadian names</h2>
+      <div class="table">
+        <table>
+          <thead><tr><th>Title at home</th><th>Usual title in Canada</th><th>Field</th><th>NOC 2021</th><th>Resume note</th></tr></thead>
+          <tbody>
+            {titleRows.map((r) => (
+              <tr><td>{r.from}</td><td>{r.canada}</td><td>{r.field}</td><td>{r.noc ? <abbr title={r.nocTitle}>{r.noc}</abbr> : 'Depends on industry'}</td><td>{r.note}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="note">NOC codes are the closest group in the National Occupational Classification 2021, Version 1.0 (Statistics Canada, Open Government Licence – Canada). Licensing rules change: check with the provincial regulator for your field.</p>
+      <div class="actions"><a class="btn" href={site.jobTitles}>Look up another title</a><a class="btn ghost" href="/resources/how-to-convert-your-nigerian-resume-to-canadian-format/">Read the resume guide</a></div>
+    </div>
+  </section>
+  <section class="section">
+    <div class="wrap narrow"><Faq title="Questions about Canadian job titles" faq={faq} /></div>
+  </section>
+</Base>
+
+<style>
+  .back { text-decoration: none; font-weight: 600; display: inline-block; margin-bottom: 16px; }
+  .lead { max-width: 680px; }
+  .table { overflow-x: auto; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); }
+  table { border-collapse: collapse; width: 100%; min-width: 760px; font-size: 0.95rem; }
+  th, td { border-bottom: 1px solid var(--line); padding: 10px 14px; text-align: left; vertical-align: top; }
+  th { background: var(--soft); }
+  abbr { text-decoration: none; }
+  .note { color: var(--muted); font-size: 0.9rem; margin-top: 12px; }
+</style>
