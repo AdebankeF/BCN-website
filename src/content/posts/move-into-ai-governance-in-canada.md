@@ -1,9 +1,8 @@
 ---
-title: How to move into AI governance in Canada from the job you already have
-seoTitle: 'How to move into AI governance in Canada'
+title: 'How to move into AI governance in Canada: laws and roadmap'
 description: What AI governance work is, which backgrounds already fit, the rules that apply in Canada today, what to learn first and the job titles to search.
 date: 2026-10-27
-topic: AI and data careers
+topic: AI and future skills
 image: /images/uploads/guide-move-into-ai-governance-in-canada.jpg
 imageAlt: 'Colleagues looking at a laptop together in an office'
 author: Black Catalyst Network
@@ -20,8 +19,12 @@ faq:
     a: As of October 2026 there is no single federal AI act. The proposed Artificial Intelligence and Data Act ended in January 2025. AI use in Canada is governed by privacy laws, sector rules such as OSFI Guideline E-23 for banks and insurers, Ontario's AI disclosure rule for job postings, and the federal Directive on Automated Decision-Making for government. Check official sources, because this is changing.
   - q: Do I need a certification to get an AI governance job?
     a: Usually not. Employers often list certifications as preferred, not required. A small portfolio that shows you can run a risk assessment or an AI inventory often says more than a certificate on its own.
+  - q: 'Which certifications help most in AI governance?'
+    a: 'The IAPP''s Artificial Intelligence Governance Professional (AIGP) is a widely known AI governance certification, and the CIPP/C covers Canadian privacy law. Knowing the ISO/IEC 42001 standard and the NIST AI Risk Management Framework helps too. Employers usually list these as preferred, not required.'
 ---
 *Rules in this area change quickly. This guide reflects what applies in Canada as of October 2026, so check the official sources before you rely on any of it.*
+
+You don't need a computer science degree or a coding background to work in AI governance. You need to understand risk, policy and accountability. Canada has had no federal AI act since the Artificial Intelligence and Data Act, part of Bill C-27, died in January 2025. But privacy laws such as PIPEDA and Quebec's Law 25, and sector rules such as OSFI's Guideline E-23 for banks and insurers, already apply, and employers need people who can turn them into everyday checks.
 
 AI governance is the work of making sure an organisation uses AI safely, fairly and within the law. Someone has to know which AI tools the organisation uses, what could go wrong with each one, who signed off, and what evidence proves the checks were done.
 
@@ -74,6 +77,12 @@ This holds early in your career too. An internship or first job in risk, audit o
 - **Hiring in Ontario:** since January 1, 2026, employers with 25 or more employees must say in public job postings if they use AI to screen, assess or select applicants.
 - **Federal government:** the Treasury Board's Directive on Automated Decision-Making requires an Algorithmic Impact Assessment before a federal institution uses an automated decision system. The assessment tool is public, so you can practise with it.
 - **Frameworks employers use:** the NIST AI Risk Management Framework (free), ISO/IEC 42001 for AI management systems, and the EU AI Act for Canadian companies that sell into Europe.
+
+> **Want to use AI in your current field instead of switching into governance?**
+>
+> - **In HR or recruiting?** Read [10 AI skills for HR professionals in Canada](/resources/hr-to-ai-governance-in-canada/) for Ontario’s AI disclosure rule for job postings and a free Excel AI risk register.
+> - **In marketing?** Read [AI skills for marketers in Canada: 11 practical projects](/resources/ai-skills-for-marketers-in-canada/), five of them with no ad budget.
+> - Map your background to Canadian compliance and risk roles in the free [BCN career app](https://careers.blackcatalystnetwork.ca).
 
 ## What to learn first
 1. **How AI systems work:** what training data, models and outputs are, and the AI lifecycle from idea to retirement.

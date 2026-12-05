@@ -65,6 +65,8 @@ export const jobSeekerFaq: [string, string][] = [
     'A job board lists openings. We prepare you for how the Canadian market actually reads a candidate — resume norms, interview expectations, terminology — and connect you to a community of people already working inside Canadian companies.'],
   ['Do you guarantee a job or a referral?',
     'No. Community referrals, no vouching, no guarantees. We help you get job-ready and open the door to people already working in Canada. Referrals depend on fit, and we never promise outcomes we don’t control.'],
+  ['Which free tool should I use first?',
+    'If you already have a resume, run it through the free resume check to see what Canadian employers expect you to leave out. If you’re not sure which roles fit you, start with the career app. If your old job title reads differently here, look it up in Job titles in Canada.'],
 ];
 
 export const faqSchema = (faq: [string, string][]) => ({

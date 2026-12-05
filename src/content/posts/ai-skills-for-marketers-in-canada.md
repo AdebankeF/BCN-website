@@ -2,7 +2,7 @@
 title: "AI skills for marketers in Canada: 11 practical projects"
 description: 'Eleven practical AI projects for marketers, five of them with no ad budget, plus the Canadian rules and a free Excel template.'
 date: 2026-11-08
-topic: AI and data careers
+topic: AI and future skills
 image: /images/uploads/guide-ai-skills-for-marketers-in-canada.jpg
 imageAlt: 'Colleagues working on laptops around a shared table'
 author: Black Catalyst Network
@@ -21,6 +21,8 @@ faq:
     a: Canada's anti-spam law (CASL) requires consent and an unsubscribe option for commercial emails and texts. Privacy laws cover customer data and tracking, with stricter consent rules in Quebec. The Competition Act bans false or misleading claims, including claims made in AI-generated ads. Check official sources, because these rules are applied to new tools as they appear.
 ---
 *AI tools and the rules around them change quickly. This guide reflects what applies in Canada as of November 2026, so check the official sources before you rely on any of it.*
+
+Listing "ChatGPT" on your resume won't get you a marketing interview in Canada. Employers want proof that you can use AI to do real marketing work and measure what it changed. For newcomer marketers, a few finished projects built for Canadian audiences are one of the clearest ways to show that.
 
 AI tools let marketers do work that used to need an engineer or an agency: build a reporting tool, test many versions of an ad, or read thousands of customer reviews. Learning the tools is the quick part. Knowing what to point them at takes longer, and that judgement is what employers pay for.
 
@@ -49,6 +51,19 @@ The projects below build exactly these habits. Choose the ones that fit your lan
 ### 1. Customer research from reviews
 - **Learn:** how to collect public reviews within each site's rules, sort them into themes with AI, and check the AI's sorting yourself.
 - **Practise:** use our free [review analysis template (Excel)](/downloads/BCN-review-analysis-template.xlsx). Collect a few hundred public reviews of one product and two or three competitors, tag each as a complaint or a reason to buy, and let the template count the themes. Then write 20 ad opening lines in the customers' own words.
+
+  A preview of the sample reviews in the template (it adds a Themes sheet that counts them, and a sheet for ad opening lines):
+
+  | Product | Rating (1-5) | Review text | Type | Theme |
+  |---|---|---|---|---|
+  | Your product | 5 | Dinner is sorted in 20 minutes and my kids actually eat it. | Reason to buy | Saves time |
+  | Your product | 2 | Box arrived a day late and the vegetables were wilted. | Complaint | Late or damaged delivery |
+  | Competitor A | 4 | Love that I can skip a week without calling anyone. | Reason to buy | Flexible plan |
+  | Competitor A | 1 | Cancelling took three emails. Never again. | Complaint | Hard to cancel |
+  | Competitor B | 2 | Portions are small for the price. | Complaint | Price and portions |
+  | Your product | 5 | Finally a meal kit with spices I grew up with. | Reason to buy | Familiar flavours |
+  | Your product | 3 | Recipes are good but the cards are hard to follow. | Complaint | Hard-to-follow recipes |
+  | Competitor B | 5 | No more wasted groceries at the end of the week. | Reason to buy | Less food waste |
 - **Why:** customers already explain why they buy, in words that get attention. Many teams only ever read a few reviews, so this project gives you insight most marketers don't have.
 
 ### 2. Learning from competitors' ads
@@ -70,6 +85,11 @@ The projects below build exactly these habits. Choose the ones that fit your lan
 - **Learn:** how to use an AI coding assistant to build simple tools by describing them in plain words, how to store your work safely, and how to write short instructions so someone else can run it.
 - **Practise:** build one small tool you would use every week, such as one that turns a product list into first-draft social posts for you to edit. Write a one-page "how to run this" note.
 - **Why:** marketers who can build their own tools stop waiting in a queue for help. The note matters as much as the tool: something that only works on one person's laptop stops the week they're on leave.
+
+> **Marketing in banking, insurance or health care?**
+>
+> - Teams in regulated industries face strict rules on customer data and automated decisions. See how that oversight works in [how to move into AI governance in Canada](/resources/move-into-ai-governance-in-canada/).
+> - For the wider job search, read [how to get a job in marketing and communications in Canada](/resources/how-to-get-a-job-in-marketing-communications-in-canada/).
 
 ## When you have access to accounts
 

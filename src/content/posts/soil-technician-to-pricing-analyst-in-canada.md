@@ -3,9 +3,10 @@ title: 'From soil technician in Nigeria to pricing analyst in Canada'
 seoTitle: 'Soil technician to pricing analyst in Canada'
 description: 'A Nigerian geology graduate on moving from survival jobs and a government role into pricing analysis, and how one college project won the interview.'
 date: 2026-11-29
-topic: Career changes
+topic: Career pivots
 image: /images/uploads/guide-soil-technician-to-pricing-analyst-in-canada.jpg
 imageAlt: 'A team at a whiteboard with a chart on it, in a meeting room'
+transition: 'Soil technician → pricing analyst'
 author: Black Catalyst Network
 draft: false
 summary:
@@ -21,6 +22,8 @@ faq:
   - q: 'How can I get an analytics job without industry experience?'
     a: 'Build personal projects in the industry you want to join, put the most relevant one at the top of your resume, and link your interview answers back to it. Learn the industry''s terms and the company''s public numbers before the interview.'
 ---
+*When your degree or early career doesn't lead to a licence in Canada, an analytical role can be a way out of survival jobs. Pricing analysis mixes Excel modelling, margins and commercial decisions, in retail and many other industries. A Nigerian geology graduate explains the move, and the college project that won the interview.*
+
 Geology graduate. Soil technician in Nigeria. Customer service, data entry, door-to-door census work and a federal government job in Canada. Now a pricing analyst at a national retailer.
 
 None of those jobs looks like the next one on paper. But each one taught me something I use now. This post covers how I made the move into pricing, what got me the job, and what I'd tell anyone trying to move from customer service or a government job into analytics.
@@ -56,6 +59,12 @@ Patience helped most, because government hiring can take forever. You apply, wai
 ## Why I left a permanent government job
 
 The work became repetitive, and I wasn't using the analytical and technical skills I had just spent two years studying. Leaving wasn't that hard a call. I can always go back at some point.
+
+> **Moving from science or numbers into business roles?**
+>
+> - Have a lab, manufacturing or other science degree? Read [from food scientist in Nigeria to product development manager in Canada](/resources/food-scientist-to-product-development-manager-in-canada/).
+> - Want analytical skills that stand out to product and retail teams? Read [causal modelling in Canada](/resources/causal-modelling-for-data-scientists-in-canada/).
+> - Find the business job titles your experience fits in the free [BCN career app](https://careers.blackcatalystnetwork.ca).
 
 ## What a pricing analyst does
 
