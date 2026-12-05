@@ -36,7 +36,7 @@ test('every page has a title and a description', () => {
 
 // Each entry: what must never appear on the public site, and why.
 const banned = [
-  [/PMB\s*92768/i, 'the street address stays off the website (emails only, for CASL)'],
+  [/PMB\s*92768/i, 'the mailing address stays off the website (emails only, for CASL)'],
   [/5,000/, 'community size is 3,000+'],
   [/buy social/i, 'Buy Social Canada was removed; only BEBC #B8001'],
   [/calendly/i, 'booking uses Google Calendar Appointment Schedules'],
