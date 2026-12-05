@@ -480,6 +480,11 @@ test('the free tools have landing pages, and the merged architecture guide redir
   for (const p of ['tools/canadian-job-titles-lookup/index.html', 'tools/canadian-resume-checker/index.html']) {
     assert.ok(existsSync(join(dist, p)), `${p} is missing`);
   }
+  const hub = readFileSync(join(dist, 'resources/index.html'), 'utf8');
+  for (const path of ['/careers/skills/', '/careers/work-while-you-qualify/']) {
+    assert.ok(hub.includes(`careers.blackcatalystnetwork.ca${path}`), `For job seekers should link ${path}`);
+    assert.ok(readFileSync(join(dist, 'llms.txt'), 'utf8').includes(path), `llms.txt should list ${path}`);
+  }
   const titles = readFileSync(join(dist, 'tools/canadian-job-titles-lookup/index.html'), 'utf8');
   assert.ok((titles.match(/<tr[\s>]/g) ?? []).length >= 20, 'the job titles table should be in the page, for search');
   const redirects = readFileSync(join(dist, '_redirects'), 'utf8');
