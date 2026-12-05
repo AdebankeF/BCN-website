@@ -3,6 +3,7 @@ title: 'Hiring in Canada: BCN Talent vs a recruitment agency vs posting a job yo
 seoTitle: 'BCN Talent vs a recruitment agency vs posting a job'
 description: 'Three ways to fill a hard-to-fill professional role in Canada, what each costs you in time and money up front, and when each one makes sense.'
 date: 2026-11-28
+topic: Hiring in Canada
 image: /images/uploads/guide-bcn-talent-vs-recruitment-agency-vs-posting-a-job.jpg
 imageAlt: 'A hiring manager and a candidate talking across a desk in an office'
 author: Black Catalyst Network

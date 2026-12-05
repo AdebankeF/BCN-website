@@ -3,6 +3,7 @@ title: 'Causal modelling: the data science skill still in demand'
 seoTitle: 'Causal modelling for data scientists in Canada'
 description: 'A senior data scientist on why causal modelling and experiments are still in demand in product and marketing roles, and how to learn them.'
 date: 2026-12-01
+topic: AI and data careers
 image: /images/uploads/guide-causal-modelling-for-data-scientists-in-canada.jpg
 imageAlt: 'A team in a meeting going over printed charts and a laptop dashboard'
 author: Black Catalyst Network

@@ -5,11 +5,14 @@ import Videos from '../../components/Videos.astro';
 import Faq from '../../components/Faq.astro';
 import { jobSeekerFaq } from '../../seo';
 import { publishedPosts } from '../../posts';
+import { TOPICS } from '../../topics';
 import { site } from '../../site.config';
 import { stories, FEATURED } from '../../stories';
 const featured = stories.slice(0, FEATURED);
 const more = stories.slice(FEATURED);
 const posts = await publishedPosts();
+// Guides grouped by topic (SEO audit, Banks 2026-12-05), newest first within each group; empty groups are skipped
+const groups = TOPICS.map((t) => [t, posts.filter((p) => p.data.topic === t)] as const).filter(([, list]) => list.length > 0);
 ---
 <Base title="Free career tools and guides for newcomers in Canada" description="Free tools, videos and guides for Black professionals and skilled newcomers building a career in Canada.">
   <section class="section">
@@ -99,7 +102,12 @@ const posts = await publishedPosts();
     <section class="section" id="guides">
       <div class="wrap">
         <h2>Guides</h2>
-        <div class="grid">{posts.map((post) => <PostCard post={post} />)}</div>
+        {groups.map(([topic, list]) => (
+          <div class="topic">
+            <h3>{topic}</h3>
+            <div class="grid">{list.map((post) => <PostCard post={post} />)}</div>
+          </div>
+        ))}
       </div>
     </section>
   )}
@@ -116,6 +124,8 @@ const posts = await publishedPosts();
 <style>
   .head { margin-bottom: 40px; }
   #guides { scroll-margin-top: 76px; }
+  .topic + .topic { margin-top: 40px; }
+  .topic h3 { font-size: 1.3rem; margin-bottom: 16px; }
   .faq-split { align-items: start; }
   .share { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
   .stories { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
