@@ -26,3 +26,7 @@
 # Old WordPress portfolio pages (still in Google with the old mission, Banks 2026-11-29): send them home.
 /portfolio-category/* / 301
 /portfolio/* / 301
+# For employers is off the site until the business plan is final (Banks, 2026-12-05). Temporary (302), so
+# search engines keep the address; the page's code is kept in src/pages/_employers.astro. Delete these two lines to bring it back.
+/employers/ /contact/ 302
+/employers /contact/ 302
