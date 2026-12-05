@@ -5,7 +5,7 @@ date: 2026-08-01
 topic: Resumes and job offers
 image: /images/uploads/guide-how-to-convert-your-nigerian-resume-to-canadian-format.jpg
 imageAlt: 'A professional in a suit reviewing papers at a desk'
-author: Banks
+author: 'Adebanke "Banks" Falade'
 draft: false
 summary:
   - 'Remove your photo, date of birth, marital status, religion, state of origin and referees.'
